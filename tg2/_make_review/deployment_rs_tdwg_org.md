@@ -138,6 +138,8 @@ GitHub issue [#340](https://github.com/tdwg/bdq/issues/340) tracks  deployment o
 
 ## Summary for the TDWG Technical Architecture Group and rs.tdwg.org maintainers
 
+See https://github.com/tdwg/bdq/issues/348
+
 The draft BDQ standard is published for review at <https://bdq.tdwg.org/draft/>; This includes a proof of concept deployment of the vocabularies and ontology into rs.tdwg.org served at <https://bdq-public-review.rs.tdwg.org/>.  `rs.tdwg.org` is fundamentally a **CSV/YAML-driven metadata publishing system**, not a general RDF graph host. Hand-edited CSV/YAML inputs are processed by `process/process.py` into current-term, version, hierarchy, redirect, and index CSV tables; these are loaded into BaseX as XML when the Docker image is built, and XQuery generates RDF and HTML for one resource at a time through content negotiation (Section 1).  The draft BDQ standard contains technical elements particularly the bdqffdq.owl ontology and the multiplicity of terms in the bdqtest vocabulary that do not simply deploy onto rs.tdwg.org.
 
 BDQ raises four challenges that need consideration by the TAG and the rs.tdwg.org maintainers:
@@ -170,6 +172,8 @@ The current system can deliver either per-resource RDF or HTML generated on the 
 ---
 
 ## Summary for the review manager: changes to BDQ made in deploying it to rs.tdwg.org
+
+See https://github.com/tdwg/bdq/issues/306
 
 *Added 2026-11-15.* Deploying the BDQ vocabularies and document metadata to rs.tdwg.org (for the review, at <https://bdq-public-review.rs.tdwg.org/>) led to changes in the substance of the standard. This section lists them, with the reason for each; the sections cited give the details. It leaves out what is expected of any rs.tdwg.org deployment (resolvable `https` IRIs for terms, versions, and documents; rs.tdwg.org's version IRI form) and changes to how the standard is built and maintained.
 
