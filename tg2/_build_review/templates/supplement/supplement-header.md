@@ -232,7 +232,7 @@ Definition:
 Revised fitness requirements:
 ```
 Data are fit for the use case bdquc:Species-Distribution-Modeling-Trees when records have:
-* A scientific name (dwc:scientificName) that can be resolved in the configured taxonomic source authority (default: GBIF Backbone Taxonomy).
+* A scientific name (dwc:scientificName) that can be resolved in the configured taxonomic source authority (default: the Catalogue of Life, CatalogOfLife:Latest).
 * A non-empty dwc:basisOfRecord whose value is valid in the configured basisOfRecord source authority.
 * A non-empty dwc:occurrenceStatus whose value is valid in the configured occurrenceStatus source authority.
 * Non-empty decimal coordinates (dwc:decimalLatitude and dwc:decimalLongitude) with values that are interpretable as numbers and within valid geographic ranges.
@@ -1037,7 +1037,7 @@ Below is an example of a `bdqffdq:Response` forming the body of an `oa:Annotatio
     <https://example.org/bdq/assertion/51967574-7be9-4e38-938c-5dfec2d4d61d> a bdqffdq:ValidationResponse ;
         bdqffdq:hasResponseStatus bdqffdq:RUN_HAS_RESULT ;
         bdqffdq:hasResponseResult bdqffdq:COMPLIANT ;
-        bdqffdq:hasResponseComment "Exact Match found for [Chicoreus palmarosae (Lamarck, 1822)] to [https://www.gbif.org/species/4365662] running VALIDATION_SCIENTIFICNAME_FOUND." ;
+        bdqffdq:hasResponseComment "Exact Match found for [Chicoreus palmarosae (Lamarck, 1822)] to [col:TZH6] running VALIDATION_SCIENTIFICNAME_FOUND." ;
         bdqffdq:appliesTo <https://mczbase.mcz.harvard.edu/guid/MCZ:Mala:280832> .
 
     <https://example.org/annotation/519ab16d-6c00-4a94-a3bd-5418ad391717> a oa:Annotation ;
@@ -1054,7 +1054,7 @@ Below is an example of a `bdqffdq:Response` forming the body of an `oa:Annotatio
 	<urn:uuid:f3a41284-093c-4b7e-8054-a32456a7a427> a bdqffdq:Implementation ;
         bdqffdq:implementedBy <urn:uuid:90516df7-838c-4d53-81d9-8131be6ac713> ;
         bdqffdq:producesResponse <https://example.org/bdq/assertion/51967574-7be9-4e38-938c-5dfec2d4d61d> ;
-        bdqffdq:usesSpecification <https://rs.tdwg.org/bdqtest/specification/version/3c2fe7e9-186f-4ceb-8274-8bbcb4a62de4-2023-09-17> .
+        bdqffdq:usesSpecification <https://rs.tdwg.org/bdqtest/specification/version/3c2fe7e9-186f-4ceb-8274-8bbcb4a62de4-2026-12-13> .
 ```
 
 Combined with `bdqtest:` these triples will return a result from the competency question in [2.4.3](#243-framework-competency-question-including-an-oaannotation-non-normative).
@@ -1063,11 +1063,11 @@ Combined with `bdqtest:` these triples will return a result from the competency 
 | ----- | ----- |
 | `?responsestatus` | `bdqffdq:RUN_HAS_RESULT` |
 | `?responseresult` | `bdqffdq:COMPLIANT` |
-| `?responsecomment` | `Exact Match found for [Chicoreus palmarosae (Lamarck, 1822)] to [https://www.gbif.org/species/4365662] running VALIDATION_SCIENTIFICNAME_FOUND.` |
+| `?responsecomment` | `Exact Match found for [Chicoreus palmarosae (Lamarck, 1822)] to [col:TZH6] running VALIDATION_SCIENTIFICNAME_FOUND.` |
 | `?test` | `<https://rs.tdwg.org/bdqtest/terms/3f335517-f442-4b98-b149-1e87ff16de45>` |
 | `?label` | `VALIDATION_SCIENTIFICNAME_FOUND` |
-| `?description` | `EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:scientificName is bdqval:Empty; COMPLIANT if there is a match of the contents of dwc:scientificName in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}` |
-| `?parameters` | `https://rs.tdwg.org/bdqval/terms/sourceAuthority=GBIF Backbone Taxonomy` |
+| `?description` | `EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:scientificName is bdqval:Empty; COMPLIANT if there is a match of the contents of dwc:scientificName in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}` |
+| `?parameters` | `https://rs.tdwg.org/bdqval/terms/sourceAuthority=CatalogOfLife:Latest` |
 | `?mechanism` | `<urn:uuid:90516df7-838c-4d53-81d9-8131be6ac713>` |
 | `?motivation` | `oa:assessing` |
 | `?annotationdate` | `"2015-01-28T12:00:00Z"` |
@@ -1444,7 +1444,7 @@ otherwise NOT_AMENDED
 **Term_Actions** [non-normative]: The last two components of the Label, useful in filtering Tests in CSV files. Example: `COUNTRYCODE_STANDARD`
 
 <!--- NO LINK START --->
-**Parameter(s)** [normative]: `Parameters` that modify the behavior of the Test, along with default values or links to `sourceAuthorities` (see [3.5 Parameterizing the Tests (non-normative)](#35-parameterizing-the-tests-non-normative)). A `Parameter` value exists only where there are a number of alternate options for a `sourceAuthority`. For example, `bdqval:sourceAuthority default = "GBIF Backbone Taxonomy"` is parameterized as it allows for regional taxonomic authorities; whereas `bdqval:sourceAuthority is "EPSG:" [https://epsg.io]` is not parameterized as there is a single `sourceAuthority`. Example: `bdqval:defaultGeodeticDatum`
+**Parameter(s)** [normative]: `Parameters` that modify the behavior of the Test, along with default values or links to `sourceAuthorities` (see [3.5 Parameterizing the Tests (non-normative)](#35-parameterizing-the-tests-non-normative)). A `Parameter` value exists only where there are a number of alternate options for a `sourceAuthority`. For example, `bdqval:sourceAuthority default = "CatalogOfLife:Latest"` is parameterized as it allows for regional taxonomic authorities; whereas `bdqval:sourceAuthority is "EPSG:" [https://epsg.io]` is not parameterized as there is a single `sourceAuthority`. Example: `bdqval:defaultGeodeticDatum`
 <!--- NO LINK END --->
 
 **Source Authority** [normative]: A reference to an authority required by the Test along with a default value such as standard vocabularies of terms or names. The structure of the information in `bdqval:sourceAuthority` ideally has two components. The first component refers to the standard itself, which may include a vocabulary of accepted values. The second component will, wherever possible (and if available), refer to an API that will assist implementers of Tests. For example, `bdqval:sourceAuthority`="Normative String Identifier" {"normative resource"} {informative list of API endpoints or other resources}. The "Normative String Identifier" is critical when the `bdqval:sourceAuthority` is a `Parameter`, this would be the string that would be the `Parameter` value. In some cases, the API component will refer to a 'third party' site, which will hopefully remain in sync with the standard. For example, a GBIF vocabulary API site would ideally be synced with a Darwin Core site. When a Test uses more than one `sourceAuthority` at the same time, these are given separate names, for example, `bdqval:taxonIsMarine` and `bdqval:geospatialLand` are the two `bdqval:sourceAuthority` `Parameters` for [VALIDATION_COORDINATESTERRESTRIALMARINE_CONSISTENT](../terms/bdqtest/index.md#VALIDATION_COORDINATESTERRESTRIALMARINE_CONSISTENT).
@@ -1452,7 +1452,7 @@ otherwise NOT_AMENDED
 While applying to a `Single Record`, the Test results may be accumulated across multiple records (`bdqffdq:MultiRecord`), for example reporting that 75% of the records do not have a valid value for `dwc:basisOfRecord`.
 
 <!--- NO LINK START --->
-Only a subset of all [Darwin Core Terms](http://rs.tdwg.org/dwc/doc/list/) (Darwin Core Maintenance Group 2021) are referenced in the CORE (or Supplementary) Tests. Each Test focuses on a single aspect of data quality, usually a single `Dimension` of a single Darwin Core term or small set of related Darwin Core terms; the `Information Elements` that form the input data to the Tests. Example: `bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}`.  See [Source Authority](../tutorial/index.md#671-source-authority-non-normative) in the [Tutorial](../tutorial/index.md) for an explanation of the conventions used in the Source Authority.
+Only a subset of all [Darwin Core Terms](http://rs.tdwg.org/dwc/doc/list/) (Darwin Core Maintenance Group 2021) are referenced in the CORE (or Supplementary) Tests. Each Test focuses on a single aspect of data quality, usually a single `Dimension` of a single Darwin Core term or small set of related Darwin Core terms; the `Information Elements` that form the input data to the Tests. Example: `bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}`.  See [Source Authority](../tutorial/index.md#671-source-authority-non-normative) in the [Tutorial](../tutorial/index.md) for an explanation of the conventions used in the Source Authority.
 <!--- NO LINK END --->
 
 **Specification Last Updated**: The date of the most recent change to a normative part of the Test, such as to the wording of an Expected Response/Specification (e.g., "2023-06-23").
@@ -1462,7 +1462,7 @@ Only a subset of all [Darwin Core Terms](http://rs.tdwg.org/dwc/doc/list/) (Darw
 **Source** [non-normative]: The origin of the concept of the Test (e.g., "The Atlas of Living Australia").
 
 <!--- NO LINK START --->
-**References** [non-normative]: A list of references that will assist in a thorough understanding of the Test (e.g., `GBIF Secretariat (2019). GBIF Backbone Taxonomy. Checklist dataset (https://doi.org/10.15468/39omei)`).
+**References** [non-normative]: A list of references that will assist in a thorough understanding of the Test (e.g., `Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv`).
 <!--- NO LINK END --->
 
 **Example Implementations (Mechanisms)** [non-normative]: One or more entities that have an implementation of the Test (e.g., "Kurator/Filtered Push event_date_qc library").

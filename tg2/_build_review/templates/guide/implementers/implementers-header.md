@@ -223,12 +223,12 @@ EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; I
 
 hasAuthoritiesDefaults: 
 ```
-bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}
+bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}
 ```
 
 example: 
 ```
-dwc:phylum="Tracheophyta": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment="dwc:phylum has an equivalent at the rank of Phylum in the bdqval:sourceAuthority. GBIF.org uses Tracheophyta for the Phylum including ferns"
+dwc:phylum="Tracheophyta": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment="dwc:phylum has an equivalent at the rank of Phylum in the bdqval:sourceAuthority. The Catalogue of Life uses Tracheophyta for the Phylum including ferns"
 ```
 
 These properties describe the expected behavior of an Implementation of this Test. This section gives further guidance on how to interpret these properties in order to produce an implementation that follows this specification.
@@ -1228,6 +1228,8 @@ Results of the Biodiversity Data Quality (BDQ) Taxon Name-related Tests.
 | Can the taxon be unambiguously resolved from GBIF using the available taxon terms? | **NOT_COMPLIANT** | Provided taxon \[:Animalia:Chordata:Reptilia:Testudinata:Chelydridae:Chelydra:Chelydra serpentina (Linnaeus, 1758):(Linnaeus, 1758):Chelydra:\]\|No exact match found for provided taxon in GBIF_BACKBONE_TAXONOMY. | **COMPLIANT** | Provided taxon \[urn:lsid:marinespecies.org:taxname:1378193:Animalia:Chordata:Reptilia:Testudinata:Chelydridae:Chelydra:Chelydra serpentina (Linnaeus, 1758):(Linnaeus, 1758):Chelydra:\]\|Exact match to provided taxonID found in WORMS, matching the provided value of dwc:scientificName |
 | Does the value of dwc:taxonID contain a complete identifier? | **INTERNAL_PREREQUISITES_NOT_MET** | No value provided for taxonId. | **COMPLIANT** | Provided taxonID recognized as an LSID. |
 
+This report was produced with sci_name_qc v1.0.1, when the GBIF Backbone Taxonomy was the default `bdqval:sourceAuthority` of the taxonomic Tests. With the current default, the Catalogue of Life (`CatalogOfLife:Latest`), the comments name the Catalogue of Life (e.g., "Exact Match found for [Chelydra serpentina (Linnaeus, 1758)] to [col:TWRZ]"), and some results differ: VALIDATION_CLASSIFICATION_CONSISTENT returns NOT_COMPLIANT for this record, because the Catalogue of Life places *Chelydra* in the order Testudines, not Testudinata, while VALIDATION_TAXON_UNAMBIGUOUS returns COMPLIANT before amendment.
+
 **Proposed Amendments**
 
 -   lookup taxonID for taxon FILLED_IN
@@ -1323,7 +1325,7 @@ The Test Conformance Testing Data records are all fragmentary [Simple Darwin Cor
 
 Additional conformance testing records can be readily generated or adapted from real data using the specifications in Section [8.2](#82-structure-of-the-test-conformance-testing-data-non-normative) and the template in Section [8.3](#83-examples-of-the-data-for-conformance-testing-non-normative) below, along with the existing Test Conformance Testing Data records as examples.  Such additional records can be added to the conformance testing dataset.
 
-Many of the expected `Response` values in the Test Conformance Testing Data are hard coded against the current content of external `bdqval:sourceAuthority` services (e.g., the GBIF Backbone Taxonomy, WoRMS, APNI) and depend on those services remaining available. These values are fragile: a name added to an authority, a changed authorship string, or a service that stops answering automated requests can make a correct implementation appear to fail. The conformance testing data, and the examples in the Tests that they mirror, are likely to need review and updating regularly as part of the maintenance of the standard (for example, [tdwg/bdq#346](https://github.com/tdwg/bdq/issues/346)). When a row that depends on an external authority fails, check whether the authority has changed before concluding that the implementation is at fault.
+Many of the expected `Response` values in the Test Conformance Testing Data are hard coded against the current content of external `bdqval:sourceAuthority` services (e.g., the Catalogue of Life, WoRMS, APNI) and depend on those services remaining available. These values are fragile: a name added to an authority, a changed authorship string, or a service that stops answering automated requests can make a correct implementation appear to fail. The conformance testing data, and the examples in the Tests that they mirror, are likely to need review and updating regularly as part of the maintenance of the standard (for example, [tdwg/bdq#346](https://github.com/tdwg/bdq/issues/346)). When a row that depends on an external authority fails, check whether the authority has changed before concluding that the implementation is at fault.
 
 #### 8.1.1 DataID as a conformance testing data record identifier (normative)
 

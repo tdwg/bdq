@@ -739,12 +739,12 @@ Some Tests specify a `Source Authority` that is a controlled vocabulary which ha
 For example [VALIDATION_PHYLUM_FOUND](../terms/bdqtest/index.md#VALIDATION_PHYLUM_FOUND):
 
 * **Expected Response** EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:phylum is bdqval:Empty; COMPLIANT if the value of dwc:phylum is found as a value at the rank of Phylum in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT
-* **hasAuthoritiesDefaults** bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}<!--- NO LINK LINE --->
+* **hasAuthoritiesDefaults** bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}<!--- NO LINK LINE --->
 * **Parameters** bdqval:sourceAuthority
 
-* Authority: GBIF Backbone Taxonomy
-* Fixed string identifier: "GBIF Backbone Taxonomy"
-* Default checking mechanism: API endpoint: https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=
+* Authority: Catalogue of Life (the latest monthly release)
+* Fixed string identifier: "CatalogOfLife:Latest"
+* Default checking mechanism: API endpoint: https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=
 * Parameterization: allowing alternative acceptable forms
   * Alternative checking mechanism: API endpoint for another taxonomic authority
 
