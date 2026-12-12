@@ -25,7 +25,8 @@ with open (expandedFileName) as csvfile:
 	linesProcessed = 0
 	try:
 		print("Writing, combining all InformationElements into one Input.data column to: " + outputFileName)
-		rawDataFrame = pandas.read_csv(csvfile,header=0)
+		# only empty cells are missing values: test values such as "null" or "NA" are kept as given
+		rawDataFrame = pandas.read_csv(csvfile,header=0,keep_default_na=False,na_values=[""])
 		dataFrame = rawDataFrame.sort_values(by=['dataID'],ascending=[True])
 		header_names = list(dataFrame.columns)
 		# combine all except: 
