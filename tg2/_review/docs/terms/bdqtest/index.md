@@ -3318,7 +3318,7 @@ bdquc:Alien-Species, bdquc:Spatial-Temporal_Patterns
 ###  ISSUE_ANNOTATION_NOTEMPTY
 
 ####  Issue Annotation Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1-2026-12-12
 Acts upon  SingleRecord
 
 #### Description
@@ -3327,7 +3327,7 @@ Are there any annotations associated with the record?
 
 #### Expected Response
 
-EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:annotationSystem is not available; POTENTIAL_ISSUE if an annotation in the bdqval:annotationSystem exists and has an oa:hasTarget referencing the bdqffdq:SingleRecord under evaluation with matching bdqval:annotationAlertIf criteria; otherwise NOT_ISSUE.
+EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:annotationSystem is not available; INTERNAL_PREREQUISITES_NOT_MET if oa:hasTarget is bdqval:Empty; POTENTIAL_ISSUE if an annotation in the bdqval:annotationSystem exists and has an oa:hasTarget referencing the bdqffdq:SingleRecord under evaluation with matching bdqval:annotationAlertIf criteria; otherwise NOT_ISSUE.
 
 #### Information Elements
 Consulted: 
@@ -3339,13 +3339,13 @@ bdqval:annotationSystem,bdqval:annotationAlertIf
 
 #### Default Parameter Values
 
-`bdqval:annotationSystem default = "W3C Web Annotation" {[https://www.w3.org/annotation/]} {"oa:Annotation vocabulary" [https://www.w3.org/TR/annotation-vocab/]},bdqval:annotationAlertIf default = "oa:Annotation with oa:hasTarget having as object any dwciri:term instance that is part of the SingleRecord under Test." {[https://www.w3.org/TR/annotation-vocab/]}`
+`bdqval:annotationSystem default = "AnnoSys" {[https://annosys.bgbm.fu-berlin.de/AnnoSys]} {"AnnoSys Technical Documentation" [https://wiki.bgbm.org/annosys/index.php?title=TechnicalDocumentation]},bdqval:annotationAlertIf default = "oa:Annotation with oa:hasTarget having as object any dwciri:term instance that is part of the SingleRecord under Test." {[https://www.w3.org/TR/annotation-vocab/]}`
 
 #### Examples
 
-bdqval:annotationAlertIf="": Response.status=RUN_HAS_RESULT, Response.result=NOT_ISSUE, Response.comment="bdqval:annotationAlertIf is bdqval:Empty"
+oa:hasTarget="https://herbarium.bgbm.org/object/BW20363010", bdqval:annotationSystem default: Response.status=RUN_HAS_RESULT, Response.result=POTENTIAL_ISSUE, Response.comment="AnnoSys holds annotations of the record"
 
-bdqval:annotationAlertIf="?": Response.status=RUN_HAS_RESULT, Response.result=POTENTIAL_ISSUE, Response.comment="bdqval:annotationAlertIf is bdqval:NotEmpty"
+oa:hasTarget="https://www.gbif.org/occurrence/6083755302", bdqval:annotationSystem default: Response.status=RUN_HAS_RESULT, Response.result=NOT_ISSUE, Response.comment="AnnoSys holds no annotations of the record"
 
 
 #### Use Cases
@@ -3354,7 +3354,7 @@ bdquc:Taxon-Management, bdquc:Alien-Species
 
 #### Notes
 
-While there is a W3C standard on 'web annotation', there is no TDWG recommendation on how this standard could be applied to annotating Darwin Core records. While implementation of this Test is currently problematic, TG2 considers annotations attached to any aspect of a Darwin Core record justifies this Test as a placeholder in the hope of future developments.
+While there is a W3C standard on 'web annotation', there is no TDWG recommendation on how this standard could be applied to annotating Darwin Core records. While implementation of this Test is currently problematic, TG2 considers annotations attached to any aspect of a Darwin Core record justifies this Test as a placeholder in the hope of future developments. The execution framework supplies oa:hasTarget, an IRI identifying the bdqffdq:SingleRecord under evaluation (for example dwc:occurrenceID when it is an IRI, or the record's GBIF occurrence IRI), that is, the IRI that annotations on the record would have as their oa:hasTarget. AnnoSys identifies records by their Darwin Core triplet (dwc:institutionCode, dwc:collectionCode, dwc:catalogNumber); an implementation obtains the triplet for oa:hasTarget from GBIF (the occurrences with that dwc:occurrenceID, or the GBIF occurrence itself), and asks AnnoSys whether it holds annotations of a record with that triplet. If no triplet is found, no annotation in AnnoSys references the record.
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************
@@ -7755,7 +7755,7 @@ For Quality Assurance, filter record set until this measure is COMPLETE.
 ###  MULTIRECORD_MEASURE_QA_TYPESTATUS_STANDARD
 
 ####  Measurement over MultiRecord for QualityAssurance of Validation dwc:typeStatus Standard
-https://rs.tdwg.org/bdqtest/terms/version/1ca359ea-4df3-4dca-b92b-2bc8fa8e0c88-2026-11-25
+https://rs.tdwg.org/bdqtest/terms/version/1ca359ea-4df3-4dca-b92b-2bc8fa8e0c88-2026-12-12
 Acts upon  MultiRecord
 
 #### Description
@@ -8944,7 +8944,7 @@ https://doi.org/10.3897/biss.4.50889
 
 **To cite this document specifically, use the following:**
 
-TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. BDQ Tests Quick Reference Guide. Biodiversity Information Standards (TDWG). <https://rs.tdwg.org/bdqtest/doc/qrg/2026-11-25>
+TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. BDQ Tests Quick Reference Guide. Biodiversity Information Standards (TDWG). <https://rs.tdwg.org/bdqtest/doc/qrg/2026-12-12>
 
 **Biodiversity Information Standards (TDWG)**
 
