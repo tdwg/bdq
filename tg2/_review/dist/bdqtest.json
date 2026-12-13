@@ -13948,13 +13948,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/method/version/55b60dd8-7054-4736-b9ac-88bef8967fb2-2026-12-13"
+        "@id": "https://rs.tdwg.org/bdqtest/method/version/55b60dd8-7054-4736-b9ac-88bef8967fb2-2026-12-15"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-13"
+        "@value": "2026-12-15"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -23437,13 +23437,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/policy/version/0348eccf-fc7f-49b3-88b6-1d911e98cbbb-2026-12-14"
+        "@id": "https://rs.tdwg.org/bdqtest/policy/version/0348eccf-fc7f-49b3-88b6-1d911e98cbbb-2026-12-15"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-14"
+        "@value": "2026-12-15"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -23629,13 +23629,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/policy/version/3a640869-d2ea-4447-8e42-06ddb217066c-2026-12-14"
+        "@id": "https://rs.tdwg.org/bdqtest/policy/version/3a640869-d2ea-4447-8e42-06ddb217066c-2026-12-15"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-14"
+        "@value": "2026-12-15"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -24623,13 +24623,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/policy/version/9c87ce41-04a3-45e6-83d3-95ec70ae553f-2026-12-14"
+        "@id": "https://rs.tdwg.org/bdqtest/policy/version/9c87ce41-04a3-45e6-83d3-95ec70ae553f-2026-12-15"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-14"
+        "@value": "2026-12-15"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -44335,13 +44335,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-12-13"
+        "@id": "https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-12-15"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-13"
+        "@value": "2026-12-15"
       }
     ],
     "http://purl.org/dc/terms/references": [
@@ -44366,7 +44366,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#note": [
       {
-        "@value": "There are any number of potential controlled vocabularies that might be used for this Test, including local vocabularies and taxon specific vocabularies. If dwc:scientificNameID is bdqval:Empty, use dwc:scientificName and dwc:cultivarEpithet to search for a unique taxon. If dwc:scientificName is bdqval:Empty, check with the terms that form atomic parts of it (dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship), and if more than one match is found, use the remaining terms to try to disambiguate to a single Taxon record. The terms dwc:subgenus, dwc:genus, dwc:family, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:scientificNameID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID should not be used to make a match if dwc:scientificNameID and dwc:scientificName or dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship are bdqval:Empty. Note that Test VALIDATION_SCIENTIFICNAME_FOUND (3f335517-f442-4b98-b149-1e87ff16de45) is a more specific Test for a subset of Information Elements from this Test. At the time of the public review, no bdqval:sourceAuthority known to TG2 offers a service that implementations can query automatically for cultivar names: the Australian Plant Name Index (APNI) lists cultivar names, but it does not have API support for automated requests on cultivar names. The Test validation data therefore has no case with dwc:cultivarEpithet (see the BDQ Supplement). The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25)."
+        "@value": "There are any number of potential controlled vocabularies that might be used for this Test, including local vocabularies and taxon specific vocabularies. If dwc:scientificNameID is bdqval:Empty, use dwc:scientificName and dwc:cultivarEpithet to search for a unique taxon. If dwc:scientificName is bdqval:Empty, check with the terms that form atomic parts of it (dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship), and if more than one match is found, use the remaining terms to try to disambiguate to a single Taxon record. The terms dwc:subgenus, dwc:genus, dwc:family, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:scientificNameID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID should not be used to make a match if dwc:scientificNameID and dwc:scientificName or dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship are bdqval:Empty. Note that Test VALIDATION_SCIENTIFICNAME_FOUND (3f335517-f442-4b98-b149-1e87ff16de45) is a more specific Test for a subset of Information Elements from this Test. At the time of the public review, no bdqval:sourceAuthority known to TG2 offers a service that implementations can query automatically for cultivar names: the Australian Plant Name Index (APNI) no longer includes cultivar names, which for Australia are now listed by the Australian Cultivar Registration Authority, which does not have an API. The Test validation data therefore has no case with dwc:cultivarEpithet (see the BDQ Supplement). The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25)."
       }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
