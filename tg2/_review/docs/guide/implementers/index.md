@@ -8,7 +8,7 @@
 BDQ Implementer's Guide
 
 **Date version issued**<br>
-2026-12-14
+2026-12-15
 
 **Date created**<br>
 2026-11-13
@@ -22,13 +22,13 @@ BDQ Implementer's Guide
 -->
 
 **This version**<br>
-<https://rs.tdwg.org/bdq/doc/implementers/2026-12-14>
+<https://rs.tdwg.org/bdq/doc/implementers/2026-12-15>
 
 **Latest version**<br>
 <https://rs.tdwg.org/bdq/doc/implementers/>
 
 **Previous version**<br>
-<https://rs.tdwg.org/bdq/doc/implementers/2026-12-13>
+<https://rs.tdwg.org/bdq/doc/implementers/2026-12-14>
 
 **Abstract**<br>
 This document is an implementer's guide for the BDQ standard, providing guidance for those wishing to create software implementations (bdqffdq:Mechanism) of BDQ Tests.
@@ -40,7 +40,7 @@ This document is an implementer's guide for the BDQ standard, providing guidance
 TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions
 
 **Bibliographic citation**<br>
-TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. BDQ Implementer's Guide. Biodiversity Information Standards (TDWG). <https://rs.tdwg.org/bdq/doc/implementers/2026-12-14>
+TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. BDQ Implementer's Guide. Biodiversity Information Standards (TDWG). <https://rs.tdwg.org/bdq/doc/implementers/2026-12-15>
 
 **Status**<br>
 Draft Standard for Review
@@ -1434,7 +1434,7 @@ The Test Conformance Testing Data records are all fragmentary [Simple Darwin Cor
 
 Additional conformance testing records can be readily generated or adapted from real data using the specifications in Section [8.2](#82-structure-of-the-test-conformance-testing-data-non-normative) and the template in Section [8.3](#83-examples-of-the-data-for-conformance-testing-non-normative) below, along with the existing Test Conformance Testing Data records as examples.  Such additional records can be added to the conformance testing dataset.
 
-Many of the expected `Response` values in the Test Conformance Testing Data are hard coded against the current content of external [bdqval:sourceAuthority](<../../list/bdqval/index.md#bdqval_sourceAuthority> "An authority using the 'bdqval' namespace that provides a reference for values required for a Test evaluation. Where the Test has bdqffdq:Parameters, a default bdqval:sourceAuthority 'bdqval:sourceAuthority default = xx…") services (e.g., the Catalogue of Life, WoRMS, APNI) and depend on those services remaining available. These values are fragile: a name added to an authority, a changed authorship string, or a service that stops answering automated requests can make a correct implementation appear to fail. The conformance testing data, and the examples in the Tests that they mirror, are likely to need review and updating regularly as part of the maintenance of the standard (for example, [tdwg/bdq#346](https://github.com/tdwg/bdq/issues/346)). When a row that depends on an external authority fails, check whether the authority has changed before concluding that the implementation is at fault.
+Many of the expected `Response` values in the Test Conformance Testing Data are hard coded against the current content of external [bdqval:sourceAuthority](<../../list/bdqval/index.md#bdqval_sourceAuthority> "An authority using the 'bdqval' namespace that provides a reference for values required for a Test evaluation. Where the Test has bdqffdq:Parameters, a default bdqval:sourceAuthority 'bdqval:sourceAuthority default = xx…") services (e.g., the Catalogue of Life, WoRMS) and depend on those services remaining available. These values are fragile: a name added to an authority, a changed authorship string, or a service that stops answering automated requests can make a correct implementation appear to fail. The conformance testing data, and the examples in the Tests that they mirror, are likely to need review and updating regularly as part of the maintenance of the standard (for example, [tdwg/bdq#346](https://github.com/tdwg/bdq/issues/346)). When a row that depends on an external authority fails, check whether the authority has changed before concluding that the implementation is at fault.
 
 #### 8.1.1 DataID as a conformance testing data record identifier (normative)
 
@@ -1609,7 +1609,7 @@ https://doi.org/10.3897/biss.4.50889
 
 **To cite this document specifically, use the following:**
 
-[TDWG](<../../../index.md#glossary_TDWG> "Biodiversity Information Standards") Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. BDQ Implementer's Guide. Biodiversity Information Standards (TDWG). <https://rs.tdwg.org/bdq/doc/implementers/2026-12-14>
+[TDWG](<../../../index.md#glossary_TDWG> "Biodiversity Information Standards") Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. BDQ Implementer's Guide. Biodiversity Information Standards (TDWG). <https://rs.tdwg.org/bdq/doc/implementers/2026-12-15>
 
 **Biodiversity Information Standards (TDWG)**
 

@@ -8,7 +8,7 @@
 BDQ Supplemental Information
 
 **Date version issued**<br>
-2026-12-14
+2026-12-15
 
 **Date created**<br>
 2026-11-13
@@ -22,13 +22,13 @@ BDQ Supplemental Information
 -->
 
 **This version**<br>
-<https://rs.tdwg.org/bdq/doc/supplement/2026-12-14>
+<https://rs.tdwg.org/bdq/doc/supplement/2026-12-15>
 
 **Latest version**<br>
 <https://rs.tdwg.org/bdq/doc/supplement/>
 
 **Previous version**<br>
-<https://rs.tdwg.org/bdq/doc/supplement/2026-12-13>
+<https://rs.tdwg.org/bdq/doc/supplement/2026-12-14>
 
 **Abstract**<br>
 This document provides information supplementary to the BDQ standard, describing some of the history of its development, and rationale management for decisions made while describing the tests.
@@ -40,7 +40,7 @@ This document provides information supplementary to the BDQ standard, describing
 TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions
 
 **Bibliographic citation**<br>
-TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. BDQ Supplemental Information. Biodiversity Information Standards (TDWG). <https://rs.tdwg.org/bdq/doc/supplement/2026-12-14>
+TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. BDQ Supplemental Information. Biodiversity Information Standards (TDWG). <https://rs.tdwg.org/bdq/doc/supplement/2026-12-15>
 
 **Status**<br>
 Draft Standard for Review
@@ -1173,7 +1173,7 @@ A number of BDQ Tests assert a 'lack of quality' for records representing events
 
 #### 3.9.5 Cultivar Names (non-normative)
 
-[VALIDATION_TAXON_UNAMBIGUOUS](../terms/bdqtest/index.md#VALIDATION_TAXON_UNAMBIGUOUS) uses [dwc:cultivarEpithet](https://dwc.tdwg.org/terms/#dwc:cultivarEpithet), with [dwc:scientificName](https://dwc.tdwg.org/terms/#dwc:scientificName), to find a unique taxon when [dwc:scientificNameID](https://dwc.tdwg.org/terms/#dwc:scientificNameID) is `bdqval:Empty`. The Test Conformance Testing Data had a case for a cultivar, *Solanum centrale* 'Desert Tang', with the Australian Plant Name Index (APNI) as the `bdqval:sourceAuthority`. APNI lists cultivar names, but it does not have API support for automated requests on cultivar names, so the case could not be run. The Atlas of Living Australia name-matching service, built from the Australian National Species List, does answer automated requests, but it matches names to accepted taxa, and matched the cultivar only to its species. We found no other source authority that implementations could query for cultivar names, and replaced the case with one for a subspecies, *Eucalyptus camaldulensis* subsp. *arida* Brooker & M.W.McDonald, with the Catalogue of Life as the `bdqval:sourceAuthority` (see [tdwg/bdq#346](https://github.com/tdwg/bdq/issues/346)). Evaluating dwc:cultivarEpithet remains aspirational until a source authority for cultivar names offers a service that implementations can query.
+[VALIDATION_TAXON_UNAMBIGUOUS](../terms/bdqtest/index.md#VALIDATION_TAXON_UNAMBIGUOUS) uses [dwc:cultivarEpithet](https://dwc.tdwg.org/terms/#dwc:cultivarEpithet), with [dwc:scientificName](https://dwc.tdwg.org/terms/#dwc:scientificName), to find a unique taxon when [dwc:scientificNameID](https://dwc.tdwg.org/terms/#dwc:scientificNameID) is `bdqval:Empty`. The Test Conformance Testing Data had a case for a cultivar, *Solanum centrale* 'Desert Tang', with the Australian Plant Name Index (APNI) as the `bdqval:sourceAuthority`. The case ran against APNI through an Atlas of Living Australia API, but APNI has since stopped including cultivar names; for Australia, these are now listed by the Australian Cultivar Registration Authority, which does not have an API. The API used for the APNI lookup now also requires an API key. The Atlas of Living Australia name-matching service, built from the Australian National Species List, does answer automated requests, but it matches names to accepted taxa, and matched the cultivar only to its species. We found no other source authority that implementations could query for cultivar names, and replaced the case with one for a subspecies, *Eucalyptus camaldulensis* subsp. *arida* Brooker & M.W.McDonald, with the Catalogue of Life as the `bdqval:sourceAuthority` (see [tdwg/bdq#346](https://github.com/tdwg/bdq/issues/346)). Evaluating dwc:cultivarEpithet remains aspirational until a source authority for cultivar names offers a service that implementations can query.
 
 ### 3.10 Tests and Test Vocabularies (non-normative)
 
@@ -1600,7 +1600,7 @@ https://doi.org/10.3897/biss.4.50889
 
 **To cite this document specifically, use the following:**
 
-[TDWG](<../../index.md#glossary_TDWG> "Biodiversity Information Standards") Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. BDQ Supplemental Information. Biodiversity Information Standards (TDWG). <https://rs.tdwg.org/bdq/doc/supplement/2026-12-14>
+[TDWG](<../../index.md#glossary_TDWG> "Biodiversity Information Standards") Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. BDQ Supplemental Information. Biodiversity Information Standards (TDWG). <https://rs.tdwg.org/bdq/doc/supplement/2026-12-15>
 
 **Biodiversity Information Standards (TDWG)**
 

@@ -2975,7 +2975,7 @@ This tests for records that have no taxonomic (NAME) information. If there is an
 ###  VALIDATION_TAXON_UNAMBIGUOUS
 
 ####  Validation dwc:Taxon Unambiguous
-https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-12-15
 Acts upon  SingleRecord
 
 #### Description
@@ -3015,7 +3015,7 @@ bdquc:Taxon-Management, bdquc:Alien-Species, bdquc:Spatial-Temporal_Patterns
 
 #### Notes
 
-There are any number of potential controlled vocabularies that might be used for this Test, including local vocabularies and taxon specific vocabularies. If dwc:scientificNameID is bdqval:Empty, use dwc:scientificName and dwc:cultivarEpithet to search for a unique taxon. If dwc:scientificName is bdqval:Empty, check with the terms that form atomic parts of it (dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship), and if more than one match is found, use the remaining terms to try to disambiguate to a single Taxon record. The terms dwc:subgenus, dwc:genus, dwc:family, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:scientificNameID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID should not be used to make a match if dwc:scientificNameID and dwc:scientificName or dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship are bdqval:Empty. Note that Test VALIDATION_SCIENTIFICNAME_FOUND (3f335517-f442-4b98-b149-1e87ff16de45) is a more specific Test for a subset of Information Elements from this Test. At the time of the public review, no bdqval:sourceAuthority known to TG2 offers a service that implementations can query automatically for cultivar names: the Australian Plant Name Index (APNI) lists cultivar names, but it does not have API support for automated requests on cultivar names. The Test validation data therefore has no case with dwc:cultivarEpithet (see the BDQ Supplement). The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).
+There are any number of potential controlled vocabularies that might be used for this Test, including local vocabularies and taxon specific vocabularies. If dwc:scientificNameID is bdqval:Empty, use dwc:scientificName and dwc:cultivarEpithet to search for a unique taxon. If dwc:scientificName is bdqval:Empty, check with the terms that form atomic parts of it (dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship), and if more than one match is found, use the remaining terms to try to disambiguate to a single Taxon record. The terms dwc:subgenus, dwc:genus, dwc:family, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:scientificNameID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID should not be used to make a match if dwc:scientificNameID and dwc:scientificName or dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship are bdqval:Empty. Note that Test VALIDATION_SCIENTIFICNAME_FOUND (3f335517-f442-4b98-b149-1e87ff16de45) is a more specific Test for a subset of Information Elements from this Test. At the time of the public review, no bdqval:sourceAuthority known to TG2 offers a service that implementations can query automatically for cultivar names: the Australian Plant Name Index (APNI) no longer includes cultivar names, which for Australia are now listed by the Australian Cultivar Registration Authority, which does not have an API. The Test validation data therefore has no case with dwc:cultivarEpithet (see the BDQ Supplement). The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************
@@ -8944,7 +8944,7 @@ https://doi.org/10.3897/biss.4.50889
 
 **To cite this document specifically, use the following:**
 
-TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. BDQ Tests Quick Reference Guide. Biodiversity Information Standards (TDWG). <https://rs.tdwg.org/bdqtest/doc/qrg/2026-12-14>
+TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. BDQ Tests Quick Reference Guide. Biodiversity Information Standards (TDWG). <https://rs.tdwg.org/bdqtest/doc/qrg/2026-12-15>
 
 **Biodiversity Information Standards (TDWG)**
 
