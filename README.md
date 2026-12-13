@@ -1,6 +1,16 @@
 # [Biodiversity Data Quality (BDQ) Interest Group](https://tdwg.github.io/bdq/)
+
 ![Giant Bulldog Ant](https://farm2.staticflickr.com/1844/44189503481_19f768abfb.jpg)
-## Rationale
+
+## Draft BDQ Standard 
+
+A product of Task Group 2 of the BDQ Interest Group, **The Draft Biodiversity Data Quality (BDQ) Standard** is currently a draft under review:
+
+* The [Draft BDQ Standard](https://bdq.tdwg.org/draft/)
+* Guidance for the (pending) public review of the draft standard: [Public Review](https://bdq.tdwg.org/draft/README.html)
+* [Notes to the BDQ Review Manager](https://github.com/tdwg/bdq/issues/306)
+
+## Rationale for the BDQ Interest Group
 
 The goal of this Interest Group is to discuss, determine, formalize and standardize concepts, problems, policies, metadata, methodologies and mechanisms related to Biodiversity Data Quality, collaboratively and incrementally, and to promote associated best practices throughout the Biodiversity Informatics community. Data quality is a major concern in Biodiversity Informatics. The distributed nature of data acquisition and digitization, the specific difficulties imposed by some of the data sub-domains, such as taxonomic data and geographic data, among other aspects, make it important to discuss data quality in biodiversity so that data made available in portals and other systems can be used for various purposes such as education, science, and decision making. Although several initiatives in the Biodiversity Informatics community have been striving to develop tools and best practices about Data Quality, we lack a common background and consensus related to concepts, metadata, policies, and methodologies that would increase the synergy in achieving solutions for improving the fitness-for-use of biodiversity data. In this Interest Group we want to develop this common background and help standardize the way to deal with Data Quality in the Biodiversity Informatics community, avoiding duplication of efforts and sharing knowledge and solutions.
 
@@ -14,14 +24,6 @@ You can join the group's mailing list at http://lists.tdwg.org/mailman/listinfo/
 ## Documentation
 
 All Interest Group and Task Group documents are linked on the [**Interest Group's Wiki**.](https://github.com/tdwg/bdq/wiki)
-
-## Draft BDQ Standard 
-
-The Draft Biodiversity Data Quality (BDQ) Standard is currently a [draft under review](https://bdq.tdwg.org/draft/),
-
-* Entry point for the (pending) public review of the draft standard: [Public Review](https://bdq.tdwg.org/draft/README.html)
-* [Notes to the BDQ Review Manager](https://github.com/tdwg/bdq/issues/306)
-* Draft Standard in [markdown on github](https://github.com/tdwg/bdq/tree/master/tg2/_review)
 
 ## Task Groups
 
