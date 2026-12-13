@@ -848,7 +848,7 @@ See also:
 
 #### 7.2.1 Unit Tests (non-normative)
 
-When implementing a Test, implementors are encouraged to use a test-driven development approach, where they first create unit tests for a Test implementation covering each expected path in the specification, as well as edge cases, and then implement the Test internals to pass those unit tests.  This strategy helps ensure that the Test is implemented correctly and that it responds correctly to a variety of test cases, including edge cases.  
+When implementing a Test, implementers are encouraged to use a test-driven development approach, where they first create unit tests for a Test implementation covering each expected path in the specification, as well as edge cases, and then implement the Test internals to pass those unit tests.  This strategy helps ensure that the Test is implemented correctly and that it responds correctly to a variety of test cases, including edge cases.  
 
 Unit tests, however, are integral parts of the code base for a test implementation and thus do not provide a basis for confirming that different test implementations in different languages behave in the same ways when presented with identical inputs.  An implementation independent conformance testing dataset is needed for this purpose.
 

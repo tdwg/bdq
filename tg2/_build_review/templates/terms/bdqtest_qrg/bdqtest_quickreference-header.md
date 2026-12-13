@@ -5,7 +5,7 @@
 
 {comment}
 
-<!--- Note: This document deliberately diverges from many of the SHOULD expecations of section 3.2.3 Layout and style of the SDS for the express purpose of simplicity. Some header values have been included in the first paragraph of text, others have been omitted, a table of contents has been omitted, the introduction and abstract are combined, the introduction is not given a heading, and, in consequence, headings are not numbered. --->
+<!--- Note: This document deliberately diverges from many of the SHOULD expectations of section 3.2.3 Layout and style of the SDS for the express purpose of simplicity. Some header values have been included in the first paragraph of text, others have been omitted, a table of contents has been omitted, the introduction and abstract are combined, the introduction is not given a heading, and, in consequence, headings are not numbered. --->
 
 This document is intended to be an easy-to-read reference for the Tests maintained as part of the TDWG standard [BDQ]({standard_iri}) produced by the {creator} and maintained by the {maintainer}. This document lists the BDQ Tests, described by the [Terms Used in the BDQ Tests Quick Reference Guide](bdqtest_qrg_term_descriptions.md). Definitions, comments, and examples may include namespace abbreviations (e.g., `bdqval:`, `dwc:`). These are required as the meaning for the word is defined specifically in that namespace. Thus, `dwc:Event` means Event as defined by Darwin Core at [https://dwc.tdwg.org/terms/#event](https://dwc.tdwg.org/terms/#event).
 
