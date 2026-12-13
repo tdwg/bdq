@@ -112,11 +112,11 @@
 
 <https://rs.tdwg.org/bdqtest/method/06f9faab-102a-452a-b6e0-4eafd8d7e71d> a bdqffdq:ValidationMethod ;
     rdfs:label "ValidationMethod: VALIDATION_PHYLUM_FOUND with Specification: Specification for: VALIDATION_PHYLUM_FOUND" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/06f9faab-102a-452a-b6e0-4eafd8d7e71d-2026-11-23> ;
-    dcterms:modified "2026-11-23"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/06f9faab-102a-452a-b6e0-4eafd8d7e71d-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:06f9faab-102a-452a-b6e0-4eafd8d7e71d> ;
     skos:historyNote "Source: iDigBio" ;
-    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L130",
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L147",
         "Example Implementations: Kurator/FilteredPush sci_name_qc Library (Morris & Dou 2026)",
         "TG2 Validation NAME CODED Test VOCABULARY Conformance Parameterized CORE" ;
     skos:prefLabel "ValidationMethod: VALIDATION_PHYLUM_FOUND with Specification: Specification for: VALIDATION_PHYLUM_FOUND" ;
@@ -151,11 +151,11 @@
 
 <https://rs.tdwg.org/bdqtest/method/0997d841-9db9-40a8-b6ec-5867e9091532> a bdqffdq:ValidationMethod ;
     rdfs:label "ValidationMethod: VALIDATION_FAMILY_FOUND with Specification: Specification for: VALIDATION_FAMILY_FOUND" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/0997d841-9db9-40a8-b6ec-5867e9091532-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/0997d841-9db9-40a8-b6ec-5867e9091532-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:0997d841-9db9-40a8-b6ec-5867e9091532> ;
     skos:historyNote "Source: iDigBio" ;
-    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L171",
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L183",
         "Example Implementations: Kurator/FilteredPush sci_name_qc Library (Morris & Dou 2026)",
         "TG2 Validation NAME CODED Test VOCABULARY Conformance Parameterized CORE" ;
     skos:prefLabel "ValidationMethod: VALIDATION_FAMILY_FOUND with Specification: Specification for: VALIDATION_FAMILY_FOUND" ;
@@ -186,11 +186,13 @@
 
 <https://rs.tdwg.org/bdqtest/method/0dacd2f5-591c-47c1-9d05-2de81675b6cc> a bdqffdq:IssueMethod ;
     rdfs:label "IssueMethod: ISSUE_ANNOTATION_NOTEMPTY with Specification: Specification for: ISSUE_ANNOTATION_NOTEMPTY" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/0dacd2f5-591c-47c1-9d05-2de81675b6cc-2026-12-12> ;
-    dcterms:modified "2026-12-12"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/0dacd2f5-591c-47c1-9d05-2de81675b6cc-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:0dacd2f5-591c-47c1-9d05-2de81675b6cc> ;
     skos:historyNote "Source: ALA, Lee Belbin" ;
-    skos:note "TG2 Issue OTHER Test CORE" ;
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/90f1712668df9ce8bc8faeaac5a70089b79353b8/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L3184",
+        "Example Implementations: Kurator/FilteredPush rec_occur_qc Library (Morris 2026d)",
+        "TG2 Issue OTHER Test CORE" ;
     skos:prefLabel "IssueMethod: ISSUE_ANNOTATION_NOTEMPTY with Specification: Specification for: ISSUE_ANNOTATION_NOTEMPTY" ;
     bdqffdq:forIssue bdqtest:fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1 ;
     bdqffdq:hasSpecification <https://rs.tdwg.org/bdqtest/specification/1999e4e0-ce3a-46e3-b131-24412bd94bd1> .
@@ -265,11 +267,13 @@
 
 <https://rs.tdwg.org/bdqtest/method/104854fb-68a4-41cc-8fa5-1ab76fbaa93b> a bdqffdq:MeasurementMethod ;
     rdfs:label "MeasurementMethod: MEASURE_VALIDATIONTESTS_NOTCOMPLIANT with Specification: Specification for: MEASURE_VALIDATIONTESTS_NOTCOMPLIANT" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/104854fb-68a4-41cc-8fa5-1ab76fbaa93b-2026-11-17> ;
-    dcterms:modified "2026-11-17"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/104854fb-68a4-41cc-8fa5-1ab76fbaa93b-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:104854fb-68a4-41cc-8fa5-1ab76fbaa93b> ;
     skos:historyNote "Source: Lee Belbin" ;
-    skos:note "TG2 Measure NAME SPACE TIME OTHER Test CORE" ;
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.0/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L3105",
+        "Example Implementations: Kurator/FilteredPush rec_occur_qc Library (Morris 2026d)",
+        "TG2 Measure NAME SPACE TIME OTHER Test CORE" ;
     skos:prefLabel "MeasurementMethod: MEASURE_VALIDATIONTESTS_NOTCOMPLIANT with Specification: Specification for: MEASURE_VALIDATIONTESTS_NOTCOMPLIANT" ;
     bdqffdq:forMeasure bdqtest:453844ae-9df4-439f-8e24-c52498eca84a ;
     bdqffdq:hasSpecification <https://rs.tdwg.org/bdqtest/specification/1a7adc4a-58ee-480c-9765-3834ea433bf0> .
@@ -478,11 +482,11 @@
 
 <https://rs.tdwg.org/bdqtest/method/275ae9b2-4085-4946-9580-6a63844174cd> a bdqffdq:ValidationMethod ;
     rdfs:label "ValidationMethod: VALIDATION_SCIENTIFICNAME_FOUND with Specification: Specification for: VALIDATION_SCIENTIFICNAME_FOUND" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/275ae9b2-4085-4946-9580-6a63844174cd-2026-11-20> ;
-    dcterms:modified "2026-11-20"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/275ae9b2-4085-4946-9580-6a63844174cd-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:275ae9b2-4085-4946-9580-6a63844174cd> ;
     skos:historyNote "Source: ALA" ;
-    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L212",
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L219",
         "Example Implementations: Kurator/FilteredPush sci_name_qc Library (Morris & Dou 2026)",
         "TG2 Validation NAME CODED Test VOCABULARY Conformance Parameterized CORE" ;
     skos:prefLabel "ValidationMethod: VALIDATION_SCIENTIFICNAME_FOUND with Specification: Specification for: VALIDATION_SCIENTIFICNAME_FOUND" ;
@@ -650,11 +654,11 @@
 
 <https://rs.tdwg.org/bdqtest/method/316da14e-9477-4319-bd2c-c201f3b0f461> a bdqffdq:AmendmentMethod ;
     rdfs:label "AmendmentMethod: AMENDMENT_SCIENTIFICNAMEID_FROM_TAXON with Specification: Specification for: AMENDMENT_SCIENTIFICNAMEID_FROM_TAXON" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/316da14e-9477-4319-bd2c-c201f3b0f461-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/316da14e-9477-4319-bd2c-c201f3b0f461-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:316da14e-9477-4319-bd2c-c201f3b0f461> ;
     skos:historyNote "Source: FP-Akka" ;
-    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L393",
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L397",
         "Example Implementations: Kurator/FilteredPush sci_name_qc Library (Morris & Dou 2026), Arctos, MCZbase, Symbiota",
         "TG2 Amendment NAME CODED Test VOCABULARY Conformance Parameterized CORE" ;
     skos:prefLabel "AmendmentMethod: AMENDMENT_SCIENTIFICNAMEID_FROM_TAXON with Specification: Specification for: AMENDMENT_SCIENTIFICNAMEID_FROM_TAXON" ;
@@ -818,11 +822,13 @@
 
 <https://rs.tdwg.org/bdqtest/method/3dcd847e-25bf-4ae2-8428-8e74e054d9e6> a bdqffdq:MeasurementMethod ;
     rdfs:label "MeasurementMethod: MEASURE_AMENDMENTS_PROPOSED with Specification: Specification for: MEASURE_AMENDMENTS_PROPOSED" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/3dcd847e-25bf-4ae2-8428-8e74e054d9e6-2026-11-17> ;
-    dcterms:modified "2026-11-17"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/3dcd847e-25bf-4ae2-8428-8e74e054d9e6-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:3dcd847e-25bf-4ae2-8428-8e74e054d9e6> ;
     skos:historyNote "Source: John Wieczorek" ;
-    skos:note "TG2 Measure NAME SPACE TIME OTHER Test CORE" ;
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.0/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L3151",
+        "Example Implementations: Kurator/FilteredPush rec_occur_qc Library (Morris 2026d)",
+        "TG2 Measure NAME SPACE TIME OTHER Test CORE" ;
     skos:prefLabel "MeasurementMethod: MEASURE_AMENDMENTS_PROPOSED with Specification: Specification for: MEASURE_AMENDMENTS_PROPOSED" ;
     bdqffdq:forMeasure bdqtest:03049fe5-a575-404f-b564-ae63f5a1cf8b ;
     bdqffdq:hasSpecification <https://rs.tdwg.org/bdqtest/specification/7e365897-cfc0-413e-a613-99c6050edc4b> .
@@ -956,11 +962,11 @@
 
 <https://rs.tdwg.org/bdqtest/method/55b60dd8-7054-4736-b9ac-88bef8967fb2> a bdqffdq:ValidationMethod ;
     rdfs:label "ValidationMethod: VALIDATION_TAXON_UNAMBIGUOUS with Specification: Specification for: VALIDATION_TAXON_UNAMBIGUOUS" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/55b60dd8-7054-4736-b9ac-88bef8967fb2-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/55b60dd8-7054-4736-b9ac-88bef8967fb2-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:55b60dd8-7054-4736-b9ac-88bef8967fb2> ;
     skos:historyNote "Source: ALA, GBIF, CRIA" ;
-    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L792",
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L795",
         "Example Implementations: Kurator/FilteredPush sci_name_qc Library (Morris & Dou 2026)",
         "TG2 Validation NAME CODED Test VOCABULARY Conformance Parameterized CORE" ;
     skos:prefLabel "ValidationMethod: VALIDATION_TAXON_UNAMBIGUOUS with Specification: Specification for: VALIDATION_TAXON_UNAMBIGUOUS" ;
@@ -991,11 +997,11 @@
 
 <https://rs.tdwg.org/bdqtest/method/5a6eaed2-00bd-41ce-9531-ebeb986a3517> a bdqffdq:AmendmentMethod ;
     rdfs:label "AmendmentMethod: AMENDMENT_SCIENTIFICNAME_FROM_SCIENTIFICNAMEID with Specification: Specification for: AMENDMENT_SCIENTIFICNAME_FROM_SCIENTIFICNAMEID" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/5a6eaed2-00bd-41ce-9531-ebeb986a3517-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/5a6eaed2-00bd-41ce-9531-ebeb986a3517-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:5a6eaed2-00bd-41ce-9531-ebeb986a3517> ;
     skos:historyNote "Source: iDigBio" ;
-    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1152",
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1170",
         "Example Implementations: Kurator/FilteredPush sci_name_qc Library (Morris & Dou 2026)",
         "TG2 Amendment NAME CODED Test VOCABULARY Completeness Parameterized CORE" ;
     skos:prefLabel "AmendmentMethod: AMENDMENT_SCIENTIFICNAME_FROM_SCIENTIFICNAMEID with Specification: Specification for: AMENDMENT_SCIENTIFICNAME_FROM_SCIENTIFICNAMEID" ;
@@ -1311,10 +1317,10 @@
 
 <https://rs.tdwg.org/bdqtest/method/6d096b24-0eb1-4e6e-804f-6810e781d16f> a bdqffdq:ValidationMethod ;
     rdfs:label "ValidationMethod: VALIDATION_CLASS_FOUND with Specification: Specification for: VALIDATION_CLASS_FOUND" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/6d096b24-0eb1-4e6e-804f-6810e781d16f-2026-11-20> ;
-    dcterms:modified "2026-11-20"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/6d096b24-0eb1-4e6e-804f-6810e781d16f-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:6d096b24-0eb1-4e6e-804f-6810e781d16f> ;
-    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1345",
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1386",
         "Example Implementations: Kurator/FilteredPush sci_name_qc Library (Morris & Dou 2026)",
         "TG2 Validation NAME CODED Test VOCABULARY Conformance Parameterized CORE" ;
     skos:prefLabel "ValidationMethod: VALIDATION_CLASS_FOUND with Specification: Specification for: VALIDATION_CLASS_FOUND" ;
@@ -1359,11 +1365,11 @@
 
 <https://rs.tdwg.org/bdqtest/method/7072bf93-bffc-4d83-ad51-b351c6e53260> a bdqffdq:ValidationMethod ;
     rdfs:label "ValidationMethod: VALIDATION_KINGDOM_FOUND with Specification: Specification for: VALIDATION_KINGDOM_FOUND" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/7072bf93-bffc-4d83-ad51-b351c6e53260-2026-11-20> ;
-    dcterms:modified "2026-11-20"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/7072bf93-bffc-4d83-ad51-b351c6e53260-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:7072bf93-bffc-4d83-ad51-b351c6e53260> ;
     skos:historyNote "Source: GBIF" ;
-    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1386",
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1422",
         "Example Implementations: Kurator/FilteredPush sci_name_qc Library (Morris & Dou 2026)",
         "TG2 Validation NAME CODED Test VOCABULARY Conformance Parameterized CORE" ;
     skos:prefLabel "ValidationMethod: VALIDATION_KINGDOM_FOUND with Specification: Specification for: VALIDATION_KINGDOM_FOUND" ;
@@ -1429,11 +1435,11 @@
 
 <https://rs.tdwg.org/bdqtest/method/79096434-5b55-40e1-9afb-e138a11f82ba> a bdqffdq:ValidationMethod ;
     rdfs:label "ValidationMethod: VALIDATION_ORDER_FOUND with Specification: Specification for: VALIDATION_ORDER_FOUND" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/79096434-5b55-40e1-9afb-e138a11f82ba-2026-11-20> ;
-    dcterms:modified "2026-11-20"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/79096434-5b55-40e1-9afb-e138a11f82ba-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:79096434-5b55-40e1-9afb-e138a11f82ba> ;
     skos:historyNote "Source: iDigBio" ;
-    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1459",
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1490",
         "Example Implementations: Kurator/FilteredPush sci_name_qc Library (Morris & Dou 2026)",
         "TG2 Validation NAME CODED Test VOCABULARY Conformance Parameterized CORE" ;
     skos:prefLabel "ValidationMethod: VALIDATION_ORDER_FOUND with Specification: Specification for: VALIDATION_ORDER_FOUND" ;
@@ -2074,11 +2080,11 @@
 
 <https://rs.tdwg.org/bdqtest/method/b6cb27ac-e9b8-4a0c-b986-3e34069d8449> a bdqffdq:ValidationMethod ;
     rdfs:label "ValidationMethod: VALIDATION_GENUS_FOUND with Specification: Specification for: VALIDATION_GENUS_FOUND" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/b6cb27ac-e9b8-4a0c-b986-3e34069d8449-2026-11-20> ;
-    dcterms:modified "2026-11-20"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/b6cb27ac-e9b8-4a0c-b986-3e34069d8449-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:b6cb27ac-e9b8-4a0c-b986-3e34069d8449> ;
     skos:historyNote "Source: iDigBio" ;
-    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1999",
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L2024",
         "Example Implementations: Kurator/FilteredPush sci_name_qc Library (Morris & Dou 2026)",
         "TG2 Validation NAME CODED Test VOCABULARY Conformance Parameterized CORE" ;
     skos:prefLabel "ValidationMethod: VALIDATION_GENUS_FOUND with Specification: Specification for: VALIDATION_GENUS_FOUND" ;
@@ -2098,11 +2104,11 @@
 
 <https://rs.tdwg.org/bdqtest/method/b751c2ed-11a5-4bff-9c37-1eccc8138191> a bdqffdq:ValidationMethod ;
     rdfs:label "ValidationMethod: VALIDATION_CLASSIFICATION_CONSISTENT with Specification: Specification for: VALIDATION_CLASSIFICATION_CONSISTENT" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/b751c2ed-11a5-4bff-9c37-1eccc8138191-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/b751c2ed-11a5-4bff-9c37-1eccc8138191-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:b751c2ed-11a5-4bff-9c37-1eccc8138191> ;
     skos:historyNote "Source: TG2-Gainesville" ;
-    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L2563",
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L2628",
         "Example Implementations: Kurator/FilteredPush sci_name_qc Library (Morris & Dou 2026)",
         "TG2 Validation NAME CODED Test VOCABULARY Consistency Parameterized CORE" ;
     skos:prefLabel "ValidationMethod: VALIDATION_CLASSIFICATION_CONSISTENT with Specification: Specification for: VALIDATION_CLASSIFICATION_CONSISTENT" ;
@@ -2391,11 +2397,13 @@
 
 <https://rs.tdwg.org/bdqtest/method/d1a8d273-8cd0-4f64-bcd4-1c3d2a42ccfa> a bdqffdq:MeasurementMethod ;
     rdfs:label "MeasurementMethod: MEASURE_VALIDATIONTESTS_PREREQUISITESNOTMET with Specification: Specification for: MEASURE_VALIDATIONTESTS_PREREQUISITESNOTMET" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/d1a8d273-8cd0-4f64-bcd4-1c3d2a42ccfa-2026-11-17> ;
-    dcterms:modified "2026-11-17"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/d1a8d273-8cd0-4f64-bcd4-1c3d2a42ccfa-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:d1a8d273-8cd0-4f64-bcd4-1c3d2a42ccfa> ;
     skos:historyNote "Source: TG2-Gainesville" ;
-    skos:note "TG2 Measure NAME SPACE TIME OTHER Test CORE" ;
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.0/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L3128",
+        "Example Implementations: Kurator/FilteredPush rec_occur_qc Library (Morris 2026d)",
+        "TG2 Measure NAME SPACE TIME OTHER Test CORE" ;
     skos:prefLabel "MeasurementMethod: MEASURE_VALIDATIONTESTS_PREREQUISITESNOTMET with Specification: Specification for: MEASURE_VALIDATIONTESTS_PREREQUISITESNOTMET" ;
     bdqffdq:forMeasure bdqtest:49a94636-a562-4e6b-803c-665c80628a3d ;
     bdqffdq:hasSpecification <https://rs.tdwg.org/bdqtest/specification/aefe88ed-6d3a-4824-8c4a-a75714cb0351> .
@@ -2413,11 +2421,13 @@
 
 <https://rs.tdwg.org/bdqtest/method/d25368be-5f39-4a47-adf3-9c1293499599> a bdqffdq:MeasurementMethod ;
     rdfs:label "MeasurementMethod: MEASURE_VALIDATIONTESTS_COMPLIANT with Specification: Specification for: MEASURE_VALIDATIONTESTS_COMPLIANT" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/d25368be-5f39-4a47-adf3-9c1293499599-2026-11-17> ;
-    dcterms:modified "2026-11-17"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/d25368be-5f39-4a47-adf3-9c1293499599-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:d25368be-5f39-4a47-adf3-9c1293499599> ;
     skos:historyNote "Source: TG2-Gainesville" ;
-    skos:note "TG2 Measure NAME SPACE OTHER Test CORE" ;
+    skos:note "Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.0/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L3083",
+        "Example Implementations: Kurator/FilteredPush rec_occur_qc Library (Morris 2026d)",
+        "TG2 Measure NAME SPACE OTHER Test CORE" ;
     skos:prefLabel "MeasurementMethod: MEASURE_VALIDATIONTESTS_COMPLIANT with Specification: Specification for: MEASURE_VALIDATIONTESTS_COMPLIANT" ;
     bdqffdq:forMeasure bdqtest:45fb49eb-4a1b-4b49-876f-15d5034dfc73 ;
     bdqffdq:hasSpecification <https://rs.tdwg.org/bdqtest/specification/b611e1b1-cbf5-405c-b24d-24e9a649cbf0> .
@@ -2759,8 +2769,8 @@
 
 <https://rs.tdwg.org/bdqtest/method/f2f40350-4081-4402-8b2b-95f9ad8893a7> a bdqffdq:ValidationMethod ;
     rdfs:label "ValidationMethod: VALIDATION_SCIENTIFICNAMEID_COMPLETE with Specification: Specification for: VALIDATION_SCIENTIFICNAMEID_COMPLETE" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/f2f40350-4081-4402-8b2b-95f9ad8893a7-2026-11-20> ;
-    dcterms:modified "2026-11-20"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/method/version/f2f40350-4081-4402-8b2b-95f9ad8893a7-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:f2f40350-4081-4402-8b2b-95f9ad8893a7> ;
     skos:historyNote "Source: TG2 December 2023" ;
     skos:note "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L2903",
@@ -3010,8 +3020,8 @@
 
 <https://rs.tdwg.org/bdqtest/policy/0348eccf-fc7f-49b3-88b6-1d911e98cbbb> a bdqffdq:ValidationPolicy ;
     rdfs:label "ValidationPolicy: (51) validations  in UseCase bdquc:Spatial-Temporal_Patterns" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/0348eccf-fc7f-49b3-88b6-1d911e98cbbb-2026-11-23> ;
-    dcterms:modified "2026-11-23"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/0348eccf-fc7f-49b3-88b6-1d911e98cbbb-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:0348eccf-fc7f-49b3-88b6-1d911e98cbbb> ;
     skos:prefLabel "ValidationPolicy: (51) validations  in UseCase bdquc:Spatial-Temporal_Patterns" ;
     bdqffdq:hasUseCase bdquc:Spatial-Temporal_Patterns ;
@@ -3069,8 +3079,8 @@
 
 <https://rs.tdwg.org/bdqtest/policy/3a640869-d2ea-4447-8e42-06ddb217066c> a bdqffdq:ValidationPolicy ;
     rdfs:label "ValidationPolicy: (32) validations  in UseCase bdquc:Alien-Species" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/3a640869-d2ea-4447-8e42-06ddb217066c-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/3a640869-d2ea-4447-8e42-06ddb217066c-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:3a640869-d2ea-4447-8e42-06ddb217066c> ;
     skos:prefLabel "ValidationPolicy: (32) validations  in UseCase bdquc:Alien-Species" ;
     bdqffdq:hasUseCase bdquc:Alien-Species ;
@@ -3119,8 +3129,8 @@
 
 <https://rs.tdwg.org/bdqtest/policy/60c7e911-e72e-421f-be9b-4fb81eef1a54> a bdqffdq:AmendmentPolicy ;
     rdfs:label "AmendmentPolicy: (5) amendments  in UseCase bdquc:Species-Distribution-Modeling-Trees" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/60c7e911-e72e-421f-be9b-4fb81eef1a54-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/60c7e911-e72e-421f-be9b-4fb81eef1a54-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:60c7e911-e72e-421f-be9b-4fb81eef1a54> ;
     bdqffdq:hasUseCase bdquc:Species-Distribution-Modeling-Trees ;
     bdqffdq:includedInPolicy bdqtest:07c28ace-561a-476e-a9b9-3d5ad6e35933,
@@ -3210,8 +3220,8 @@
 
 <https://rs.tdwg.org/bdqtest/policy/962109a0-205f-4ea9-b7df-39ad3a5fc503> a bdqffdq:MeasurementPolicy ;
     rdfs:label "MeasurementPolicy: (107) measures  in UseCase bdquc:Spatial-Temporal_Patterns" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/962109a0-205f-4ea9-b7df-39ad3a5fc503-2026-11-24> ;
-    dcterms:modified "2026-11-24"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/962109a0-205f-4ea9-b7df-39ad3a5fc503-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:962109a0-205f-4ea9-b7df-39ad3a5fc503> ;
     bdqffdq:hasUseCase bdquc:Spatial-Temporal_Patterns ;
     bdqffdq:includedInPolicy bdqtest:0028ef9a-6553-467b-a344-90327ed2babf,
@@ -3324,8 +3334,8 @@
 
 <https://rs.tdwg.org/bdqtest/policy/966d36a1-f90b-4c0b-a7f7-ff3e8b547b7b> a bdqffdq:IssuePolicy ;
     rdfs:label "IssuePolicy: (1) issues  in UseCase bdquc:Taxon-Management" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/966d36a1-f90b-4c0b-a7f7-ff3e8b547b7b-2026-12-12> ;
-    dcterms:modified "2026-12-12"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/966d36a1-f90b-4c0b-a7f7-ff3e8b547b7b-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:966d36a1-f90b-4c0b-a7f7-ff3e8b547b7b> ;
     bdqffdq:hasUseCase bdquc:Taxon-Management ;
     bdqffdq:includedInPolicy bdqtest:fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1 .
@@ -3365,8 +3375,8 @@
 
 <https://rs.tdwg.org/bdqtest/policy/9c87ce41-04a3-45e6-83d3-95ec70ae553f> a bdqffdq:ValidationPolicy ;
     rdfs:label "ValidationPolicy: (19) validations  in UseCase bdquc:Taxon-Management" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/9c87ce41-04a3-45e6-83d3-95ec70ae553f-2026-11-23> ;
-    dcterms:modified "2026-11-23"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/9c87ce41-04a3-45e6-83d3-95ec70ae553f-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:9c87ce41-04a3-45e6-83d3-95ec70ae553f> ;
     skos:prefLabel "ValidationPolicy: (19) validations  in UseCase bdquc:Taxon-Management" ;
     bdqffdq:hasUseCase bdquc:Taxon-Management ;
@@ -3392,8 +3402,8 @@
 
 <https://rs.tdwg.org/bdqtest/policy/bf24b955-7497-4d9e-b42e-2706e5bf0d48> a bdqffdq:AmendmentPolicy ;
     rdfs:label "AmendmentPolicy: (10) amendments  in UseCase bdquc:Alien-Species" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/bf24b955-7497-4d9e-b42e-2706e5bf0d48-2026-11-23> ;
-    dcterms:modified "2026-11-23"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/bf24b955-7497-4d9e-b42e-2706e5bf0d48-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:bf24b955-7497-4d9e-b42e-2706e5bf0d48> ;
     bdqffdq:hasUseCase bdquc:Alien-Species ;
     bdqffdq:includedInPolicy bdqtest:07c28ace-561a-476e-a9b9-3d5ad6e35933,
@@ -3409,8 +3419,8 @@
 
 <https://rs.tdwg.org/bdqtest/policy/c06368d9-fff3-4b51-8283-e0e4803d1cf3> a bdqffdq:IssuePolicy ;
     rdfs:label "IssuePolicy: (2) issues  in UseCase bdquc:Alien-Species" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/c06368d9-fff3-4b51-8283-e0e4803d1cf3-2026-12-12> ;
-    dcterms:modified "2026-12-12"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/c06368d9-fff3-4b51-8283-e0e4803d1cf3-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:c06368d9-fff3-4b51-8283-e0e4803d1cf3> ;
     bdqffdq:hasUseCase bdquc:Alien-Species ;
     bdqffdq:includedInPolicy bdqtest:acc8dff2-d8d1-483a-946d-65a02a452700,
@@ -3418,8 +3428,8 @@
 
 <https://rs.tdwg.org/bdqtest/policy/d001ff0b-ade0-4a73-b281-e92ae0129bec> a bdqffdq:ValidationPolicy ;
     rdfs:label "ValidationPolicy: (17) validations  in UseCase bdquc:Species-Distribution-Modeling-Trees" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/d001ff0b-ade0-4a73-b281-e92ae0129bec-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/d001ff0b-ade0-4a73-b281-e92ae0129bec-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:d001ff0b-ade0-4a73-b281-e92ae0129bec> ;
     skos:prefLabel "ValidationPolicy: (17) validations  in UseCase bdquc:Species-Distribution-Modeling-Trees" ;
     bdqffdq:hasUseCase bdquc:Species-Distribution-Modeling-Trees ;
@@ -3443,8 +3453,8 @@
 
 <https://rs.tdwg.org/bdqtest/policy/f03dcc89-5e2b-41bc-b1d8-5a319fb18d22> a bdqffdq:AmendmentPolicy ;
     rdfs:label "AmendmentPolicy: (22) amendments  in UseCase bdquc:Spatial-Temporal_Patterns" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/f03dcc89-5e2b-41bc-b1d8-5a319fb18d22-2026-11-23> ;
-    dcterms:modified "2026-11-23"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/f03dcc89-5e2b-41bc-b1d8-5a319fb18d22-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:f03dcc89-5e2b-41bc-b1d8-5a319fb18d22> ;
     bdqffdq:hasUseCase bdquc:Spatial-Temporal_Patterns ;
     bdqffdq:includedInPolicy bdqtest:0345b325-836d-4235-96d0-3b5caf150fc0,
@@ -3472,8 +3482,8 @@
 
 <https://rs.tdwg.org/bdqtest/policy/f44333a6-6c09-42f7-bb14-82540abcbff5> a bdqffdq:AmendmentPolicy ;
     rdfs:label "AmendmentPolicy: (3) amendments  in UseCase bdquc:Taxon-Management" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/f44333a6-6c09-42f7-bb14-82540abcbff5-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/f44333a6-6c09-42f7-bb14-82540abcbff5-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:f44333a6-6c09-42f7-bb14-82540abcbff5> ;
     bdqffdq:hasUseCase bdquc:Taxon-Management ;
     bdqffdq:includedInPolicy bdqtest:431467d6-9b4b-48fa-a197-cd5379f5e889,
@@ -3482,8 +3492,8 @@
 
 <https://rs.tdwg.org/bdqtest/policy/fb38e63c-daaa-45da-abc3-7fe967dc4092> a bdqffdq:MeasurementPolicy ;
     rdfs:label "MeasurementPolicy: (42) measures  in UseCase bdquc:Taxon-Management" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/fb38e63c-daaa-45da-abc3-7fe967dc4092-2026-11-17> ;
-    dcterms:modified "2026-11-17"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/policy/version/fb38e63c-daaa-45da-abc3-7fe967dc4092-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:fb38e63c-daaa-45da-abc3-7fe967dc4092> ;
     bdqffdq:hasUseCase bdquc:Taxon-Management ;
     bdqffdq:includedInPolicy bdqtest:012eade5-fc64-458a-a13a-a614491bf4e0,
@@ -3560,11 +3570,11 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
     rdfs:label "Transposed" .
 
 <https://rs.tdwg.org/bdqtest/argument/0127389b-a68d-4393-a84c-aa9c690bd0e7> a bdqffdq:Argument ;
-    rdfs:label "Default value for bdqval:sourceAuthority:\"GBIF Backbone Taxonomy\"" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/0127389b-a68d-4393-a84c-aa9c690bd0e7-2024-08-18> ;
-    dcterms:modified "2024-08-18"^^xsd:date ;
+    rdfs:label "Default value for bdqval:sourceAuthority:\"CatalogOfLife:Latest\"" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/0127389b-a68d-4393-a84c-aa9c690bd0e7-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:0127389b-a68d-4393-a84c-aa9c690bd0e7> ;
-    bdqffdq:hasArgumentValue "GBIF Backbone Taxonomy" ;
+    bdqffdq:hasArgumentValue "CatalogOfLife:Latest" ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/030797c0-0b00-4272-9219-16d701e9da7c> a bdqffdq:Argument ;
@@ -3608,11 +3618,11 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
     bdqffdq:hasParameter bdqval:earliestValidDate .
 
 <https://rs.tdwg.org/bdqtest/argument/146784a4-b53c-4245-a813-c41896761279> a bdqffdq:Argument ;
-    rdfs:label "Default value for bdqval:sourceAuthority:\"GBIF Backbone Taxonomy\"" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/146784a4-b53c-4245-a813-c41896761279-2023-09-17> ;
-    dcterms:modified "2023-09-17"^^xsd:date ;
+    rdfs:label "Default value for bdqval:sourceAuthority:\"CatalogOfLife:Latest\"" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/146784a4-b53c-4245-a813-c41896761279-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:146784a4-b53c-4245-a813-c41896761279> ;
-    bdqffdq:hasArgumentValue "GBIF Backbone Taxonomy" ;
+    bdqffdq:hasArgumentValue "CatalogOfLife:Latest" ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/1766715d-e588-4361-8b27-1c9cc43662ab> a bdqffdq:Argument ;
@@ -3640,11 +3650,11 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/1f9a778a-7949-4574-8826-55de1e4c1e32> a bdqffdq:Argument ;
-    rdfs:label "Default value for bdqval:sourceAuthority:\"GBIF Backbone Taxonomy\"" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/1f9a778a-7949-4574-8826-55de1e4c1e32-2023-09-18> ;
-    dcterms:modified "2023-09-18"^^xsd:date ;
+    rdfs:label "Default value for bdqval:sourceAuthority:\"CatalogOfLife:Latest\"" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/1f9a778a-7949-4574-8826-55de1e4c1e32-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:1f9a778a-7949-4574-8826-55de1e4c1e32> ;
-    bdqffdq:hasArgumentValue "GBIF Backbone Taxonomy" ;
+    bdqffdq:hasArgumentValue "CatalogOfLife:Latest" ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/2964d61f-eab0-4a21-9ac6-3f6a7c4fbf86> a bdqffdq:Argument ;
@@ -3720,11 +3730,11 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/6304e753-423d-4188-bba4-0301c1a01769> a bdqffdq:Argument ;
-    rdfs:label "Default value for bdqval:sourceAuthority:\"GBIF Backbone Taxonomy\"" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/6304e753-423d-4188-bba4-0301c1a01769-2023-09-18> ;
-    dcterms:modified "2023-09-18"^^xsd:date ;
+    rdfs:label "Default value for bdqval:sourceAuthority:\"CatalogOfLife:Latest\"" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/6304e753-423d-4188-bba4-0301c1a01769-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:6304e753-423d-4188-bba4-0301c1a01769> ;
-    bdqffdq:hasArgumentValue "GBIF Backbone Taxonomy" ;
+    bdqffdq:hasArgumentValue "CatalogOfLife:Latest" ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/63b0193f-a8df-4345-8d60-caf667cd62b0> a bdqffdq:Argument ;
@@ -3872,11 +3882,11 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/a5055cb3-b1e5-4070-90df-f875b0d9ae8a> a bdqffdq:Argument ;
-    rdfs:label "Default value for bdqval:sourceAuthority:\"GBIF Backbone Taxonomy\"" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/a5055cb3-b1e5-4070-90df-f875b0d9ae8a-2023-09-18> ;
-    dcterms:modified "2023-09-18"^^xsd:date ;
+    rdfs:label "Default value for bdqval:sourceAuthority:\"CatalogOfLife:Latest\"" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/a5055cb3-b1e5-4070-90df-f875b0d9ae8a-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:a5055cb3-b1e5-4070-90df-f875b0d9ae8a> ;
-    bdqffdq:hasArgumentValue "GBIF Backbone Taxonomy" ;
+    bdqffdq:hasArgumentValue "CatalogOfLife:Latest" ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/a558165b-7014-4029-839f-33badcb0842f> a bdqffdq:Argument ;
@@ -3904,11 +3914,11 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/b1f2699b-3b7e-41a1-9e5c-f670559664ba> a bdqffdq:Argument ;
-    rdfs:label "Default value for bdqval:sourceAuthority:\"GBIF Backbone Taxonomy\"" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/b1f2699b-3b7e-41a1-9e5c-f670559664ba-2023-09-17> ;
-    dcterms:modified "2023-09-17"^^xsd:date ;
+    rdfs:label "Default value for bdqval:sourceAuthority:\"CatalogOfLife:Latest\"" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/b1f2699b-3b7e-41a1-9e5c-f670559664ba-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:b1f2699b-3b7e-41a1-9e5c-f670559664ba> ;
-    bdqffdq:hasArgumentValue "GBIF Backbone Taxonomy" ;
+    bdqffdq:hasArgumentValue "CatalogOfLife:Latest" ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/b3bf69d3-061c-4e2a-ac53-a73cb51ecbe2> a bdqffdq:Argument ;
@@ -3928,19 +3938,19 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/bd91e45d-691a-4d7e-9917-7b6231c05c43> a bdqffdq:Argument ;
-    rdfs:label "Default value for bdqval:sourceAuthority:\"GBIF Backbone Taxonomy\"" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/bd91e45d-691a-4d7e-9917-7b6231c05c43-2022-03-25> ;
-    dcterms:modified "2022-03-25"^^xsd:date ;
+    rdfs:label "Default value for bdqval:sourceAuthority:\"CatalogOfLife:Latest\"" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/bd91e45d-691a-4d7e-9917-7b6231c05c43-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:bd91e45d-691a-4d7e-9917-7b6231c05c43> ;
-    bdqffdq:hasArgumentValue "GBIF Backbone Taxonomy" ;
+    bdqffdq:hasArgumentValue "CatalogOfLife:Latest" ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/c169404f-d797-40a1-9c84-3edb2383b759> a bdqffdq:Argument ;
-    rdfs:label "Default value for bdqval:sourceAuthority:\"GBIF Backbone Taxonomy\"" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/c169404f-d797-40a1-9c84-3edb2383b759-2023-09-18> ;
-    dcterms:modified "2023-09-18"^^xsd:date ;
+    rdfs:label "Default value for bdqval:sourceAuthority:\"CatalogOfLife:Latest\"" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/c169404f-d797-40a1-9c84-3edb2383b759-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:c169404f-d797-40a1-9c84-3edb2383b759> ;
-    bdqffdq:hasArgumentValue "GBIF Backbone Taxonomy" ;
+    bdqffdq:hasArgumentValue "CatalogOfLife:Latest" ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/cbb3483c-2bf7-4b42-9d74-71ddc0e41c5e> a bdqffdq:Argument ;
@@ -3960,11 +3970,11 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
     bdqffdq:hasParameter bdqval:spatialBufferInMeters .
 
 <https://rs.tdwg.org/bdqtest/argument/cd12d17c-8404-40fa-bc15-5583564ddd14> a bdqffdq:Argument ;
-    rdfs:label "Default value for bdqval:sourceAuthority:\"GBIF Backbone Taxonomy\"" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/cd12d17c-8404-40fa-bc15-5583564ddd14-2023-09-18> ;
-    dcterms:modified "2023-09-18"^^xsd:date ;
+    rdfs:label "Default value for bdqval:sourceAuthority:\"CatalogOfLife:Latest\"" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/cd12d17c-8404-40fa-bc15-5583564ddd14-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:cd12d17c-8404-40fa-bc15-5583564ddd14> ;
-    bdqffdq:hasArgumentValue "GBIF Backbone Taxonomy" ;
+    bdqffdq:hasArgumentValue "CatalogOfLife:Latest" ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/d23e61b3-07b6-4326-bac2-1457b030efef> a bdqffdq:Argument ;
@@ -3976,19 +3986,19 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
     bdqffdq:hasParameter bdqval:minimumValidDepthInMeters .
 
 <https://rs.tdwg.org/bdqtest/argument/d6bc8db2-014b-47dc-9737-b0ecd98bf5bb> a bdqffdq:Argument ;
-    rdfs:label "Default value for bdqval:sourceAuthority:\"GBIF Backbone Taxonomy\"" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/d6bc8db2-014b-47dc-9737-b0ecd98bf5bb-2023-09-18> ;
-    dcterms:modified "2023-09-18"^^xsd:date ;
+    rdfs:label "Default value for bdqval:sourceAuthority:\"CatalogOfLife:Latest\"" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/d6bc8db2-014b-47dc-9737-b0ecd98bf5bb-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:d6bc8db2-014b-47dc-9737-b0ecd98bf5bb> ;
-    bdqffdq:hasArgumentValue "GBIF Backbone Taxonomy" ;
+    bdqffdq:hasArgumentValue "CatalogOfLife:Latest" ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/d9dc26f7-6c4e-4647-addc-20197ce50d2b> a bdqffdq:Argument ;
-    rdfs:label "Default value for bdqval:sourceAuthority:\"GBIF Backbone Taxonomy\"" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/d9dc26f7-6c4e-4647-addc-20197ce50d2b-2023-09-17> ;
-    dcterms:modified "2023-09-17"^^xsd:date ;
+    rdfs:label "Default value for bdqval:sourceAuthority:\"CatalogOfLife:Latest\"" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/argument/version/d9dc26f7-6c4e-4647-addc-20197ce50d2b-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:d9dc26f7-6c4e-4647-addc-20197ce50d2b> ;
-    bdqffdq:hasArgumentValue "GBIF Backbone Taxonomy" ;
+    bdqffdq:hasArgumentValue "CatalogOfLife:Latest" ;
     bdqffdq:hasParameter bdqval:sourceAuthority .
 
 <https://rs.tdwg.org/bdqtest/argument/da536dda-d467-450e-8b0a-6b6903fd1a1b> a bdqffdq:Argument ;
@@ -4677,14 +4687,14 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
 
 <https://rs.tdwg.org/bdqtest/specification/1193230f-f188-4917-92da-bba3390ed3fa> a bdqffdq:Specification ;
     rdfs:label "Specification for: VALIDATION_PHYLUM_FOUND" ;
-    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:phylum is bdqval:Empty; COMPLIANT if the value of dwc:phylum is found as a value at the rank of Phylum in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/1193230f-f188-4917-92da-bba3390ed3fa-2026-11-23> ;
-    dcterms:modified "2026-11-23"^^xsd:date ;
+    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:phylum is bdqval:Empty; COMPLIANT if the value of dwc:phylum is found as a value at the rank of Phylum in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/1193230f-f188-4917-92da-bba3390ed3fa-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:1193230f-f188-4917-92da-bba3390ed3fa> ;
-    skos:example "dwc:phylum=\"Tracheophyta\": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment=\"dwc:phylum has an equivalent at the rank of Phylum in the bdqval:sourceAuthority. GBIF.org uses Tracheophyta for the Phylum including ferns\"",
+    skos:example "dwc:phylum=\"Tracheophyta\": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment=\"dwc:phylum has an equivalent at the rank of Phylum in the bdqval:sourceAuthority. The Catalogue of Life uses Tracheophyta for the Phylum including ferns\"",
         "dwc:phylum=\"Trachyophyta\": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment=\"dwc:phylum does not have an equivalent at the rank of Phylum in the bdqval:sourceAuthority.\"" ;
     bdqffdq:hasArgument <https://rs.tdwg.org/bdqtest/argument/bd91e45d-691a-4d7e-9917-7b6231c05c43> ;
-    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
+    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
     bdqffdq:hasExpectedResponse "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:phylum is bdqval:Empty; COMPLIANT if the value of dwc:phylum is found as a value at the rank of Phylum in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT" .
 
 <https://rs.tdwg.org/bdqtest/specification/123392d9-c81c-4f3a-82bd-6f053eb41b65> a bdqffdq:Specification ;
@@ -4750,14 +4760,14 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
 
 <https://rs.tdwg.org/bdqtest/specification/15bbda19-dd18-471a-a5c3-56c7e543012f> a bdqffdq:Specification ;
     rdfs:label "Specification for: VALIDATION_GENUS_FOUND" ;
-    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:genus is bdqval:Empty; COMPLIANT if the value of dwc:genus is found as a value at the rank of genus in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/15bbda19-dd18-471a-a5c3-56c7e543012f-2023-09-18> ;
-    dcterms:modified "2023-09-18"^^xsd:date ;
+    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:genus is bdqval:Empty; COMPLIANT if the value of dwc:genus is found as a value at the rank of genus in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/15bbda19-dd18-471a-a5c3-56c7e543012f-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:15bbda19-dd18-471a-a5c3-56c7e543012f> ;
     skos:example "dwc:genus=\"Egernea\": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment=\"dwc:genus does not have an equivalent at the rank of Genus in the bdqval:sourceAuthority. This may be fixed using fuzzy matching at the AMENDMENT stage\"",
         "dwc:genus=\"Egernia\": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment=\"dwc:genus has an equivalent at the rank of Genus in the Parameterized Source Authority\"" ;
     bdqffdq:hasArgument <https://rs.tdwg.org/bdqtest/argument/6304e753-423d-4188-bba4-0301c1a01769> ;
-    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
+    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
     bdqffdq:hasExpectedResponse "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:genus is bdqval:Empty; COMPLIANT if the value of dwc:genus is found as a value at the rank of genus in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT" .
 
 <https://rs.tdwg.org/bdqtest/specification/16e40618-e9bd-479a-b1e8-8aee3467109f> a bdqffdq:Specification ;
@@ -4773,14 +4783,14 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
 
 <https://rs.tdwg.org/bdqtest/specification/16f999d9-1cf5-4208-b2ca-1a93d6700085> a bdqffdq:Specification ;
     rdfs:label "Specification for: VALIDATION_FAMILY_FOUND" ;
-    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:family is bdqval:Empty; COMPLIANT if the value of dwc:family is found as a value at the rank of Family in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/16f999d9-1cf5-4208-b2ca-1a93d6700085-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:family is bdqval:Empty; COMPLIANT if the value of dwc:family is found as a value at the rank of Family in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/16f999d9-1cf5-4208-b2ca-1a93d6700085-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:16f999d9-1cf5-4208-b2ca-1a93d6700085> ;
     skos:example "dwc:family=\"Agaricacae\": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment=\"dwc:family does not have an equivalent at the rank of Family in the Parameterized Source Authority\"",
         "dwc:family=\"Agaricaceae\": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment=\"dwc:family has an equivalent at the rank of Family in the bdqval:sourceAuthority\"" ;
     bdqffdq:hasArgument <https://rs.tdwg.org/bdqtest/argument/146784a4-b53c-4245-a813-c41896761279> ;
-    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
+    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
     bdqffdq:hasExpectedResponse "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:family is bdqval:Empty; COMPLIANT if the value of dwc:family is found as a value at the rank of Family in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT" .
 
 <https://rs.tdwg.org/bdqtest/specification/17bebf9d-e049-497b-bcca-dd08939398ea> a bdqffdq:Specification ;
@@ -4891,14 +4901,14 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
 
 <https://rs.tdwg.org/bdqtest/specification/21d0b5f6-5b3e-4810-8413-c975b7cf343a> a bdqffdq:Specification ;
     rdfs:label "Specification for: VALIDATION_CLASSIFICATION_CONSISTENT" ;
-    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if all of the fields dwc:kingdom dwc:phylum, dwc:class, dwc:order, dwc:superfamily, dwc:family, dwc:subfamily, dwc:tribe, dwc:subtribe, dwc:genus are bdqval:Empty; COMPLIANT if the combination of values of higher classification taxonomic terms (dwc:kingdom, dwc:phylum, dwc:class, dwc:order, dwc:superfamily, dwc:family, dwc:subfamily, dwc:tribe, dwc:subtribe, dwc:genus) are consistent with the lowest ranking matched element in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/21d0b5f6-5b3e-4810-8413-c975b7cf343a-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if all of the fields dwc:kingdom dwc:phylum, dwc:class, dwc:order, dwc:superfamily, dwc:family, dwc:subfamily, dwc:tribe, dwc:subtribe, dwc:genus are bdqval:Empty; COMPLIANT if the combination of values of higher classification taxonomic terms (dwc:kingdom, dwc:phylum, dwc:class, dwc:order, dwc:superfamily, dwc:family, dwc:subfamily, dwc:tribe, dwc:subtribe, dwc:genus) are consistent with the lowest ranking matched element in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/21d0b5f6-5b3e-4810-8413-c975b7cf343a-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:21d0b5f6-5b3e-4810-8413-c975b7cf343a> ;
     skos:example "dwc:kingdom=\"\", dwc:phylum=\"\", dwc:class=\"\", dwc:order=\"Myrtales\", dwc:superfamily=\"\", dwc:family=\"Myrtaceae\", dwc:subfamily=\"\", dwc:tribe=\"\", dwc:subtribe=\"\",dwc:genus=\"Punica\": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment=\"The combination of values of higher classification taxonomic terms can be unambiguously resolved in the bdqval:sourceAuthority\"",
         "dwc:kingdom=\"\", dwc:phylum=\"Chordata\", dwc:class=\"\", dwc:order=\"Rhopalocera\", dwc:superfamily=\"\", dwc:family=\"Muricidae\", dwc:subfamily=\"\", dwc:tribe=\"\", dwc:subtribe=\"\", dwc:genus=\"\": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment=\"The combination of values of higher classification taxonomic terms cannot be unambiguously resolved in the bdqval:sourceAuthority\"" ;
     bdqffdq:hasArgument <https://rs.tdwg.org/bdqtest/argument/d6bc8db2-014b-47dc-9737-b0ecd98bf5bb> ;
-    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
+    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
     bdqffdq:hasExpectedResponse "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if all of the fields dwc:kingdom dwc:phylum, dwc:class, dwc:order, dwc:superfamily, dwc:family, dwc:subfamily, dwc:tribe, dwc:subtribe, dwc:genus are bdqval:Empty; COMPLIANT if the combination of values of higher classification taxonomic terms (dwc:kingdom, dwc:phylum, dwc:class, dwc:order, dwc:superfamily, dwc:family, dwc:subfamily, dwc:tribe, dwc:subtribe, dwc:genus) are consistent with the lowest ranking matched element in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT" .
 
 <https://rs.tdwg.org/bdqtest/specification/21fed9f3-89e6-466a-b7ce-4277038c84ea> a bdqffdq:Specification ;
@@ -5196,14 +5206,14 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
 
 <https://rs.tdwg.org/bdqtest/specification/3c2fe7e9-186f-4ceb-8274-8bbcb4a62de4> a bdqffdq:Specification ;
     rdfs:label "Specification for: VALIDATION_SCIENTIFICNAME_FOUND" ;
-    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:scientificName is bdqval:Empty; COMPLIANT if there is a match of the contents of dwc:scientificName in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/3c2fe7e9-186f-4ceb-8274-8bbcb4a62de4-2023-09-17> ;
-    dcterms:modified "2023-09-17"^^xsd:date ;
+    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:scientificName is bdqval:Empty; COMPLIANT if there is a match of the contents of dwc:scientificName in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/3c2fe7e9-186f-4ceb-8274-8bbcb4a62de4-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:3c2fe7e9-186f-4ceb-8274-8bbcb4a62de4> ;
     skos:example "dwc:scientificName=\"Capulus intort\": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment=\"dwc:scientificName was not found in the bdqval:sourceAuthority\"",
         "dwc:scientificName=\"Eucalyptus camaldulensis\": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment=\"dwc:scientificName found in the bdqval:sourceAuthority\"" ;
     bdqffdq:hasArgument <https://rs.tdwg.org/bdqtest/argument/d9dc26f7-6c4e-4647-addc-20197ce50d2b> ;
-    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
+    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
     bdqffdq:hasExpectedResponse "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:scientificName is bdqval:Empty; COMPLIANT if there is a match of the contents of dwc:scientificName in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT" .
 
 <https://rs.tdwg.org/bdqtest/specification/3cac6091-6898-48ea-86d9-3f5cd71c1efa> a bdqffdq:Specification ;
@@ -5572,14 +5582,14 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
 
 <https://rs.tdwg.org/bdqtest/specification/566faded-60b6-44bf-a335-dc78d5013582> a bdqffdq:Specification ;
     rdfs:label "Specification for: AMENDMENT_SCIENTIFICNAMEID_FROM_TAXON" ;
-    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:scientificNameID is bdqval:NotEmpty, or if all of dwc:scientificName, dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:scientificNameAuthorship, and dwc:cultivarEpithet are bdqval:Empty, FILLED_IN the value of dwc:scientificNameID for an unambiguously resolved single taxon record in the bdqval:sourceAuthority through (1) the value of dwc:scientificName or (2) if dwc:scientificName is bdqval:Empty through values of the terms dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:scientificNameAuthorship and dwc:cultivarEpithet, or (3) if ambiguity produced by multiple matches in (1) or (2) can be disambiguated to a single Taxon using the values of dwc:subtribe, dwc:tribe, dwc:subgenus, dwc:genus, dwc:subfamily, dwc:family, dwc:superfamily, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:taxonID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID, dwc:taxonRank, and dwc:vernacularName; otherwise NOT_AMENDED bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/566faded-60b6-44bf-a335-dc78d5013582-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:scientificNameID is bdqval:NotEmpty, or if all of dwc:scientificName, dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:scientificNameAuthorship, and dwc:cultivarEpithet are bdqval:Empty, FILLED_IN the value of dwc:scientificNameID for an unambiguously resolved single taxon record in the bdqval:sourceAuthority through (1) the value of dwc:scientificName or (2) if dwc:scientificName is bdqval:Empty through values of the terms dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:scientificNameAuthorship and dwc:cultivarEpithet, or (3) if ambiguity produced by multiple matches in (1) or (2) can be disambiguated to a single Taxon using the values of dwc:subtribe, dwc:tribe, dwc:subgenus, dwc:genus, dwc:subfamily, dwc:family, dwc:superfamily, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:taxonID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID, dwc:taxonRank, and dwc:vernacularName; otherwise NOT_AMENDED bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/566faded-60b6-44bf-a335-dc78d5013582-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:566faded-60b6-44bf-a335-dc78d5013582> ;
     skos:example "dwc:scientificNameID=\"\", dwc:taxonID=\"\", dwc:acceptedNameUsageID=\"\", dwc:originalNameUsageID=\"\", dwc:taxonConceptID=\"\", dwc:scientificName=\"Graphis\", dwc:higherClassification=\"\", dwc:kingdom=\"\", dwc:phylum=\"\", dwc:class=\"\", dwc:order=\"\", dwc:family=\"\", dwc:subfamily=\"\", dwc:genus=\"\", dwc:genericName=\"\", dwc:subgenus=\"\", dwc:infragenericEpithet=\"\", dwc:specificEpithet=\"\", dwc:infraspecificEpithet=\"\", dwc:cultivarEpithet=\"\", dwc:vernacularName=\"\", dwc:scientificNameAuthorship=\"\", dwc:taxonRank=\"\": Response.status=NOT_AMENDED, Response.result=, Response.comment=\"dwc:scientificName=\"Graphis\" is ambiguous as could be either a lichen or a gastropod.\"",
         "dwc:taxonID=\"\", dwc:scientificNameID=\"\", dwc:acceptedNameUsageID=\"\", dwc:originalNameUsageID=\"\", dwc:taxonConceptID=\"\", dwc:scientificName=\"Chicoreus palmarosae (Lamarck, 1822)\", dwc:higherClassification=\"\", dwc:kingdom=\"Animalia\", dwc:phylum=\"Mollusca\", dwc:class=\"Gastropoda\", dwc:order=\"\", dwc:family=\"Muricidae\", dwc:subfamily=\"\", dwc:genus=\"Chicoreus\", dwc:genericName=\"Chicoreus\", dwc:subgenus=\"\", dwc:infragenericEpithet=\"\", dwc:specificEpithet=\"palmarosae\", dwc:infraspecificEpithet=\"\", dwc:cultivarEpithet=\"\", dwc:vernacularName=\"\", dwc:scientificNameAuthorship=\"(Lamarck, 1822)\", dwc:taxonRank=\"\", bdqval:sourceAuthority=”marinespecies.org”: Response.status=FILLED_IN, Response.result=dwc:scientificNameID=\"urn:lsid:marinespecies.org:taxname:208134\", Response.comment=\"dwc:scientificName matched to unique taxon record in WoRMS, exact match on name and authorship. Resolvable at https://marinespecies.org/aphia.php?p=taxdetails&id=208134\"" ;
     bdqffdq:hasArgument <https://rs.tdwg.org/bdqtest/argument/b1f2699b-3b7e-41a1-9e5c-f670559664ba> ;
-    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
+    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
     bdqffdq:hasExpectedResponse "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:scientificNameID is bdqval:NotEmpty, or if all of dwc:scientificName, dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:scientificNameAuthorship, and dwc:cultivarEpithet are bdqval:Empty, FILLED_IN the value of dwc:scientificNameID for an unambiguously resolved single taxon record in the bdqval:sourceAuthority through (1) the value of dwc:scientificName or (2) if dwc:scientificName is bdqval:Empty through values of the terms dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:scientificNameAuthorship and dwc:cultivarEpithet, or (3) if ambiguity produced by multiple matches in (1) or (2) can be disambiguated to a single Taxon using the values of dwc:subtribe, dwc:tribe, dwc:subgenus, dwc:genus, dwc:subfamily, dwc:family, dwc:superfamily, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:taxonID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID, dwc:taxonRank, and dwc:vernacularName; otherwise NOT_AMENDED" .
 
 <https://rs.tdwg.org/bdqtest/specification/59566872-1968-40f5-916a-42297d58ac7b> a bdqffdq:Specification ;
@@ -6134,14 +6144,14 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
 
 <https://rs.tdwg.org/bdqtest/specification/8bd6f6de-49e4-4889-82e0-e4af093981e0> a bdqffdq:Specification ;
     rdfs:label "Specification for: VALIDATION_TAXON_UNAMBIGUOUS" ;
-    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if all of dwc:scientificNameID, dwc:scientificName, dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:scientificNameAuthorship, dwc:cultivarEpithet are bdqval:Empty; COMPLIANT if (1) dwc:scientificNameID references a single taxon record in the bdqval:sourceAuthority, or (2) dwc:scientificNameID is bdqval:Empty and dwc:scientificName references a single taxon record in the bdqval:sourceAuthority, or (3) if dwc:scientificName and dwc:scientificNameID are bdqval:Empty and if a combination of the values of the terms dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:cultivarEpithet, dwc:taxonRank, and dwc:scientificNameAuthorship can be unambiguously resolved to a unique taxon in the bdqval:sourceAuthority, or (4) if ambiguity produced by multiple matches in (2) or (3) can be disambiguated to a unique Taxon using the values of dwc:tribe, dwc:subtribe, dwc:subgenus, dwc:genus, dwc:subfamily, dwc:family, dwc:superfamily, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:taxonID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID and dwc:vernacularName; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/8bd6f6de-49e4-4889-82e0-e4af093981e0-2026-11-15> ;
-    dcterms:modified "2026-11-15"^^xsd:date ;
+    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if all of dwc:scientificNameID, dwc:scientificName, dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:scientificNameAuthorship, dwc:cultivarEpithet are bdqval:Empty; COMPLIANT if (1) dwc:scientificNameID references a single taxon record in the bdqval:sourceAuthority, or (2) dwc:scientificNameID is bdqval:Empty and dwc:scientificName references a single taxon record in the bdqval:sourceAuthority, or (3) if dwc:scientificName and dwc:scientificNameID are bdqval:Empty and if a combination of the values of the terms dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:cultivarEpithet, dwc:taxonRank, and dwc:scientificNameAuthorship can be unambiguously resolved to a unique taxon in the bdqval:sourceAuthority, or (4) if ambiguity produced by multiple matches in (2) or (3) can be disambiguated to a unique Taxon using the values of dwc:tribe, dwc:subtribe, dwc:subgenus, dwc:genus, dwc:subfamily, dwc:family, dwc:superfamily, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:taxonID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID and dwc:vernacularName; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/8bd6f6de-49e4-4889-82e0-e4af093981e0-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:8bd6f6de-49e4-4889-82e0-e4af093981e0> ;
     skos:example "dwc:taxonID=\"\", dwc:scientificNameID=\"\", dwc:acceptedNameUsageID=\"\", dwc:originalNameUsageID=\"\", dwc:taxonConceptID=\"\", dwc:scientificName=\"Graphis\", dwc:higherClassification=\"\", dwc:kingdom=\"\", dwc:phylum=\"\", dwc:class=\"\", dwc:order=\"\", dwc:family=\"\", dwc:subfamily=\"\", dwc:genus=\"\", dwc:genericName=\"\", dwc:subgenus=\"\", dwc:infragenericEpithet=\"\", dwc:specificEpithet=\"\", dwc:infraspecificEpithet=\"\", dwc:cultivarEpithet=\"\", dwc:vernacularName=\"\", dwc:scientificNameAuthorship=\"\", dwc:taxonRank=\"\": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment=\"dwc:scientificName=\"Graphis\" is ambiguous as could be either a lichen or a gastropod.\"",
         "dwc:taxonID=\"\", dwc:scientificNameID=\"\", dwc:acceptedNameUsageID=\"\", dwc:originalNameUsageID=\"\", dwc:taxonConceptID=\"\", dwc:scientificName=\"Triplex rosaria G. Perry, 1811\", dwc:higherClassification=\"\", dwc:kingdom=\"Animalia\", dwc:phylum=\"mollusca\", dwc:class=\"Gastropoda\", dwc:order=\"\", dwc:family=\"Muricidae\", dwc:subfamily=\"\", dwc:genus=\"Chicoreus\", dwc:genericName=\"Triplex\", dwc:subgenus=\"\", dwc:infragenericEpithet=\"\", dwc:specificEpithet=\"rosarium\", dwc:infraspecificEpithet=\"\", dwc:cultivarEpithet=\"\", dwc:vernacularName=\"\", dwc:scientificNameAuthorship=\"G. Perry, 1811\", dwc:taxonRank=\"\",bdqval:sourceAuthority=”marinespecies.org”: Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment=\"dwc:scientificName matched to unique taxon record in WoRMS, unique fuzzy match on name and exact match on authorship. \"" ;
     bdqffdq:hasArgument <https://rs.tdwg.org/bdqtest/argument/1f9a778a-7949-4574-8826-55de1e4c1e32> ;
-    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
+    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
     bdqffdq:hasExpectedResponse "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if all of dwc:scientificNameID, dwc:scientificName, dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:scientificNameAuthorship, dwc:cultivarEpithet are bdqval:Empty; COMPLIANT if (1) dwc:scientificNameID references a single taxon record in the bdqval:sourceAuthority, or (2) dwc:scientificNameID is bdqval:Empty and dwc:scientificName references a single taxon record in the bdqval:sourceAuthority, or (3) if dwc:scientificName and dwc:scientificNameID are bdqval:Empty and if a combination of the values of the terms dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:cultivarEpithet, dwc:taxonRank, and dwc:scientificNameAuthorship can be unambiguously resolved to a unique taxon in the bdqval:sourceAuthority, or (4) if ambiguity produced by multiple matches in (2) or (3) can be disambiguated to a unique Taxon using the values of dwc:tribe, dwc:subtribe, dwc:subgenus, dwc:genus, dwc:subfamily, dwc:family, dwc:superfamily, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:taxonID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID and dwc:vernacularName; otherwise NOT_COMPLIANT" .
 
 <https://rs.tdwg.org/bdqtest/specification/8c7b24de-6e84-4c07-9d61-f07fee762281> a bdqffdq:Specification ;
@@ -6156,14 +6166,14 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
 
 <https://rs.tdwg.org/bdqtest/specification/8e8355a6-e5d0-4ad7-9f2c-8a4148bfda57> a bdqffdq:Specification ;
     rdfs:label "Specification for: AMENDMENT_SCIENTIFICNAME_FROM_SCIENTIFICNAMEID" ;
-    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:scientificNameID is bdqval:Empty, or dwc:scientificName is bdqval:NotEmpty; FILLED_IN the value of dwc:scientificName if the value of dwc:scientificNameID could be unambiguously interpreted as a value in the bdqval:sourceAuthority; otherwise NOT_AMENDED bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/8e8355a6-e5d0-4ad7-9f2c-8a4148bfda57-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:scientificNameID is bdqval:Empty, or dwc:scientificName is bdqval:NotEmpty; FILLED_IN the value of dwc:scientificName if the value of dwc:scientificNameID could be unambiguously interpreted as a value in the bdqval:sourceAuthority; otherwise NOT_AMENDED bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/8e8355a6-e5d0-4ad7-9f2c-8a4148bfda57-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:8e8355a6-e5d0-4ad7-9f2c-8a4148bfda57> ;
-    skos:example "dwc:scientificNameID=\"gbif:8102122\", dwc:scientificName=\"\": Response.status=FILLED_IN, Response.result=dwc:scientificName=\"Harpullia pendula F.Muell.\", Response.comment=\"dwc:scientificNameID contains an interpretable value\"",
-        "dwc:scientificNameID=\"gbif:8a\", dwc:scientificName=\"\": Response.status=NOT_AMENDED, Response.result=\"\", Response.comment=\"dwc:scientificNameID does not contain an interpretable value\"" ;
+    skos:example "dwc:scientificNameID=\"col:6LFPW\", dwc:scientificName=\"\": Response.status=FILLED_IN, Response.result=dwc:scientificName=\"Harpullia pendula Planch. ex F.Muell.\", Response.comment=\"dwc:scientificNameID contains an interpretable value\"",
+        "dwc:scientificNameID=\"col:8a\", dwc:scientificName=\"\": Response.status=NOT_AMENDED, Response.result=\"\", Response.comment=\"dwc:scientificNameID does not contain an interpretable value\"" ;
     bdqffdq:hasArgument <https://rs.tdwg.org/bdqtest/argument/0127389b-a68d-4393-a84c-aa9c690bd0e7> ;
-    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
+    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
     bdqffdq:hasExpectedResponse "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:scientificNameID is bdqval:Empty, or dwc:scientificName is bdqval:NotEmpty; FILLED_IN the value of dwc:scientificName if the value of dwc:scientificNameID could be unambiguously interpreted as a value in the bdqval:sourceAuthority; otherwise NOT_AMENDED" .
 
 <https://rs.tdwg.org/bdqtest/specification/8f1c623f-3e2c-4a6d-bc35-627100cab43b> a bdqffdq:Specification ;
@@ -6307,14 +6317,14 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
 
 <https://rs.tdwg.org/bdqtest/specification/a2b39526-d08a-4a91-8b6d-aacf73677789> a bdqffdq:Specification ;
     rdfs:label "Specification for: VALIDATION_CLASS_FOUND" ;
-    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:class is bdqval:Empty; COMPLIANT if the value of dwc:class is found as a value at the rank of Class in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/a2b39526-d08a-4a91-8b6d-aacf73677789-2023-09-18> ;
-    dcterms:modified "2023-09-18"^^xsd:date ;
+    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:class is bdqval:Empty; COMPLIANT if the value of dwc:class is found as a value at the rank of Class in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/a2b39526-d08a-4a91-8b6d-aacf73677789-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:a2b39526-d08a-4a91-8b6d-aacf73677789> ;
     skos:example "dwc:class=\"Insecta\": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment=\"dwc:class has an equivalent at the rank of Class in the bdqval:sourceAuthority\"",
         "dwc:class=\"Magnoleopsida\": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT,Response.comment=\"dwc:class does not have an equivalent at the rank of Class in the bdqval:sourceAuthority\"" ;
     bdqffdq:hasArgument <https://rs.tdwg.org/bdqtest/argument/cd12d17c-8404-40fa-bc15-5583564ddd14> ;
-    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
+    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
     bdqffdq:hasExpectedResponse "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:class is bdqval:Empty; COMPLIANT if the value of dwc:class is found as a value at the rank of Class in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT" .
 
 <https://rs.tdwg.org/bdqtest/specification/a3c8b277-15fb-4ae8-afb1-e64fb6eb5241> a bdqffdq:Specification ;
@@ -6371,14 +6381,14 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
 
 <https://rs.tdwg.org/bdqtest/specification/a90e100a-3522-4742-aa73-3b98a35ab826> a bdqffdq:Specification ;
     rdfs:label "Specification for: VALIDATION_KINGDOM_FOUND" ;
-    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:kingdom is bdqval:Empty; COMPLIANT if the value of dwc:kingdom is found as a value at the rank of kingdom in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/a90e100a-3522-4742-aa73-3b98a35ab826-2023-09-18> ;
-    dcterms:modified "2023-09-18"^^xsd:date ;
+    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:kingdom is bdqval:Empty; COMPLIANT if the value of dwc:kingdom is found as a value at the rank of kingdom in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/a90e100a-3522-4742-aa73-3b98a35ab826-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:a90e100a-3522-4742-aa73-3b98a35ab826> ;
     skos:example "dwc:kingdom=\"Animalia\": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment=\"dwc:kingdom has an equivalent at the rank of Kingdom in the bdqval:sourceAuthority\"",
         "dwc:kingdom=\"Metazoa\": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment=\"dwc:kingdom does not strictly have an equivalent at the rank of Kingdom in the Parameterized Source Authority (Metazoa is synonym of Animalia)\"" ;
     bdqffdq:hasArgument <https://rs.tdwg.org/bdqtest/argument/a5055cb3-b1e5-4070-90df-f875b0d9ae8a> ;
-    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
+    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
     bdqffdq:hasExpectedResponse "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:kingdom is bdqval:Empty; COMPLIANT if the value of dwc:kingdom is found as a value at the rank of kingdom in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT" .
 
 <https://rs.tdwg.org/bdqtest/specification/a9c18563-f63e-42db-98e5-a3e6079086b7> a bdqffdq:Specification ;
@@ -6404,14 +6414,14 @@ bdqenh:Transposed a bdqffdq:Enhancement ;
 
 <https://rs.tdwg.org/bdqtest/specification/ae08b4b4-89ba-4972-b51f-912b132bd006> a bdqffdq:Specification ;
     rdfs:label "Specification for: VALIDATION_ORDER_FOUND" ;
-    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:order is bdqval:Empty; COMPLIANT if the value of dwc:order is found as a value at the rank of Order in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/ae08b4b4-89ba-4972-b51f-912b132bd006-2023-09-18> ;
-    dcterms:modified "2023-09-18"^^xsd:date ;
+    dcterms:description "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:order is bdqval:Empty; COMPLIANT if the value of dwc:order is found as a value at the rank of Order in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/specification/version/ae08b4b4-89ba-4972-b51f-912b132bd006-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:ae08b4b4-89ba-4972-b51f-912b132bd006> ;
     skos:example "dwc:order=\"Lepidoptera\": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment=\"dwc:order has an equivalent at the rank of Order in the bdqval:sourceAuthority\"",
         "dwc:order=\"Nymphalidae\": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment=\"dwc:order does not have an equivalent at the rank of Order in the bdqval:sourceAuthority. Nymphalidae is a family, not an order\"" ;
     bdqffdq:hasArgument <https://rs.tdwg.org/bdqtest/argument/c169404f-d797-40a1-9c84-3edb2383b759> ;
-    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"GBIF Backbone Taxonomy\" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}" ;
+    bdqffdq:hasAuthoritiesDefaults "bdqval:sourceAuthority default = \"CatalogOfLife:Latest\" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}" ;
     bdqffdq:hasExpectedResponse "EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:order is bdqval:Empty; COMPLIANT if the value of dwc:order is found as a value at the rank of Order in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT" .
 
 <https://rs.tdwg.org/bdqtest/specification/aee43366-0352-448a-a5ea-85ddc8605da1> a bdqffdq:Specification ;
@@ -8709,17 +8719,17 @@ bdqtest:3de8af03-05d4-4fd8-8e6d-ba886dc5446f a bdqffdq:Measure ;
 bdqtest:431467d6-9b4b-48fa-a197-cd5379f5e889 a bdqffdq:Amendment ;
     rdfs:label "AMENDMENT_SCIENTIFICNAMEID_FROM_TAXON" ;
     dcterms:description "Proposes an amendment to the value of dwc:scientificNameID if it can be unambiguously resolved from bdqval:sourceAuthority using the available taxon terms." ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/431467d6-9b4b-48fa-a197-cd5379f5e889-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
-    dcterms:references <https://doi.org/10.15468/39omei> ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/431467d6-9b4b-48fa-a197-cd5379f5e889-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
+    dcterms:references <https://doi.org/10.48580/dgzzv> ;
     owl:sameAs <urn:uuid:431467d6-9b4b-48fa-a197-cd5379f5e889> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/57" ;
-    skos:note "Return a result with no value and a Result.status of NOT_AMENDED with a Response.comment of ambiguous if the information provided does not resolve to a unique result (e.g. if homonyms exist and there is insufficient information in the provided data, for example using the lowest ranking taxa in conjunction with dwc:scientificNameAuthorship, to resolve them). When referencing a GBIF taxon by GBIF's identifier for that taxon, use the the pseudo-namespace \"gbif:\" and the form \"gbif:{integer}\" as the value for dwc:scientificNameID. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**" ;
+    skos:note "Return a result with no value and a Result.status of NOT_AMENDED with a Response.comment of ambiguous if the information provided does not resolve to a unique result (e.g. if homonyms exist and there is insufficient information in the provided data, for example using the lowest ranking taxa in conjunction with dwc:scientificNameAuthorship, to resolve them). When referencing a Catalogue of Life taxon by its COL identifier, use the prefix \"col:\" and the form \"col:{id}\" (e.g. \"col:4QHKG\") as the value for dwc:scientificNameID; the prefix col is registered at identifiers.org and Bioregistry, and https://identifiers.org/col:4QHKG resolves to the taxon in the latest release. When the GBIF Backbone Taxonomy is the bdqval:sourceAuthority, use the pseudo-namespace \"gbif:\" and the form \"gbif:{integer}\". The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25)." ;
     skos:prefLabel "Amendment dwc:scientificNameID from dwc:Taxon for SingleRecord" ;
     bdqffdq:hasActedUponInformationElement <https://rs.tdwg.org/bdqtest/informationelement/92a6c199-f1d7-493e-b643-57d09c5131dd> ;
     bdqffdq:hasConsultedInformationElement <https://rs.tdwg.org/bdqtest/informationelement/3d755ac9-e1ff-405e-b076-6a8fbbd5a804> ;
     bdqffdq:hasDataQualityDimension bdqdim:Conformance ;
-    bdqffdq:hasDateLastUpdated "2023-09-17"^^xsd:date ;
+    bdqffdq:hasDateLastUpdated "2026-12-13"^^xsd:date ;
     bdqffdq:hasEnhancement bdqenh:FilledInFrom ;
     bdqffdq:hasResourceType bdqffdq:SingleRecord .
 
@@ -10047,8 +10057,8 @@ bdqtest:01c6dafa-0886-4b7e-9881-2c3018c98bdc a bdqffdq:Validation ;
 bdqtest:03049fe5-a575-404f-b564-ae63f5a1cf8b a bdqffdq:Measure ;
     rdfs:label "MEASURE_AMENDMENTS_PROPOSED" ;
     dcterms:description "A count of the distinct AMENDMENT Tests run on a record that have Response.status=AMENDED or FILLED_IN." ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/03049fe5-a575-404f-b564-ae63f5a1cf8b-2026-11-17> ;
-    dcterms:modified "2026-11-17"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/03049fe5-a575-404f-b564-ae63f5a1cf8b-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:03049fe5-a575-404f-b564-ae63f5a1cf8b> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/65" ;
     skos:note "If no AMENDMENT Tests were run on the record, the result is 0." ;
@@ -10132,17 +10142,17 @@ bdqtest:0bb8297d-8f8a-42d2-80c1-558f29efe798 a bdqffdq:Validation ;
 bdqtest:125b5493-052d-4a0d-a3e1-ed5bf792689e a bdqffdq:Validation ;
     rdfs:label "VALIDATION_KINGDOM_FOUND" ;
     dcterms:description "Does the value of dwc:kingdom occur at the rank of Kingdom in the bdqval:sourceAuthority?" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/125b5493-052d-4a0d-a3e1-ed5bf792689e-2026-11-20> ;
-    dcterms:modified "2026-11-20"^^xsd:date ;
-    dcterms:references <https://doi.org/10.15468/39omei> ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/125b5493-052d-4a0d-a3e1-ed5bf792689e-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
+    dcterms:references <https://doi.org/10.48580/dgzzv> ;
     owl:sameAs <urn:uuid:125b5493-052d-4a0d-a3e1-ed5bf792689e> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/81" ;
-    skos:note "The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**" ;
+    skos:note "The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25)." ;
     skos:prefLabel "Validation dwc:kingdom Found for SingleRecord" ;
     bdqffdq:hasActedUponInformationElement <https://rs.tdwg.org/bdqtest/informationelement/b856f48c-bf6f-4637-b8de-37d379831801> ;
     bdqffdq:hasCriterion bdqcrit:Found ;
     bdqffdq:hasDataQualityDimension bdqdim:Conformance ;
-    bdqffdq:hasDateLastUpdated "2023-09-18"^^xsd:date ;
+    bdqffdq:hasDateLastUpdated "2026-12-13"^^xsd:date ;
     bdqffdq:hasResourceType bdqffdq:SingleRecord .
 
 bdqtest:130bb875-6b7c-4965-b864-d53f9d05b2cd a bdqffdq:Measure ;
@@ -10308,17 +10318,17 @@ bdqtest:3136236e-04b6-49ea-8b34-a65f25e3aba1 a bdqffdq:Validation ;
 bdqtest:3667556d-d8f5-454c-922b-af8af38f613c a bdqffdq:Validation ;
     rdfs:label "VALIDATION_FAMILY_FOUND" ;
     dcterms:description "Does the value of dwc:family occur at the rank of Family in the bdqval:sourceAuthority?" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/3667556d-d8f5-454c-922b-af8af38f613c-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
-    dcterms:references <https://doi.org/10.15468/39omei> ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/3667556d-d8f5-454c-922b-af8af38f613c-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
+    dcterms:references <https://doi.org/10.48580/dgzzv> ;
     owl:sameAs <urn:uuid:3667556d-d8f5-454c-922b-af8af38f613c> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/28" ;
-    skos:note "The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**" ;
+    skos:note "The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25)." ;
     skos:prefLabel "Validation dwc:family Found for SingleRecord" ;
     bdqffdq:hasActedUponInformationElement <https://rs.tdwg.org/bdqtest/informationelement/c3987992-230d-4c2e-816c-5b72d98218eb> ;
     bdqffdq:hasCriterion bdqcrit:Found ;
     bdqffdq:hasDataQualityDimension bdqdim:Conformance ;
-    bdqffdq:hasDateLastUpdated "2023-09-17"^^xsd:date ;
+    bdqffdq:hasDateLastUpdated "2026-12-13"^^xsd:date ;
     bdqffdq:hasResourceType bdqffdq:SingleRecord .
 
 bdqtest:36ed36c9-b1a7-40b2-b5e2-0d012e772098 a bdqffdq:Validation ;
@@ -10389,8 +10399,8 @@ bdqtest:41267642-60ff-4116-90eb-499fee2cd83f a bdqffdq:Validation ;
 bdqtest:453844ae-9df4-439f-8e24-c52498eca84a a bdqffdq:Measure ;
     rdfs:label "MEASURE_VALIDATIONTESTS_NOTCOMPLIANT" ;
     dcterms:description "A count of the distinct VALIDATION Tests run on a record that have Response.result=NOT_COMPLIANT." ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/453844ae-9df4-439f-8e24-c52498eca84a-2026-11-17> ;
-    dcterms:modified "2026-11-17"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/453844ae-9df4-439f-8e24-c52498eca84a-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:453844ae-9df4-439f-8e24-c52498eca84a> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/31" ;
     skos:note "We have three individual measures for pass (MEASURE_VALIDATIONTESTS_COMPLIANT (45fb49eb-4a1b-4b49-876f-15d5034dfc73)), fail (MEASURE_VALIDATIONTESTS_NOTCOMPLIANT (453844ae-9df4-439f-8e24-c52498eca84a)), and PREREQUISITES_NOT_MET (49a94636-a562-4e6b-803c-665c80628a3d). To get the total number of Tests that were attempted, add all three measures. To get the total number of Tests that ran, add NOT_COMPLIANT (fail) and COMPLIANT (pass). If no VALIDATION Tests were run on the record, the result is 0." ;
@@ -10403,8 +10413,8 @@ bdqtest:453844ae-9df4-439f-8e24-c52498eca84a a bdqffdq:Measure ;
 bdqtest:45fb49eb-4a1b-4b49-876f-15d5034dfc73 a bdqffdq:Measure ;
     rdfs:label "MEASURE_VALIDATIONTESTS_COMPLIANT" ;
     dcterms:description "A count of the distinct VALIDATION Tests run on a record that have Response.result=COMPLIANT." ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/45fb49eb-4a1b-4b49-876f-15d5034dfc73-2026-11-17> ;
-    dcterms:modified "2026-11-17"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/45fb49eb-4a1b-4b49-876f-15d5034dfc73-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:45fb49eb-4a1b-4b49-876f-15d5034dfc73> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/135" ;
     skos:note "We have three individual measures for pass (MEASURE_VALIDATIONTESTS_COMPLIANT (45fb49eb-4a1b-4b49-876f-15d5034dfc73)), fail (MEASURE_VALIDATIONTESTS_NOTCOMPLIANT (453844ae-9df4-439f-8e24-c52498eca84a)), and PREREQUISITES_NOT_MET (49a94636-a562-4e6b-803c-665c80628a3d). To get the total number of Tests that were attempted, add all three measures. To get the total number of Tests that ran, add NOT_COMPLIANT (fail) and COMPLIANT (pass). If no VALIDATION Tests were run on the record, the result is 0." ;
@@ -10463,8 +10473,8 @@ bdqtest:4833a522-12eb-4fe0-b4cf-7f7a337a6048 a bdqffdq:Validation ;
 bdqtest:49a94636-a562-4e6b-803c-665c80628a3d a bdqffdq:Measure ;
     rdfs:label "MEASURE_VALIDATIONTESTS_PREREQUISITESNOTMET" ;
     dcterms:description "A count of the distinct VALIDATION Tests run on a record that have Response.status=INTERNAL_PREREQUISITES_NOT_MET or EXTERNAL_PREREQUISITES_NOT_MET." ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/49a94636-a562-4e6b-803c-665c80628a3d-2026-11-17> ;
-    dcterms:modified "2026-11-17"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/49a94636-a562-4e6b-803c-665c80628a3d-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     owl:sameAs <urn:uuid:49a94636-a562-4e6b-803c-665c80628a3d> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/134" ;
     skos:note "We have three individual measures for pass (MEASURE_VALIDATIONTESTS_COMPLIANT (45fb49eb-4a1b-4b49-876f-15d5034dfc73)), fail (MEASURE_VALIDATIONTESTS_NOTCOMPLIANT (453844ae-9df4-439f-8e24-c52498eca84a)), and PREREQUISITES_NOT_MET (49a94636-a562-4e6b-803c-665c80628a3d). To get the total number of Tests that were attempted, add all three measures. To get the total number of Tests that ran, add NOT_COMPLIANT (fail) and COMPLIANT (pass). If no VALIDATION Tests were run on the record, the result is 0." ;
@@ -10741,17 +10751,17 @@ bdqtest:7e0c0418-fe16-4a39-98bd-80e19d95b9d1 a bdqffdq:Validation ;
 bdqtest:81cc974d-43cc-4c0f-a5e0-afa23b455aa3 a bdqffdq:Validation ;
     rdfs:label "VALIDATION_ORDER_FOUND" ;
     dcterms:description "Does the value of dwc:order occur at the rank of Order in bdqval:sourceAuthority?" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/81cc974d-43cc-4c0f-a5e0-afa23b455aa3-2026-11-20> ;
-    dcterms:modified "2026-11-20"^^xsd:date ;
-    dcterms:references <https://doi.org/10.15468/39omei> ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/81cc974d-43cc-4c0f-a5e0-afa23b455aa3-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
+    dcterms:references <https://doi.org/10.48580/dgzzv> ;
     owl:sameAs <urn:uuid:81cc974d-43cc-4c0f-a5e0-afa23b455aa3> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/83" ;
-    skos:note "The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**" ;
+    skos:note "The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25)." ;
     skos:prefLabel "Validation dwc:order Found for SingleRecord" ;
     bdqffdq:hasActedUponInformationElement <https://rs.tdwg.org/bdqtest/informationelement/b1b7b96f-79c7-414e-998f-4e31c23b6dec> ;
     bdqffdq:hasCriterion bdqcrit:Found ;
     bdqffdq:hasDataQualityDimension bdqdim:Conformance ;
-    bdqffdq:hasDateLastUpdated "2023-09-18"^^xsd:date ;
+    bdqffdq:hasDateLastUpdated "2026-12-13"^^xsd:date ;
     bdqffdq:hasResourceType bdqffdq:SingleRecord .
 
 bdqtest:853b79a2-b314-44a2-ae46-34a1e7ed85e4 a bdqffdq:Validation ;
@@ -11313,17 +11323,17 @@ bdqtest:dc8aae4b-134f-4d75-8a71-c4186239178e a bdqffdq:Validation ;
 bdqtest:eaad41c5-1d46-4917-a08b-4fd1d7ff5c0f a bdqffdq:Validation ;
     rdfs:label "VALIDATION_PHYLUM_FOUND" ;
     dcterms:description "Does the value of dwc:phylum occur at the rank of Phylum in the bdqval:sourceAuthority?" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/eaad41c5-1d46-4917-a08b-4fd1d7ff5c0f-2026-11-23> ;
-    dcterms:modified "2026-11-23"^^xsd:date ;
-    dcterms:references <https://doi.org/10.15468/39omei> ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/eaad41c5-1d46-4917-a08b-4fd1d7ff5c0f-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
+    dcterms:references <https://doi.org/10.48580/dgzzv> ;
     owl:sameAs <urn:uuid:eaad41c5-1d46-4917-a08b-4fd1d7ff5c0f> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/22" ;
-    skos:note "The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**" ;
+    skos:note "The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25)." ;
     skos:prefLabel "Validation dwc:phylum Found for SingleRecord" ;
     bdqffdq:hasActedUponInformationElement <https://rs.tdwg.org/bdqtest/informationelement/8fe0d938-7aa4-40a2-87b7-5bd7e9727e95> ;
     bdqffdq:hasCriterion bdqcrit:Found ;
     bdqffdq:hasDataQualityDimension bdqdim:Conformance ;
-    bdqffdq:hasDateLastUpdated "2022-03-25"^^xsd:date ;
+    bdqffdq:hasDateLastUpdated "2026-12-13"^^xsd:date ;
     bdqffdq:hasResourceType bdqffdq:SingleRecord .
 
 bdqtest:f041ab17-d834-4586-aa6b-090de2e571a8 a bdqffdq:Measure ;
@@ -11412,14 +11422,14 @@ bdqtest:fbe47441-500f-44c7-a1bd-1e872edc5266 a bdqffdq:Measure ;
 bdqtest:fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1 a bdqffdq:Issue ;
     rdfs:label "ISSUE_ANNOTATION_NOTEMPTY" ;
     dcterms:description "Are there any annotations associated with the record?" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1-2026-12-12> ;
-    dcterms:modified "2026-12-12"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     dcterms:references <urn:uuid:3c0146df-5ce2-4f35-a066-5cf14de8c79a>,
         <urn:uuid:71c9c3d1-fb9d-4774-8f31-63bc7a4ef49b>,
         <urn:uuid:e9d0f3c8-848c-409e-9af3-70425650a575> ;
     owl:sameAs <urn:uuid:fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/29" ;
-    skos:note "While there is a W3C standard on 'web annotation', there is no TDWG recommendation on how this standard could be applied to annotating Darwin Core records. While implementation of this Test is currently problematic, TG2 considers annotations attached to any aspect of a Darwin Core record justifies this Test as a placeholder in the hope of future developments. The execution framework supplies oa:hasTarget, an IRI identifying the bdqffdq:SingleRecord under evaluation (for example dwc:occurrenceID when it is an IRI, or the record's GBIF occurrence IRI), that is, the IRI that annotations on the record would have as their oa:hasTarget. AnnoSys identifies records by their Darwin Core triplet (dwc:institutionCode, dwc:collectionCode, dwc:catalogNumber); an implementation obtains the triplet for oa:hasTarget from GBIF (the occurrences with that dwc:occurrenceID, or the GBIF occurrence itself), and asks AnnoSys whether it holds annotations of a record with that triplet. If no triplet is found, no annotation in AnnoSys references the record." ;
+    skos:note "While there is a W3C standard on 'web annotation', there is no TDWG recommendation on how this standard could be applied to annotating Darwin Core records, and annotations of Darwin Core records are held in several systems without a common query interface. TG2 considers annotations attached to any aspect of a Darwin Core record significant enough to justify this Test. It can be implemented against AnnoSys, the default bdqval:annotationSystem; other annotation systems can be named in bdqval:annotationSystem. The execution framework supplies oa:hasTarget, an IRI identifying the bdqffdq:SingleRecord under evaluation (for example dwc:occurrenceID when it is an IRI, or the record's GBIF occurrence IRI), that is, the IRI that annotations on the record would have as their oa:hasTarget. AnnoSys identifies records by their Darwin Core triplet (dwc:institutionCode, dwc:collectionCode, dwc:catalogNumber); an implementation obtains the triplet for oa:hasTarget from GBIF (the occurrences with that dwc:occurrenceID, or the GBIF occurrence itself), and asks AnnoSys whether it holds annotations of a record with that triplet. If no triplet is found, no annotation in AnnoSys references the record." ;
     skos:prefLabel "Issue Annotation Not Empty for SingleRecord" ;
     bdqffdq:hasConsultedInformationElement <https://rs.tdwg.org/bdqtest/informationelement/b7a02234-c4d0-40fd-a437-af8330cc700f> ;
     bdqffdq:hasCriterion bdqcrit:NotEmpty ;
@@ -11460,6 +11470,9 @@ bdqval:latestValidDate a bdqffdq:Parameter .
 
 <http://www.fao.org/3/a0118e/a0118e00.htm#Contents> a dcterms:BibliographicResource ;
     dcterms:bibliographicCitation "Dooley, JF Jnr. (2005) An inventory and comparison of globally consistent geospatial databases and libraries. Rome: FAO. http://www.fao.org/3/a0118e/a0118e00.htm#Contents" .
+
+<https://doi.org/10.15468/39omei> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei" .
 
 <https://github.com/nvkelso/natural-earth-vector/releases/tag/v5.1.2> a dcterms:BibliographicResource ;
     dcterms:bibliographicCitation "Natural Earth (2022) Natural Earth Free vector and raster map data at 1:10m, 1:50m, and 1:110m scales. v5.1.2. https://www.naturalearthdata.com/,https://github.com/nvkelso/natural-earth-vector/releases/tag/v5.1.2" .
@@ -11575,17 +11588,17 @@ bdqtest:241a279c-76d5-499b-ab49-a47ad7f8df50 a bdqffdq:Measure ;
 bdqtest:2750c040-1d4a-4149-99fe-0512785f2d5f a bdqffdq:Validation ;
     rdfs:label "VALIDATION_CLASSIFICATION_CONSISTENT" ;
     dcterms:description "Is the combination of higher classification taxonomic terms consistent using bdqval:sourceAuthority?" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/2750c040-1d4a-4149-99fe-0512785f2d5f-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
-    dcterms:references <https://doi.org/10.15468/39omei> ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/2750c040-1d4a-4149-99fe-0512785f2d5f-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
+    dcterms:references <https://doi.org/10.48580/dgzzv> ;
     owl:sameAs <urn:uuid:2750c040-1d4a-4149-99fe-0512785f2d5f> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/123" ;
-    skos:note "A fail condition may arise either from the taxon terms being internally inconsistent (not all of the information can be true at the same time), or from the vocabulary being incapable of resolving the combination of classification values. Additional Tests could be devised against a taxonomic authority to report the distinct failure conditions. This Test specifically does not consider the content of dwc:higherClassification. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**" ;
+    skos:note "A fail condition may arise either from the taxon terms being internally inconsistent (not all of the information can be true at the same time), or from the vocabulary being incapable of resolving the combination of classification values. Additional Tests could be devised against a taxonomic authority to report the distinct failure conditions. This Test specifically does not consider the content of dwc:higherClassification. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25)." ;
     skos:prefLabel "Validation Classification Consistent for SingleRecord" ;
     bdqffdq:hasActedUponInformationElement <https://rs.tdwg.org/bdqtest/informationelement/15c13417-6f82-4595-ad4b-992b30d5e41c> ;
     bdqffdq:hasCriterion bdqcrit:Consistent ;
     bdqffdq:hasDataQualityDimension bdqdim:Consistency ;
-    bdqffdq:hasDateLastUpdated "2023-09-18"^^xsd:date ;
+    bdqffdq:hasDateLastUpdated "2026-12-13"^^xsd:date ;
     bdqffdq:hasResourceType bdqffdq:SingleRecord .
 
 bdqtest:298db0c9-a85a-41ee-b111-d622fd969d71 a bdqffdq:Measure ;
@@ -11621,17 +11634,17 @@ bdqtest:2a9d4cfd-815a-46e0-bb51-60724582b762 a bdqffdq:Measure ;
 bdqtest:2cd6884e-3d14-4476-94f7-1191cfff309b a bdqffdq:Validation ;
     rdfs:label "VALIDATION_CLASS_FOUND" ;
     dcterms:description "Does the value of dwc:class occur at the rank of Class in bdqval:sourceAuthority?" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/2cd6884e-3d14-4476-94f7-1191cfff309b-2026-11-20> ;
-    dcterms:modified "2026-11-20"^^xsd:date ;
-    dcterms:references <https://doi.org/10.15468/39omei> ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/2cd6884e-3d14-4476-94f7-1191cfff309b-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
+    dcterms:references <https://doi.org/10.48580/dgzzv> ;
     owl:sameAs <urn:uuid:2cd6884e-3d14-4476-94f7-1191cfff309b> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/77" ;
-    skos:note "The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**" ;
+    skos:note "The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25)." ;
     skos:prefLabel "Validation dwc:class Found for SingleRecord" ;
     bdqffdq:hasActedUponInformationElement <https://rs.tdwg.org/bdqtest/informationelement/5b155af3-2ce0-432e-ab10-2e21d6ccd32a> ;
     bdqffdq:hasCriterion bdqcrit:Found ;
     bdqffdq:hasDataQualityDimension bdqdim:Conformance ;
-    bdqffdq:hasDateLastUpdated "2023-09-18"^^xsd:date ;
+    bdqffdq:hasDateLastUpdated "2026-12-13"^^xsd:date ;
     bdqffdq:hasResourceType bdqffdq:SingleRecord .
 
 bdqtest:2fea4571-92d0-48a5-a5ba-6caecd647862 a bdqffdq:Measure ;
@@ -11795,13 +11808,14 @@ bdqtest:687d3ad1-93a3-4a1f-b69f-da5a1eb761a5 a bdqffdq:Measure ;
 bdqtest:6eeac3ed-f691-457f-a42e-eaa9c8a71ce8 a bdqffdq:Validation ;
     rdfs:label "VALIDATION_SCIENTIFICNAMEID_COMPLETE" ;
     dcterms:description "Does the value of dwc:scientificNameID contain a complete identifier?" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/6eeac3ed-f691-457f-a42e-eaa9c8a71ce8-2026-11-20> ;
-    dcterms:modified "2026-11-20"^^xsd:date ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/6eeac3ed-f691-457f-a42e-eaa9c8a71ce8-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
     dcterms:references <https://doi.org/10.15468/39omei>,
+        <https://doi.org/10.48580/dgzzv>,
         <https://en.wikipedia.org/wiki/LSID> ;
     owl:sameAs <urn:uuid:6eeac3ed-f691-457f-a42e-eaa9c8a71ce8> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/212" ;
-    skos:note "If any single bdqval:sourceAuthority such as GBIF is used, a valid and complete dwc:scientificNameID based on an alternative source authority is unlikely to provide a valid match. A text or number string as a namespace indicator without a URI will be ambiguous. As an example, GBIF's backbone taxonomy dataset can be found at https://doi.org/10.15468/39omei. When referencing a GBIF taxon by GBIF's identifier for that taxon, use the the pseudo-namespace \"gbif:\" and the form \"gbif:{integer}\" as the value for dwc:scientificNameID. Note that GBIF currently uses \"TaxonID\" for this entity. The terms NID, NSS, and URN are all Uniform Resource Identifiers - see the Wikipedia (2024) reference.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**" ;
+    skos:note "If any single bdqval:sourceAuthority such as the Catalogue of Life is used, a valid and complete dwc:scientificNameID based on an alternative source authority is unlikely to provide a valid match. A text or number string as a namespace indicator without a URI will be ambiguous. When referencing a Catalogue of Life taxon by its COL identifier, use the prefix \"col:\" and the form \"col:{id}\" (e.g. \"col:4QHKG\") as the value for dwc:scientificNameID; the prefix col is registered at identifiers.org and Bioregistry. When referencing a GBIF Backbone Taxonomy taxon (https://doi.org/10.15468/39omei) by GBIF's identifier for that taxon, use the pseudo-namespace \"gbif:\" and the form \"gbif:{integer}\"; GBIF currently uses \"TaxonID\" for this entity. The terms NID, NSS, and URN are all Uniform Resource Identifiers - see the Wikipedia (2024) reference." ;
     skos:prefLabel "Validation dwc:scientificNameID Complete for SingleRecord" ;
     bdqffdq:hasActedUponInformationElement <https://rs.tdwg.org/bdqtest/informationelement/92a6c199-f1d7-493e-b643-57d09c5131dd> ;
     bdqffdq:hasCriterion bdqcrit:Complete ;
@@ -12011,17 +12025,17 @@ bdqtest:f0fb1c79-9e3d-4d6c-a5a9-087cf57ebd26 a bdqffdq:Measure ;
 bdqtest:f2ce7d55-5b1d-426a-b00e-6d4efe3058ec a bdqffdq:Validation ;
     rdfs:label "VALIDATION_GENUS_FOUND" ;
     dcterms:description "Does the value of dwc:genus occur at the rank of Genus in the bdqval:sourceAuthority?" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/f2ce7d55-5b1d-426a-b00e-6d4efe3058ec-2026-11-20> ;
-    dcterms:modified "2026-11-20"^^xsd:date ;
-    dcterms:references <https://doi.org/10.15468/39omei> ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/f2ce7d55-5b1d-426a-b00e-6d4efe3058ec-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
+    dcterms:references <https://doi.org/10.48580/dgzzv> ;
     owl:sameAs <urn:uuid:f2ce7d55-5b1d-426a-b00e-6d4efe3058ec> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/122" ;
-    skos:note "The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**" ;
+    skos:note "The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25)." ;
     skos:prefLabel "Validation dwc:genus Found for SingleRecord" ;
     bdqffdq:hasActedUponInformationElement <https://rs.tdwg.org/bdqtest/informationelement/6417eb42-b07d-4b42-9a6a-13c592aeb5ea> ;
     bdqffdq:hasCriterion bdqcrit:Found ;
     bdqffdq:hasDataQualityDimension bdqdim:Conformance ;
-    bdqffdq:hasDateLastUpdated "2023-09-18"^^xsd:date ;
+    bdqffdq:hasDateLastUpdated "2026-12-13"^^xsd:date ;
     bdqffdq:hasResourceType bdqffdq:SingleRecord .
 
 bdqtest:f5dd74bd-6a22-4792-b675-c7ccf2a2c103 a bdqffdq:Measure ;
@@ -12159,18 +12173,18 @@ bdqtest:42408a00-bf71-4892-a399-4325e2bc1fb8 a bdqffdq:Validation ;
 bdqtest:4c09f127-737b-4686-82a0-7c8e30841590 a bdqffdq:Validation ;
     rdfs:label "VALIDATION_TAXON_UNAMBIGUOUS" ;
     dcterms:description "Can the taxon be unambiguously resolved from bdqval:sourceAuthority using the available taxon terms?" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
-    dcterms:references <https://doi.org/10.15468/39omei> ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
+    dcterms:references <https://doi.org/10.48580/dgzzv> ;
     owl:sameAs <urn:uuid:4c09f127-737b-4686-82a0-7c8e30841590> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/70" ;
-    skos:note "There are any number of potential controlled vocabularies that might be used for this Test, including local vocabularies and taxon specific vocabularies. If dwc:scientificNameID is bdqval:Empty, use dwc:scientificName and dwc:cultivarEpithet to search for a unique taxon. If dwc:scientificName is bdqval:Empty, check with the terms that form atomic parts of it (dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship), and if more than one match is found, use the remaining terms to try to disambiguate to a single Taxon record. The terms dwc:subgenus, dwc:genus, dwc:family, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:scientificNameID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID should not be used to make a match if dwc:scientificNameID and dwc:scientificName or dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship are bdqval:Empty. Note that Test VALIDATION_SCIENTIFICNAME_FOUND (3f335517-f442-4b98-b149-1e87ff16de45) is a more specific Test for a subset of Information Elements from this Test. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**" ;
+    skos:note "There are any number of potential controlled vocabularies that might be used for this Test, including local vocabularies and taxon specific vocabularies. If dwc:scientificNameID is bdqval:Empty, use dwc:scientificName and dwc:cultivarEpithet to search for a unique taxon. If dwc:scientificName is bdqval:Empty, check with the terms that form atomic parts of it (dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship), and if more than one match is found, use the remaining terms to try to disambiguate to a single Taxon record. The terms dwc:subgenus, dwc:genus, dwc:family, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:scientificNameID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID should not be used to make a match if dwc:scientificNameID and dwc:scientificName or dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship are bdqval:Empty. Note that Test VALIDATION_SCIENTIFICNAME_FOUND (3f335517-f442-4b98-b149-1e87ff16de45) is a more specific Test for a subset of Information Elements from this Test. At the time of the public review, no bdqval:sourceAuthority known to TG2 offers a service that implementations can query automatically for cultivar names: the Australian Plant Name Index (APNI) lists cultivar names, but it does not have API support for automated requests on cultivar names. The Test validation data therefore has no case with dwc:cultivarEpithet (see the BDQ Supplement). The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25)." ;
     skos:prefLabel "Validation dwc:Taxon Unambiguous for SingleRecord" ;
     bdqffdq:hasActedUponInformationElement <https://rs.tdwg.org/bdqtest/informationelement/7dbf3aca-f028-4eba-a132-db6abbd4ff16> ;
     bdqffdq:hasConsultedInformationElement <https://rs.tdwg.org/bdqtest/informationelement/1a70260f-f70c-4c36-a325-e7bdcaecc170> ;
     bdqffdq:hasCriterion bdqcrit:Unambiguous ;
     bdqffdq:hasDataQualityDimension bdqdim:Conformance ;
-    bdqffdq:hasDateLastUpdated "2023-09-18"^^xsd:date ;
+    bdqffdq:hasDateLastUpdated "2026-12-13"^^xsd:date ;
     bdqffdq:hasResourceType bdqffdq:SingleRecord .
 
 bdqtest:4e70b0e4-3fd2-4899-802c-439671374eeb a bdqffdq:Measure ;
@@ -12347,17 +12361,17 @@ bdqtest:eb4a17f6-6bea-4cdd-93dd-d5a7e9d1eccf a bdqffdq:Validation ;
 bdqtest:f01fb3f9-2f7e-418b-9f51-adf50f202aea a bdqffdq:Amendment ;
     rdfs:label "AMENDMENT_SCIENTIFICNAME_FROM_SCIENTIFICNAMEID" ;
     dcterms:description "Proposes an amendment to the value of dwc:scientificName using the dwc:scientificNameID value from the bdqval:sourceAuthority." ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/f01fb3f9-2f7e-418b-9f51-adf50f202aea-2026-11-21> ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
-    dcterms:references <https://doi.org/10.15468/39omei> ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/f01fb3f9-2f7e-418b-9f51-adf50f202aea-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
+    dcterms:references <https://doi.org/10.48580/dgzzv> ;
     owl:sameAs <urn:uuid:f01fb3f9-2f7e-418b-9f51-adf50f202aea> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/71" ;
-    skos:note "The value of dwc:scientificNameID is unambiguous if dwc:scientificNameID references a single taxon record in the bdqval:sourceAuthority. When referencing a GBIF taxon by GBIF's identifier for that taxon, use the the pseudo-namespace \"gbif:\" and the form \"gbif:{integer}\" as the value for dwc:scientificNameID. Implementers can be aware of the current GBIF api endpoint that can replace the pseduo-namespace gbif: when looking up the dwc:scientificNameID (taxonID in the gbif document), e.g. `s/gbif:/https:\\/\\/api.gbif.org\\/v1\\/species\\// ` will transform the value taxonID=gbif:8102122 to the resolvable endpoint https://api.gbif.org/v1/species/8102122. The pseudo-namespace \"gbif:\" is recommended by GBIF to reference GBIF taxon records. Where resolvable persistent identifiers exist for dwc:scientificNameID values, they should be used in full, but implementers will need to support at least the \"gbif:\" pseudo-namespace. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**" ;
+    skos:note "The value of dwc:scientificNameID is unambiguous if dwc:scientificNameID references a single taxon record in the bdqval:sourceAuthority. When referencing a Catalogue of Life taxon by its COL identifier, use the prefix \"col:\" and the form \"col:{id}\" as the value for dwc:scientificNameID. The prefix col is registered at identifiers.org and Bioregistry: https://identifiers.org/col:6LFPW resolves to the taxon in the latest release, and implementers can look up the identifier in the latest release through the ChecklistBank API, e.g. `s/col:/https:\\/\\/api.checklistbank.org\\/dataset\\/3LR\\/taxon\\//` will transform the value col:6LFPW to https://api.checklistbank.org/dataset/3LR/taxon/6LFPW. When the GBIF Backbone Taxonomy is the bdqval:sourceAuthority, use the pseudo-namespace \"gbif:\" and the form \"gbif:{integer}\" (e.g. gbif:8102122, https://api.gbif.org/v1/species/8102122). Where resolvable persistent identifiers exist for dwc:scientificNameID values, they should be used in full, but implementers will need to support at least the \"col:\" prefix. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25)." ;
     skos:prefLabel "Amendment dwc:scientificName from dwc:scientificNameID for SingleRecord" ;
     bdqffdq:hasActedUponInformationElement <https://rs.tdwg.org/bdqtest/informationelement/627a0c7f-9c5d-49ba-a3d1-1c8250cf1d0a> ;
     bdqffdq:hasConsultedInformationElement <https://rs.tdwg.org/bdqtest/informationelement/3d82cf1d-7f1e-4844-aa69-013009b7e514> ;
     bdqffdq:hasDataQualityDimension bdqdim:Completeness ;
-    bdqffdq:hasDateLastUpdated "2024-08-18"^^xsd:date ;
+    bdqffdq:hasDateLastUpdated "2026-12-13"^^xsd:date ;
     bdqffdq:hasEnhancement bdqenh:FilledInFrom ;
     bdqffdq:hasResourceType bdqffdq:SingleRecord .
 
@@ -12382,17 +12396,17 @@ bdqdim:Likeliness a bdqffdq:DataQualityDimension ;
 bdqtest:3f335517-f442-4b98-b149-1e87ff16de45 a bdqffdq:Validation ;
     rdfs:label "VALIDATION_SCIENTIFICNAME_FOUND" ;
     dcterms:description "Is there a match of the contents of dwc:scientificName with the bdqval:sourceAuthority?" ;
-    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/3f335517-f442-4b98-b149-1e87ff16de45-2026-11-20> ;
-    dcterms:modified "2026-11-20"^^xsd:date ;
-    dcterms:references <https://doi.org/10.15468/39omei> ;
+    dcterms:hasVersion <https://rs.tdwg.org/bdqtest/terms/version/3f335517-f442-4b98-b149-1e87ff16de45-2026-12-13> ;
+    dcterms:modified "2026-12-13"^^xsd:date ;
+    dcterms:references <https://doi.org/10.48580/dgzzv> ;
     owl:sameAs <urn:uuid:3f335517-f442-4b98-b149-1e87ff16de45> ;
     skos:historyNote "https://github.com/tdwg/bdq/issues/46" ;
-    skos:note "The purpose of this Test is to detect errors in the scientific name but is dependent on the abilities of the parsing of the bdqval:sourceAuthority. For research users of biodiversity data doing quality assurance, VALIDATION_TAXON_UNAMBIGUOUS (4c09f127-737b-4686-82a0-7c8e30841590) handles their needs, but for curators of datasets doing quality control, this Test provides a specific subset of targeted data cleaning, making it a valuable Test to include for the quality control case. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**" ;
+    skos:note "The purpose of this Test is to detect errors in the scientific name but is dependent on the abilities of the parsing of the bdqval:sourceAuthority. For research users of biodiversity data doing quality assurance, VALIDATION_TAXON_UNAMBIGUOUS (4c09f127-737b-4686-82a0-7c8e30841590) handles their needs, but for curators of datasets doing quality control, this Test provides a specific subset of targeted data cleaning, making it a valuable Test to include for the quality control case. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25)." ;
     skos:prefLabel "Validation dwc:scientificName Found for SingleRecord" ;
     bdqffdq:hasActedUponInformationElement <https://rs.tdwg.org/bdqtest/informationelement/627a0c7f-9c5d-49ba-a3d1-1c8250cf1d0a> ;
     bdqffdq:hasCriterion bdqcrit:Found ;
     bdqffdq:hasDataQualityDimension bdqdim:Conformance ;
-    bdqffdq:hasDateLastUpdated "2023-09-17"^^xsd:date ;
+    bdqffdq:hasDateLastUpdated "2026-12-13"^^xsd:date ;
     bdqffdq:hasResourceType bdqffdq:SingleRecord .
 
 bdqtest:7c4b9498-a8d9-4ebb-85f1-9f200c788595 a bdqffdq:Validation ;
@@ -12437,6 +12451,9 @@ bdqenh:FilledInFrom a bdqffdq:Enhancement ;
 <https://www.loc.gov/standards/datetime/> a dcterms:BibliographicResource ;
     dcterms:bibliographicCitation "Library of Congress (2019) Extended Date/Time Format (EDTF). https://www.loc.gov/standards/datetime/" .
 
+<https://doi.org/10.48580/dgzzv> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv" .
+
 <https://en.wikipedia.org/wiki/ISO_8601> a dcterms:BibliographicResource ;
     dcterms:bibliographicCitation "Wikipedia (2020) ISO 8601. https://en.wikipedia.org/wiki/ISO_8601" .
 
@@ -12445,9 +12462,6 @@ bdqenh:FilledInFrom a bdqffdq:Enhancement ;
 
 bdqcrit:InRange a bdqffdq:Criterion ;
     rdfs:label "InRange" .
-
-<https://doi.org/10.15468/39omei> a dcterms:BibliographicResource ;
-    dcterms:bibliographicCitation "GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei" .
 
 bdqcrit:Standard a bdqffdq:Criterion ;
     rdfs:label "Standard" .
