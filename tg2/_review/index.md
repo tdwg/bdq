@@ -584,7 +584,7 @@ Note: Some terms are defined differently within different documents to align wit
 
 | **Label** | **Definition** | **Context** |
 | ---- | ---- | ---- |
-| <a name="glossary_actual_parameter"/>Actual Parameter | The value that is provided when a function or method is called. Actual parameters are the real data that are passed to a function to replace the formal parameters. In the function f(x) = x^2, x is a formal parameter that can be replaced by the actual parameter value 4, and thus be evaluated as f(4) = 4^2 = 16. In VALIDATION_GENUS_FOUND, the formal parameter bdqval:sourceAuthority may take the actual parameter "GBIF Backbone Taxonomy". | bdqffdq: |
+| <a name="glossary_actual_parameter"/>Actual Parameter | The value that is provided when a function or method is called. Actual parameters are the real data that are passed to a function to replace the formal parameters. In the function f(x) = x^2, x is a formal parameter that can be replaced by the actual parameter value 4, and thus be evaluated as f(4) = 4^2 = 16. In VALIDATION_GENUS_FOUND, the formal parameter bdqval:sourceAuthority may take the actual parameter "CatalogOfLife:Latest". | bdqffdq: |
 | <a name="glossary_ALA"/>ALA | The [Atlas of Living Australia (ALA)](https://www.ala.org.au/) is a collaborative, digital, open infrastructure that pulls together Australian biodiversity data from multiple sources, making it accessible and reusable. | Biodiversity Data Aggregator |
 | <a name="glossary_ambiguous"/>Ambiguous | Used to report where `bdqdim:Conformance` is not satisfied due to `Information Elements` not being unambiguously resolvable by a `Source Authority`. | Data Quality |
 | Atlas of Living Australia | The [Atlas of Living Australia (ALA)](https://www.ala.org.au/) is a collaborative, digital, open infrastructure that pulls together Australian biodiversity data from multiple sources, making it accessible and reusable. | Biodiversity Data Aggregator |
@@ -667,6 +667,7 @@ We have used the formatting recommended by Pensoft, see https://checklist.pensof
 <li>ALA (2020) Locations - Species distributions as areas. https://support.ala.org.au/support/solutions/articles/6000234834-locations-species-distributions-as-areas</li>
 <li>Albertoni R and Isaac A (2016) Data on the Web Best Practices: Data Quality Vocabulary, W3C Working Group Note, W3C, https://www.w3.org/TR/vocab-dqv/</li>
 <li>Albertoni R and Isaac A (2020) Introducing the Data Quality Vocabulary (DQV). Semantic Web, 12(1), 81-97. https://doi.org/10.3233/SW-200382</li>
+<li>Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv</li>
 <li>Belbin L, Daly J, Hirsch T, Hobern D, Salle JL (2013) A specialist’s audit of aggregated occurrence records: An ‘aggregator’s’ perspective. ZooKeys 305: 67–76. doi: 10.3897/zookeys.305.5438</li>
 <li>Biodiversity Information Standards (TDWG) (2010) TDWG GUID Applicability Statement. https://raw.githubusercontent.com/tdwg/guid-as/master/guid/tdwg_guid_applicability_statement.pdf</li>
 <li>Biodiversity Information Standards (TDWG) (n.dat.) Annotations Interest Group. https://www.tdwg.org/community/annotations/</li>
@@ -784,7 +785,7 @@ https://doi.org/10.3897/biss.4.50889
 
 **To cite this document specifically, use the following:**
 
-TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. The Biodiversity Data Quality (BDQ) Standard. Biodiversity Information Standards (TDWG). <http://www.tdwg.org/standards/YYY/version/2026-12-14>
+[TDWG](<index.md#glossary_TDWG> "Biodiversity Information Standards") Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. The Biodiversity Data Quality (BDQ) Standard. Biodiversity Information Standards (TDWG). <http://www.tdwg.org/standards/YYY/version/2026-12-14>
 
 **Biodiversity Information Standards (TDWG)**
 

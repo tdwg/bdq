@@ -3189,11 +3189,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-23</td>
+			<td>2026-12-14</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/f9205977-f145-44f5-8cb9-e3e2e35ce908-2026-11-23">https://rs.tdwg.org/bdqtest/terms/version/f9205977-f145-44f5-8cb9-e3e2e35ce908-2026-11-23</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/f9205977-f145-44f5-8cb9-e3e2e35ce908-2026-11-23.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/f9205977-f145-44f5-8cb9-e3e2e35ce908-2026-12-14">https://rs.tdwg.org/bdqtest/terms/version/f9205977-f145-44f5-8cb9-e3e2e35ce908-2026-12-14</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/f9205977-f145-44f5-8cb9-e3e2e35ce908-2026-12-14.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -3257,7 +3257,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Example Implementation Source Code</td>
-			<td>https://github.com/FilteredPush/rec_occur_qc/blob/v1.0.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L1941</td>
+			<td>https://github.com/FilteredPush/rec_occur_qc/blob/490e02da66a3319c531ce501bde071a42f632465/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L1984</td>
 		</tr>
 		<tr>
 			<td>Source</td>
@@ -3312,11 +3312,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-21</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/431467d6-9b4b-48fa-a197-cd5379f5e889-2026-11-21">https://rs.tdwg.org/bdqtest/terms/version/431467d6-9b4b-48fa-a197-cd5379f5e889-2026-11-21</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/431467d6-9b4b-48fa-a197-cd5379f5e889-2026-11-21.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/431467d6-9b4b-48fa-a197-cd5379f5e889-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/431467d6-9b4b-48fa-a197-cd5379f5e889-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/431467d6-9b4b-48fa-a197-cd5379f5e889-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -3352,11 +3352,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>SourceAuthorities/Defaults</td>
-			<td><code>bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}</code></td><!--- NO LINK LINE --->
+			<td><code>bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}</code></td><!--- NO LINK LINE --->
 		</tr>
 		<tr>
 			<td>Notes</td>
-			<td>Return a result with no value and a Result.status of NOT_AMENDED with a Response.comment of ambiguous if the information provided does not resolve to a unique result (e.g. if homonyms exist and there is insufficient information in the provided data, for example using the lowest ranking taxa in conjunction with dwc:scientificNameAuthorship, to resolve them). When referencing a GBIF taxon by GBIF's identifier for that taxon, use the the pseudo-namespace "gbif:" and the form "gbif:{integer}" as the value for dwc:scientificNameID. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**</td>
+			<td>Return a result with no value and a Result.status of NOT_AMENDED with a Response.comment of ambiguous if the information provided does not resolve to a unique result (e.g. if homonyms exist and there is insufficient information in the provided data, for example using the lowest ranking taxa in conjunction with dwc:scientificNameAuthorship, to resolve them). When referencing a Catalogue of Life taxon by its COL identifier, use the prefix "col:" and the form "col:{id}" (e.g. "col:4QHKG") as the value for dwc:scientificNameID; the prefix col is registered at identifiers.org and Bioregistry, and https://identifiers.org/col:4QHKG resolves to the taxon in the latest release. When the GBIF Backbone Taxonomy is the bdqval:sourceAuthority, use the pseudo-namespace "gbif:" and the form "gbif:{integer}". The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).</td>
 		</tr>
 		<tr>
 			<td>Examples</td>
@@ -3384,7 +3384,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Example Implementation Source Code</td>
-			<td>https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L393</td>
+			<td>https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L397</td>
 		</tr>
 		<tr>
 			<td>Source</td>
@@ -3408,7 +3408,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> </ul></td>
+			<td><ul><li>Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv</li> </ul></td>
 		</tr>
 		<tr>
 			<td>AmendmentMethod label</td>
@@ -3439,11 +3439,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-21</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/f01fb3f9-2f7e-418b-9f51-adf50f202aea-2026-11-21">https://rs.tdwg.org/bdqtest/terms/version/f01fb3f9-2f7e-418b-9f51-adf50f202aea-2026-11-21</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/f01fb3f9-2f7e-418b-9f51-adf50f202aea-2026-11-21.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/f01fb3f9-2f7e-418b-9f51-adf50f202aea-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/f01fb3f9-2f7e-418b-9f51-adf50f202aea-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/f01fb3f9-2f7e-418b-9f51-adf50f202aea-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -3479,15 +3479,15 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>SourceAuthorities/Defaults</td>
-			<td><code>bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}</code></td><!--- NO LINK LINE --->
+			<td><code>bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}</code></td><!--- NO LINK LINE --->
 		</tr>
 		<tr>
 			<td>Notes</td>
-			<td>The value of dwc:scientificNameID is unambiguous if dwc:scientificNameID references a single taxon record in the bdqval:sourceAuthority. When referencing a GBIF taxon by GBIF's identifier for that taxon, use the the pseudo-namespace "gbif:" and the form "gbif:{integer}" as the value for dwc:scientificNameID. Implementers can be aware of the current GBIF api endpoint that can replace the pseduo-namespace gbif: when looking up the dwc:scientificNameID (taxonID in the gbif document), e.g. `s/gbif:/https:\/\/api.gbif.org\/v1\/species\// ` will transform the value taxonID=gbif:8102122 to the resolvable endpoint https://api.gbif.org/v1/species/8102122. The pseudo-namespace "gbif:" is recommended by GBIF to reference GBIF taxon records. Where resolvable persistent identifiers exist for dwc:scientificNameID values, they should be used in full, but implementers will need to support at least the "gbif:" pseudo-namespace. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**</td>
+			<td>The value of dwc:scientificNameID is unambiguous if dwc:scientificNameID references a single taxon record in the bdqval:sourceAuthority. When referencing a Catalogue of Life taxon by its COL identifier, use the prefix "col:" and the form "col:{id}" as the value for dwc:scientificNameID. The prefix col is registered at identifiers.org and Bioregistry: https://identifiers.org/col:6LFPW resolves to the taxon in the latest release, and implementers can look up the identifier in the latest release through the ChecklistBank API, e.g. `s/col:/https:\/\/api.checklistbank.org\/dataset\/3LR\/taxon\//` will transform the value col:6LFPW to https://api.checklistbank.org/dataset/3LR/taxon/6LFPW. When the GBIF Backbone Taxonomy is the bdqval:sourceAuthority, use the pseudo-namespace "gbif:" and the form "gbif:{integer}" (e.g. gbif:8102122, https://api.gbif.org/v1/species/8102122). Where resolvable persistent identifiers exist for dwc:scientificNameID values, they should be used in full, but implementers will need to support at least the "col:" prefix. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).</td>
 		</tr>
 		<tr>
 			<td>Examples</td>
-			<td>[dwc:scientificNameID="gbif:8102122", dwc:scientificName="": Response.status=FILLED_IN, Response.result=dwc:scientificName="Harpullia pendula F.Muell.", Response.comment="dwc:scientificNameID contains an interpretable value"],[dwc:scientificNameID="gbif:8a", dwc:scientificName="": Response.status=NOT_AMENDED, Response.result="", Response.comment="dwc:scientificNameID does not contain an interpretable value"]</td>
+			<td>[dwc:scientificNameID="col:6LFPW", dwc:scientificName="": Response.status=FILLED_IN, Response.result=dwc:scientificName="Harpullia pendula Planch. ex F.Muell.", Response.comment="dwc:scientificNameID contains an interpretable value"],[dwc:scientificNameID="col:8a", dwc:scientificName="": Response.status=NOT_AMENDED, Response.result="", Response.comment="dwc:scientificNameID does not contain an interpretable value"]</td>
 		</tr>
 		<tr>
 			<td>Type</td>
@@ -3511,7 +3511,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Example Implementation Source Code</td>
-			<td>https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1152</td>
+			<td>https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1170</td>
 		</tr>
 		<tr>
 			<td>Source</td>
@@ -3535,7 +3535,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> </ul></td>
+			<td><ul><li>Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv</li> </ul></td>
 		</tr>
 		<tr>
 			<td>AmendmentMethod label</td>
@@ -3935,11 +3935,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-12-12</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1-2026-12-12">https://rs.tdwg.org/bdqtest/terms/version/fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1-2026-12-12</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1-2026-12-12.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -3975,7 +3975,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Notes</td>
-			<td>While there is a W3C standard on 'web annotation', there is no TDWG recommendation on how this standard could be applied to annotating Darwin Core records. While implementation of this Test is currently problematic, TG2 considers annotations attached to any aspect of a Darwin Core record justifies this Test as a placeholder in the hope of future developments. The execution framework supplies oa:hasTarget, an IRI identifying the bdqffdq:SingleRecord under evaluation (for example dwc:occurrenceID when it is an IRI, or the record's GBIF occurrence IRI), that is, the IRI that annotations on the record would have as their oa:hasTarget. AnnoSys identifies records by their Darwin Core triplet (dwc:institutionCode, dwc:collectionCode, dwc:catalogNumber); an implementation obtains the triplet for oa:hasTarget from GBIF (the occurrences with that dwc:occurrenceID, or the GBIF occurrence itself), and asks AnnoSys whether it holds annotations of a record with that triplet. If no triplet is found, no annotation in AnnoSys references the record.</td>
+			<td>While there is a W3C standard on 'web annotation', there is no TDWG recommendation on how this standard could be applied to annotating Darwin Core records, and annotations of Darwin Core records are held in several systems without a common query interface. TG2 considers annotations attached to any aspect of a Darwin Core record significant enough to justify this Test. It can be implemented against AnnoSys, the default bdqval:annotationSystem; other annotation systems can be named in bdqval:annotationSystem. The execution framework supplies oa:hasTarget, an IRI identifying the bdqffdq:SingleRecord under evaluation (for example dwc:occurrenceID when it is an IRI, or the record's GBIF occurrence IRI), that is, the IRI that annotations on the record would have as their oa:hasTarget. AnnoSys identifies records by their Darwin Core triplet (dwc:institutionCode, dwc:collectionCode, dwc:catalogNumber); an implementation obtains the triplet for oa:hasTarget from GBIF (the occurrences with that dwc:occurrenceID, or the GBIF occurrence itself), and asks AnnoSys whether it holds annotations of a record with that triplet. If no triplet is found, no annotation in AnnoSys references the record.</td>
 		</tr>
 		<tr>
 			<td>Examples</td>
@@ -3996,6 +3996,14 @@ Including MultiRecord Measures
 		<tr>
 			<td>Criterion</td>
 			<td>NotEmpty</td>
+		</tr>
+		<tr>
+			<td>Example Implementations</td>
+			<td>Kurator/FilteredPush rec_occur_qc Library (Morris 2026d)</td>
+		</tr>
+		<tr>
+			<td>Example Implementation Source Code</td>
+			<td>https://github.com/FilteredPush/rec_occur_qc/blob/90f1712668df9ce8bc8faeaac5a70089b79353b8/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L3184</td>
 		</tr>
 		<tr>
 			<td>Source</td>
@@ -4391,11 +4399,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-17</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/03049fe5-a575-404f-b564-ae63f5a1cf8b-2026-11-17">https://rs.tdwg.org/bdqtest/terms/version/03049fe5-a575-404f-b564-ae63f5a1cf8b-2026-11-17</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/03049fe5-a575-404f-b564-ae63f5a1cf8b-2026-11-17.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/03049fe5-a575-404f-b564-ae63f5a1cf8b-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/03049fe5-a575-404f-b564-ae63f5a1cf8b-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/03049fe5-a575-404f-b564-ae63f5a1cf8b-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -4440,6 +4448,14 @@ Including MultiRecord Measures
 		<tr>
 			<td>Data Quality Dimension</td>
 			<td>Reliability</td>
+		</tr>
+		<tr>
+			<td>Example Implementations</td>
+			<td>Kurator/FilteredPush rec_occur_qc Library (Morris 2026d)</td>
+		</tr>
+		<tr>
+			<td>Example Implementation Source Code</td>
+			<td>https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.0/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L3151</td>
 		</tr>
 		<tr>
 			<td>Source</td>
@@ -4593,11 +4609,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-17</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/45fb49eb-4a1b-4b49-876f-15d5034dfc73-2026-11-17">https://rs.tdwg.org/bdqtest/terms/version/45fb49eb-4a1b-4b49-876f-15d5034dfc73-2026-11-17</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/45fb49eb-4a1b-4b49-876f-15d5034dfc73-2026-11-17.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/45fb49eb-4a1b-4b49-876f-15d5034dfc73-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/45fb49eb-4a1b-4b49-876f-15d5034dfc73-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/45fb49eb-4a1b-4b49-876f-15d5034dfc73-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -4644,6 +4660,14 @@ Including MultiRecord Measures
 			<td>Reliability</td>
 		</tr>
 		<tr>
+			<td>Example Implementations</td>
+			<td>Kurator/FilteredPush rec_occur_qc Library (Morris 2026d)</td>
+		</tr>
+		<tr>
+			<td>Example Implementation Source Code</td>
+			<td>https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.0/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L3083</td>
+		</tr>
+		<tr>
 			<td>Source</td>
 			<td>TG2-Gainesville</td>
 		</tr>
@@ -4688,11 +4712,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-17</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/453844ae-9df4-439f-8e24-c52498eca84a-2026-11-17">https://rs.tdwg.org/bdqtest/terms/version/453844ae-9df4-439f-8e24-c52498eca84a-2026-11-17</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/453844ae-9df4-439f-8e24-c52498eca84a-2026-11-17.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/453844ae-9df4-439f-8e24-c52498eca84a-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/453844ae-9df4-439f-8e24-c52498eca84a-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/453844ae-9df4-439f-8e24-c52498eca84a-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -4739,6 +4763,14 @@ Including MultiRecord Measures
 			<td>Reliability</td>
 		</tr>
 		<tr>
+			<td>Example Implementations</td>
+			<td>Kurator/FilteredPush rec_occur_qc Library (Morris 2026d)</td>
+		</tr>
+		<tr>
+			<td>Example Implementation Source Code</td>
+			<td>https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.0/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L3105</td>
+		</tr>
+		<tr>
 			<td>Source</td>
 			<td>Lee Belbin</td>
 		</tr>
@@ -4783,11 +4815,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-17</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/49a94636-a562-4e6b-803c-665c80628a3d-2026-11-17">https://rs.tdwg.org/bdqtest/terms/version/49a94636-a562-4e6b-803c-665c80628a3d-2026-11-17</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/49a94636-a562-4e6b-803c-665c80628a3d-2026-11-17.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/49a94636-a562-4e6b-803c-665c80628a3d-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/49a94636-a562-4e6b-803c-665c80628a3d-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/49a94636-a562-4e6b-803c-665c80628a3d-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -4832,6 +4864,14 @@ Including MultiRecord Measures
 		<tr>
 			<td>Data Quality Dimension</td>
 			<td>Completeness</td>
+		</tr>
+		<tr>
+			<td>Example Implementations</td>
+			<td>Kurator/FilteredPush rec_occur_qc Library (Morris 2026d)</td>
+		</tr>
+		<tr>
+			<td>Example Implementation Source Code</td>
+			<td>https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.0/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L3128</td>
 		</tr>
 		<tr>
 			<td>Source</td>
@@ -19356,11 +19396,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-21</td>
+			<td>2026-12-14</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/2750c040-1d4a-4149-99fe-0512785f2d5f-2026-11-21">https://rs.tdwg.org/bdqtest/terms/version/2750c040-1d4a-4149-99fe-0512785f2d5f-2026-11-21</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/2750c040-1d4a-4149-99fe-0512785f2d5f-2026-11-21.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/2750c040-1d4a-4149-99fe-0512785f2d5f-2026-12-14">https://rs.tdwg.org/bdqtest/terms/version/2750c040-1d4a-4149-99fe-0512785f2d5f-2026-12-14</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/2750c040-1d4a-4149-99fe-0512785f2d5f-2026-12-14.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -19392,15 +19432,15 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>SourceAuthorities/Defaults</td>
-			<td><code>bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}</code></td><!--- NO LINK LINE --->
+			<td><code>bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}</code></td><!--- NO LINK LINE --->
 		</tr>
 		<tr>
 			<td>Notes</td>
-			<td>A fail condition may arise either from the taxon terms being internally inconsistent (not all of the information can be true at the same time), or from the vocabulary being incapable of resolving the combination of classification values. Additional Tests could be devised against a taxonomic authority to report the distinct failure conditions. This Test specifically does not consider the content of dwc:higherClassification. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**</td>
+			<td>A fail condition may arise either from the taxon terms being internally inconsistent (not all of the information can be true at the same time), or from the vocabulary being incapable of resolving the combination of classification values. Additional Tests could be devised against a taxonomic authority to report the distinct failure conditions. This Test specifically does not consider the content of dwc:higherClassification. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).</td>
 		</tr>
 		<tr>
 			<td>Examples</td>
-			<td>[dwc:kingdom="", dwc:phylum="", dwc:class="", dwc:order="Myrtales", dwc:superfamily="", dwc:family="Myrtaceae", dwc:subfamily="", dwc:tribe="", dwc:subtribe="",dwc:genus="Punica": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment="The combination of values of higher classification taxonomic terms can be unambiguously resolved in the bdqval:sourceAuthority"],[dwc:kingdom="", dwc:phylum="Chordata", dwc:class="", dwc:order="Rhopalocera", dwc:superfamily="", dwc:family="Muricidae", dwc:subfamily="", dwc:tribe="", dwc:subtribe="", dwc:genus="": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment="The combination of values of higher classification taxonomic terms cannot be unambiguously resolved in the bdqval:sourceAuthority"]</td>
+			<td>[dwc:kingdom="", dwc:phylum="", dwc:class="", dwc:order="Myrtales", dwc:superfamily="", dwc:family="Lythraceae", dwc:subfamily="", dwc:tribe="", dwc:subtribe="",dwc:genus="Punica": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment="The combination of values of higher classification taxonomic terms is consistent with a classification in the bdqval:sourceAuthority"],[dwc:kingdom="", dwc:phylum="Chordata", dwc:class="", dwc:order="Rhopalocera", dwc:superfamily="", dwc:family="Muricidae", dwc:subfamily="", dwc:tribe="", dwc:subtribe="", dwc:genus="": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment="The combination of values of higher classification taxonomic terms is not consistent with any classification in the bdqval:sourceAuthority"]</td>
 		</tr>
 		<tr>
 			<td>Type</td>
@@ -19424,7 +19464,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Example Implementation Source Code</td>
-			<td>https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L2563</td>
+			<td>https://github.com/FilteredPush/sci_name_qc/blob/52d4308a224960673c081b3f5c198cec9c04ec43/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L2628</td>
 		</tr>
 		<tr>
 			<td>Source</td>
@@ -19448,7 +19488,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> </ul></td>
+			<td><ul><li>Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv</li> </ul></td>
 		</tr>
 		<tr>
 			<td>ValidationMethod label</td>
@@ -19479,11 +19519,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-20</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/2cd6884e-3d14-4476-94f7-1191cfff309b-2026-11-20">https://rs.tdwg.org/bdqtest/terms/version/2cd6884e-3d14-4476-94f7-1191cfff309b-2026-11-20</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/2cd6884e-3d14-4476-94f7-1191cfff309b-2026-11-20.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/2cd6884e-3d14-4476-94f7-1191cfff309b-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/2cd6884e-3d14-4476-94f7-1191cfff309b-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/2cd6884e-3d14-4476-94f7-1191cfff309b-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -19515,11 +19555,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>SourceAuthorities/Defaults</td>
-			<td><code>bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}</code></td><!--- NO LINK LINE --->
+			<td><code>bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}</code></td><!--- NO LINK LINE --->
 		</tr>
 		<tr>
 			<td>Notes</td>
-			<td>The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**</td>
+			<td>The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).</td>
 		</tr>
 		<tr>
 			<td>Examples</td>
@@ -19547,7 +19587,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Example Implementation Source Code</td>
-			<td>https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1345</td>
+			<td>https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1386</td>
 		</tr>
 		<tr>
 			<td>Developed As GitHub Issue</td>
@@ -19567,7 +19607,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> </ul></td>
+			<td><ul><li>Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv</li> </ul></td>
 		</tr>
 		<tr>
 			<td>ValidationMethod label</td>
@@ -22889,11 +22929,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-21</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/3667556d-d8f5-454c-922b-af8af38f613c-2026-11-21">https://rs.tdwg.org/bdqtest/terms/version/3667556d-d8f5-454c-922b-af8af38f613c-2026-11-21</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/3667556d-d8f5-454c-922b-af8af38f613c-2026-11-21.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/3667556d-d8f5-454c-922b-af8af38f613c-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/3667556d-d8f5-454c-922b-af8af38f613c-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/3667556d-d8f5-454c-922b-af8af38f613c-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -22925,11 +22965,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>SourceAuthorities/Defaults</td>
-			<td><code>bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}</code></td><!--- NO LINK LINE --->
+			<td><code>bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}</code></td><!--- NO LINK LINE --->
 		</tr>
 		<tr>
 			<td>Notes</td>
-			<td>The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**</td>
+			<td>The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).</td>
 		</tr>
 		<tr>
 			<td>Examples</td>
@@ -22957,7 +22997,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Example Implementation Source Code</td>
-			<td>https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L171</td>
+			<td>https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L183</td>
 		</tr>
 		<tr>
 			<td>Source</td>
@@ -22981,7 +23021,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> </ul></td>
+			<td><ul><li>Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv</li> </ul></td>
 		</tr>
 		<tr>
 			<td>ValidationMethod label</td>
@@ -23012,11 +23052,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-20</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/f2ce7d55-5b1d-426a-b00e-6d4efe3058ec-2026-11-20">https://rs.tdwg.org/bdqtest/terms/version/f2ce7d55-5b1d-426a-b00e-6d4efe3058ec-2026-11-20</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/f2ce7d55-5b1d-426a-b00e-6d4efe3058ec-2026-11-20.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/f2ce7d55-5b1d-426a-b00e-6d4efe3058ec-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/f2ce7d55-5b1d-426a-b00e-6d4efe3058ec-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/f2ce7d55-5b1d-426a-b00e-6d4efe3058ec-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -23048,11 +23088,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>SourceAuthorities/Defaults</td>
-			<td><code>bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}</code></td><!--- NO LINK LINE --->
+			<td><code>bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}</code></td><!--- NO LINK LINE --->
 		</tr>
 		<tr>
 			<td>Notes</td>
-			<td>The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**</td>
+			<td>The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).</td>
 		</tr>
 		<tr>
 			<td>Examples</td>
@@ -23080,7 +23120,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Example Implementation Source Code</td>
-			<td>https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1999</td>
+			<td>https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L2024</td>
 		</tr>
 		<tr>
 			<td>Source</td>
@@ -23104,7 +23144,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> </ul></td>
+			<td><ul><li>Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv</li> </ul></td>
 		</tr>
 		<tr>
 			<td>ValidationMethod label</td>
@@ -23353,11 +23393,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-20</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/125b5493-052d-4a0d-a3e1-ed5bf792689e-2026-11-20">https://rs.tdwg.org/bdqtest/terms/version/125b5493-052d-4a0d-a3e1-ed5bf792689e-2026-11-20</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/125b5493-052d-4a0d-a3e1-ed5bf792689e-2026-11-20.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/125b5493-052d-4a0d-a3e1-ed5bf792689e-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/125b5493-052d-4a0d-a3e1-ed5bf792689e-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/125b5493-052d-4a0d-a3e1-ed5bf792689e-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -23389,11 +23429,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>SourceAuthorities/Defaults</td>
-			<td><code>bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}</code></td><!--- NO LINK LINE --->
+			<td><code>bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}</code></td><!--- NO LINK LINE --->
 		</tr>
 		<tr>
 			<td>Notes</td>
-			<td>The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**</td>
+			<td>The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).</td>
 		</tr>
 		<tr>
 			<td>Examples</td>
@@ -23421,7 +23461,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Example Implementation Source Code</td>
-			<td>https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1386</td>
+			<td>https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1422</td>
 		</tr>
 		<tr>
 			<td>Source</td>
@@ -23445,7 +23485,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> </ul></td>
+			<td><ul><li>Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv</li> </ul></td>
 		</tr>
 		<tr>
 			<td>ValidationMethod label</td>
@@ -25157,11 +25197,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-20</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/81cc974d-43cc-4c0f-a5e0-afa23b455aa3-2026-11-20">https://rs.tdwg.org/bdqtest/terms/version/81cc974d-43cc-4c0f-a5e0-afa23b455aa3-2026-11-20</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/81cc974d-43cc-4c0f-a5e0-afa23b455aa3-2026-11-20.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/81cc974d-43cc-4c0f-a5e0-afa23b455aa3-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/81cc974d-43cc-4c0f-a5e0-afa23b455aa3-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/81cc974d-43cc-4c0f-a5e0-afa23b455aa3-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -25193,11 +25233,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>SourceAuthorities/Defaults</td>
-			<td><code>bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}</code></td><!--- NO LINK LINE --->
+			<td><code>bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}</code></td><!--- NO LINK LINE --->
 		</tr>
 		<tr>
 			<td>Notes</td>
-			<td>The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**</td>
+			<td>The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).</td>
 		</tr>
 		<tr>
 			<td>Examples</td>
@@ -25225,7 +25265,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Example Implementation Source Code</td>
-			<td>https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1459</td>
+			<td>https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1490</td>
 		</tr>
 		<tr>
 			<td>Source</td>
@@ -25249,7 +25289,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> </ul></td>
+			<td><ul><li>Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv</li> </ul></td>
 		</tr>
 		<tr>
 			<td>ValidationMethod label</td>
@@ -25403,11 +25443,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-23</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/eaad41c5-1d46-4917-a08b-4fd1d7ff5c0f-2026-11-23">https://rs.tdwg.org/bdqtest/terms/version/eaad41c5-1d46-4917-a08b-4fd1d7ff5c0f-2026-11-23</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/eaad41c5-1d46-4917-a08b-4fd1d7ff5c0f-2026-11-23.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/eaad41c5-1d46-4917-a08b-4fd1d7ff5c0f-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/eaad41c5-1d46-4917-a08b-4fd1d7ff5c0f-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/eaad41c5-1d46-4917-a08b-4fd1d7ff5c0f-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -25439,15 +25479,15 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>SourceAuthorities/Defaults</td>
-			<td><code>bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}</code></td><!--- NO LINK LINE --->
+			<td><code>bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}</code></td><!--- NO LINK LINE --->
 		</tr>
 		<tr>
 			<td>Notes</td>
-			<td>The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**</td>
+			<td>The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).</td>
 		</tr>
 		<tr>
 			<td>Examples</td>
-			<td>[dwc:phylum="Tracheophyta": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment="dwc:phylum has an equivalent at the rank of Phylum in the bdqval:sourceAuthority. GBIF.org uses Tracheophyta for the Phylum including ferns"],[dwc:phylum="Trachyophyta": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment="dwc:phylum does not have an equivalent at the rank of Phylum in the bdqval:sourceAuthority."]</td>
+			<td>[dwc:phylum="Tracheophyta": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment="dwc:phylum has an equivalent at the rank of Phylum in the bdqval:sourceAuthority. The Catalogue of Life uses Tracheophyta for the Phylum including ferns"],[dwc:phylum="Trachyophyta": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment="dwc:phylum does not have an equivalent at the rank of Phylum in the bdqval:sourceAuthority."]</td>
 		</tr>
 		<tr>
 			<td>Type</td>
@@ -25471,7 +25511,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Example Implementation Source Code</td>
-			<td>https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L130</td>
+			<td>https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L147</td>
 		</tr>
 		<tr>
 			<td>Source</td>
@@ -25495,7 +25535,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> </ul></td>
+			<td><ul><li>Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv</li> </ul></td>
 		</tr>
 		<tr>
 			<td>ValidationMethod label</td>
@@ -25526,11 +25566,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-20</td>
+			<td>2026-12-14</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/17f03f1f-f74d-40c0-8071-2927cfc9487b-2026-11-20">https://rs.tdwg.org/bdqtest/terms/version/17f03f1f-f74d-40c0-8071-2927cfc9487b-2026-11-20</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/17f03f1f-f74d-40c0-8071-2927cfc9487b-2026-11-20.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/17f03f1f-f74d-40c0-8071-2927cfc9487b-2026-12-14">https://rs.tdwg.org/bdqtest/terms/version/17f03f1f-f74d-40c0-8071-2927cfc9487b-2026-12-14</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/17f03f1f-f74d-40c0-8071-2927cfc9487b-2026-12-14.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -25603,10 +25643,6 @@ Including MultiRecord Measures
 		<tr>
 			<td>has Use Cases</td>
 			<td>bdquc:Taxon-Management</td>
-		</tr>
-		<tr>
-			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> </ul></td>
 		</tr>
 		<tr>
 			<td>ValidationMethod label</td>
@@ -25740,11 +25776,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-20</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/6eeac3ed-f691-457f-a42e-eaa9c8a71ce8-2026-11-20">https://rs.tdwg.org/bdqtest/terms/version/6eeac3ed-f691-457f-a42e-eaa9c8a71ce8-2026-11-20</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/6eeac3ed-f691-457f-a42e-eaa9c8a71ce8-2026-11-20.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/6eeac3ed-f691-457f-a42e-eaa9c8a71ce8-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/6eeac3ed-f691-457f-a42e-eaa9c8a71ce8-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/6eeac3ed-f691-457f-a42e-eaa9c8a71ce8-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -25772,7 +25808,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Notes</td>
-			<td>If any single bdqval:sourceAuthority such as GBIF is used, a valid and complete dwc:scientificNameID based on an alternative source authority is unlikely to provide a valid match. A text or number string as a namespace indicator without a URI will be ambiguous. As an example, GBIF's backbone taxonomy dataset can be found at https://doi.org/10.15468/39omei. When referencing a GBIF taxon by GBIF's identifier for that taxon, use the the pseudo-namespace "gbif:" and the form "gbif:{integer}" as the value for dwc:scientificNameID. Note that GBIF currently uses "TaxonID" for this entity. The terms NID, NSS, and URN are all Uniform Resource Identifiers - see the Wikipedia (2024) reference.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**</td>
+			<td>If any single bdqval:sourceAuthority such as the Catalogue of Life is used, a valid and complete dwc:scientificNameID based on an alternative source authority is unlikely to provide a valid match. A text or number string as a namespace indicator without a URI will be ambiguous. When referencing a Catalogue of Life taxon by its COL identifier, use the prefix "col:" and the form "col:{id}" (e.g. "col:4QHKG") as the value for dwc:scientificNameID; the prefix col is registered at identifiers.org and Bioregistry. When referencing a GBIF Backbone Taxonomy taxon (https://doi.org/10.15468/39omei) by GBIF's identifier for that taxon, use the pseudo-namespace "gbif:" and the form "gbif:{integer}"; GBIF currently uses "TaxonID" for this entity. The terms NID, NSS, and URN are all Uniform Resource Identifiers - see the Wikipedia (2024) reference.</td>
 		</tr>
 		<tr>
 			<td>Examples</td>
@@ -25820,7 +25856,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> <li>Wikipedia (2024) LSID (Life Science Identifier). https://en.wikipedia.org/wiki/LSID</li> <li>Wikipedia (2024) Uniform Resource Name (URN). https://en.wikipedia.org/wiki/Uniform_Resource_Name</ul></td>
+			<td><ul><li>Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv</li> <li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> <li>Wikipedia (2024) LSID (Life Science Identifier). https://en.wikipedia.org/wiki/LSID</li> <li>Wikipedia (2024) Uniform Resource Name (URN). https://en.wikipedia.org/wiki/Uniform_Resource_Name</ul></td>
 		</tr>
 		<tr>
 			<td>ValidationMethod label</td>
@@ -25851,11 +25887,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-20</td>
+			<td>2026-12-14</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/401bf207-9a55-4dff-88a5-abcd58ad97fa-2026-11-20">https://rs.tdwg.org/bdqtest/terms/version/401bf207-9a55-4dff-88a5-abcd58ad97fa-2026-11-20</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/401bf207-9a55-4dff-88a5-abcd58ad97fa-2026-11-20.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/401bf207-9a55-4dff-88a5-abcd58ad97fa-2026-12-14">https://rs.tdwg.org/bdqtest/terms/version/401bf207-9a55-4dff-88a5-abcd58ad97fa-2026-12-14</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/401bf207-9a55-4dff-88a5-abcd58ad97fa-2026-12-14.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -25926,10 +25962,6 @@ Including MultiRecord Measures
 			<td>bdquc:Alien-Species, bdquc:Taxon-Management</td>
 		</tr>
 		<tr>
-			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> </ul></td>
-		</tr>
-		<tr>
 			<td>ValidationMethod label</td>
 			<td>ValidationMethod: VALIDATION_SCIENTIFICNAMEID_NOTEMPTY with Specification: Specification for: VALIDATION_SCIENTIFICNAMEID_NOTEMPTY</td>
 		</tr>
@@ -25958,11 +25990,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-20</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/3f335517-f442-4b98-b149-1e87ff16de45-2026-11-20">https://rs.tdwg.org/bdqtest/terms/version/3f335517-f442-4b98-b149-1e87ff16de45-2026-11-20</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/3f335517-f442-4b98-b149-1e87ff16de45-2026-11-20.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/3f335517-f442-4b98-b149-1e87ff16de45-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/3f335517-f442-4b98-b149-1e87ff16de45-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/3f335517-f442-4b98-b149-1e87ff16de45-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -25994,11 +26026,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>SourceAuthorities/Defaults</td>
-			<td><code>bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}</code></td><!--- NO LINK LINE --->
+			<td><code>bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}</code></td><!--- NO LINK LINE --->
 		</tr>
 		<tr>
 			<td>Notes</td>
-			<td>The purpose of this Test is to detect errors in the scientific name but is dependent on the abilities of the parsing of the bdqval:sourceAuthority. For research users of biodiversity data doing quality assurance, VALIDATION_TAXON_UNAMBIGUOUS (4c09f127-737b-4686-82a0-7c8e30841590) handles their needs, but for curators of datasets doing quality control, this Test provides a specific subset of targeted data cleaning, making it a valuable Test to include for the quality control case. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**</td>
+			<td>The purpose of this Test is to detect errors in the scientific name but is dependent on the abilities of the parsing of the bdqval:sourceAuthority. For research users of biodiversity data doing quality assurance, VALIDATION_TAXON_UNAMBIGUOUS (4c09f127-737b-4686-82a0-7c8e30841590) handles their needs, but for curators of datasets doing quality control, this Test provides a specific subset of targeted data cleaning, making it a valuable Test to include for the quality control case. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).</td>
 		</tr>
 		<tr>
 			<td>Examples</td>
@@ -26026,7 +26058,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Example Implementation Source Code</td>
-			<td>https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L212</td>
+			<td>https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L219</td>
 		</tr>
 		<tr>
 			<td>Source</td>
@@ -26050,7 +26082,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> </ul></td>
+			<td><ul><li>Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv</li> </ul></td>
 		</tr>
 		<tr>
 			<td>ValidationMethod label</td>
@@ -26081,11 +26113,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-20</td>
+			<td>2026-12-14</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/7c4b9498-a8d9-4ebb-85f1-9f200c788595-2026-11-20">https://rs.tdwg.org/bdqtest/terms/version/7c4b9498-a8d9-4ebb-85f1-9f200c788595-2026-11-20</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/7c4b9498-a8d9-4ebb-85f1-9f200c788595-2026-11-20.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/7c4b9498-a8d9-4ebb-85f1-9f200c788595-2026-12-14">https://rs.tdwg.org/bdqtest/terms/version/7c4b9498-a8d9-4ebb-85f1-9f200c788595-2026-12-14</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/7c4b9498-a8d9-4ebb-85f1-9f200c788595-2026-12-14.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -26154,10 +26186,6 @@ Including MultiRecord Measures
 		<tr>
 			<td>has Use Cases</td>
 			<td>bdquc:Taxon-Management, bdquc:Alien-Species, bdquc:Spatial-Temporal_Patterns, bdquc:Species-Distribution-Modeling-Trees</td>
-		</tr>
-		<tr>
-			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> </ul></td>
 		</tr>
 		<tr>
 			<td>ValidationMethod label</td>
@@ -26882,11 +26910,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Modified</td>
-			<td>2026-11-21</td>
+			<td>2026-12-13</td>
 		</tr>
 		<tr>
 			<td>Term version IRI</td>
-			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-11-21">https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-11-21</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-11-21.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
+			<td><a href="https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-12-13">https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-12-13</a> <a href="https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-12-13.ttl" title="RDF (Turtle)"><img src="/assets/img/rdf-graph.svg" alt="RDF (Turtle)" class="rdf-icon"></a></td>
 		</tr>
 		<tr>
 			<td>Label</td>
@@ -26922,11 +26950,11 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>SourceAuthorities/Defaults</td>
-			<td><code>bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}</code></td><!--- NO LINK LINE --->
+			<td><code>bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}</code></td><!--- NO LINK LINE --->
 		</tr>
 		<tr>
 			<td>Notes</td>
-			<td>There are any number of potential controlled vocabularies that might be used for this Test, including local vocabularies and taxon specific vocabularies. If dwc:scientificNameID is bdqval:Empty, use dwc:scientificName and dwc:cultivarEpithet to search for a unique taxon. If dwc:scientificName is bdqval:Empty, check with the terms that form atomic parts of it (dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship), and if more than one match is found, use the remaining terms to try to disambiguate to a single Taxon record. The terms dwc:subgenus, dwc:genus, dwc:family, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:scientificNameID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID should not be used to make a match if dwc:scientificNameID and dwc:scientificName or dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship are bdqval:Empty. Note that Test VALIDATION_SCIENTIFICNAME_FOUND (3f335517-f442-4b98-b149-1e87ff16de45) is a more specific Test for a subset of Information Elements from this Test. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**</td>
+			<td>There are any number of potential controlled vocabularies that might be used for this Test, including local vocabularies and taxon specific vocabularies. If dwc:scientificNameID is bdqval:Empty, use dwc:scientificName and dwc:cultivarEpithet to search for a unique taxon. If dwc:scientificName is bdqval:Empty, check with the terms that form atomic parts of it (dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship), and if more than one match is found, use the remaining terms to try to disambiguate to a single Taxon record. The terms dwc:subgenus, dwc:genus, dwc:family, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:scientificNameID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID should not be used to make a match if dwc:scientificNameID and dwc:scientificName or dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship are bdqval:Empty. Note that Test VALIDATION_SCIENTIFICNAME_FOUND (3f335517-f442-4b98-b149-1e87ff16de45) is a more specific Test for a subset of Information Elements from this Test. At the time of the public review, no bdqval:sourceAuthority known to TG2 offers a service that implementations can query automatically for cultivar names: the Australian Plant Name Index (APNI) lists cultivar names, but it does not have API support for automated requests on cultivar names. The Test validation data therefore has no case with dwc:cultivarEpithet (see the BDQ Supplement). The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).</td>
 		</tr>
 		<tr>
 			<td>Examples</td>
@@ -26954,7 +26982,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>Example Implementation Source Code</td>
-			<td>https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L792</td>
+			<td>https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L795</td>
 		</tr>
 		<tr>
 			<td>Source</td>
@@ -26978,7 +27006,7 @@ Including MultiRecord Measures
 		</tr>
 		<tr>
 			<td>References</td>
-			<td><ul><li>GBIF Secretariat (2023) GBIF Backbone Taxonomy. Checklist dataset. https://doi.org/10.15468/39omei</li> </ul></td>
+			<td><ul><li>Bánki O, Roskov Y, Hernández Robles DR, et al. (2026) Catalogue of Life (2026 Base). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgzzv</li> </ul></td>
 		</tr>
 		<tr>
 			<td>ValidationMethod label</td>

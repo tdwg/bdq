@@ -7,7 +7,7 @@
 
 Draft Standard for Review
 
-<!--- Note: This document deliberately diverges from many of the SHOULD expecations of section 3.2.3 Layout and style of the SDS for the express purpose of simplicity. Some header values have been included in the first paragraph of text, others have been omitted, a table of contents has been omitted, the introduction and abstract are combined, the introduction is not given a heading, and, in consequence, headings are not numbered. --->
+<!--- Note: This document deliberately diverges from many of the SHOULD expectations of section 3.2.3 Layout and style of the SDS for the express purpose of simplicity. Some header values have been included in the first paragraph of text, others have been omitted, a table of contents has been omitted, the introduction and abstract are combined, the introduction is not given a heading, and, in consequence, headings are not numbered. --->
 
 This document is intended to be an easy-to-read reference for the Tests maintained as part of the TDWG standard [BDQ](http://www.tdwg.org/standards/YYY) produced by the TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions and maintained by the BDQ Maintenance Interest Group. This document lists the BDQ Tests, described by the [Terms Used in the BDQ Tests Quick Reference Guide](bdqtest_qrg_term_descriptions.md). Definitions, comments, and examples may include namespace abbreviations (e.g., `bdqval:`, `dwc:`). These are required as the meaning for the word is defined specifically in that namespace. Thus, `dwc:Event` means Event as defined by Darwin Core at [https://dwc.tdwg.org/terms/#event](https://dwc.tdwg.org/terms/#event).
 
@@ -2261,7 +2261,7 @@ This Test must return NOT_COMPLIANT if there is leading or trailing whitespace o
 ###  VALIDATION_CLASSIFICATION_CONSISTENT
 
 ####  Validation Classification Consistent
-https://rs.tdwg.org/bdqtest/terms/version/2750c040-1d4a-4149-99fe-0512785f2d5f-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/2750c040-1d4a-4149-99fe-0512785f2d5f-2026-12-14
 Acts upon  SingleRecord
 
 #### Description
@@ -2283,13 +2283,13 @@ bdqval:sourceAuthority
 
 #### Default Parameter Values
 
-`bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}`
+`bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}`
 
 #### Examples
 
-dwc:kingdom="", dwc:phylum="", dwc:class="", dwc:order="Myrtales", dwc:superfamily="", dwc:family="Myrtaceae", dwc:subfamily="", dwc:tribe="", dwc:subtribe="",dwc:genus="Punica": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment="The combination of values of higher classification taxonomic terms can be unambiguously resolved in the bdqval:sourceAuthority"
+dwc:kingdom="", dwc:phylum="", dwc:class="", dwc:order="Myrtales", dwc:superfamily="", dwc:family="Lythraceae", dwc:subfamily="", dwc:tribe="", dwc:subtribe="",dwc:genus="Punica": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment="The combination of values of higher classification taxonomic terms is consistent with a classification in the bdqval:sourceAuthority"
 
-dwc:kingdom="", dwc:phylum="Chordata", dwc:class="", dwc:order="Rhopalocera", dwc:superfamily="", dwc:family="Muricidae", dwc:subfamily="", dwc:tribe="", dwc:subtribe="", dwc:genus="": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment="The combination of values of higher classification taxonomic terms cannot be unambiguously resolved in the bdqval:sourceAuthority"
+dwc:kingdom="", dwc:phylum="Chordata", dwc:class="", dwc:order="Rhopalocera", dwc:superfamily="", dwc:family="Muricidae", dwc:subfamily="", dwc:tribe="", dwc:subtribe="", dwc:genus="": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment="The combination of values of higher classification taxonomic terms is not consistent with any classification in the bdqval:sourceAuthority"
 
 
 #### Use Cases
@@ -2298,7 +2298,7 @@ bdquc:Taxon-Management, bdquc:Alien-Species
 
 #### Notes
 
-A fail condition may arise either from the taxon terms being internally inconsistent (not all of the information can be true at the same time), or from the vocabulary being incapable of resolving the combination of classification values. Additional Tests could be devised against a taxonomic authority to report the distinct failure conditions. This Test specifically does not consider the content of dwc:higherClassification. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**
+A fail condition may arise either from the taxon terms being internally inconsistent (not all of the information can be true at the same time), or from the vocabulary being incapable of resolving the combination of classification values. Additional Tests could be devised against a taxonomic authority to report the distinct failure conditions. This Test specifically does not consider the content of dwc:higherClassification. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************
@@ -2306,7 +2306,7 @@ A fail condition may arise either from the taxon terms being internally inconsis
 ###  VALIDATION_CLASS_FOUND
 
 ####  Validation dwc:class Found
-https://rs.tdwg.org/bdqtest/terms/version/2cd6884e-3d14-4476-94f7-1191cfff309b-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/2cd6884e-3d14-4476-94f7-1191cfff309b-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -2328,7 +2328,7 @@ bdqval:sourceAuthority
 
 #### Default Parameter Values
 
-`bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}`
+`bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}`
 
 #### Examples
 
@@ -2343,7 +2343,7 @@ bdquc:Taxon-Management, bdquc:Alien-Species
 
 #### Notes
 
-The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**
+The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************
@@ -2351,7 +2351,7 @@ The purpose of this Test is to check whether the value is a name that is a resul
 ###  VALIDATION_FAMILY_FOUND
 
 ####  Validation dwc:family Found
-https://rs.tdwg.org/bdqtest/terms/version/3667556d-d8f5-454c-922b-af8af38f613c-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/3667556d-d8f5-454c-922b-af8af38f613c-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -2373,7 +2373,7 @@ bdqval:sourceAuthority
 
 #### Default Parameter Values
 
-`bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}`
+`bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}`
 
 #### Examples
 
@@ -2388,7 +2388,7 @@ bdquc:Taxon-Management
 
 #### Notes
 
-The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**
+The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************
@@ -2396,7 +2396,7 @@ The purpose of this Test is to check whether the value is a name that is a resul
 ###  VALIDATION_GENUS_FOUND
 
 ####  Validation dwc:genus Found
-https://rs.tdwg.org/bdqtest/terms/version/f2ce7d55-5b1d-426a-b00e-6d4efe3058ec-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/f2ce7d55-5b1d-426a-b00e-6d4efe3058ec-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -2418,7 +2418,7 @@ bdqval:sourceAuthority
 
 #### Default Parameter Values
 
-`bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}`
+`bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}`
 
 #### Examples
 
@@ -2433,7 +2433,7 @@ bdquc:Taxon-Management, bdquc:Alien-Species
 
 #### Notes
 
-The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**
+The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************
@@ -2441,7 +2441,7 @@ The purpose of this Test is to check whether the value is a name that is a resul
 ###  VALIDATION_KINGDOM_FOUND
 
 ####  Validation dwc:kingdom Found
-https://rs.tdwg.org/bdqtest/terms/version/125b5493-052d-4a0d-a3e1-ed5bf792689e-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/125b5493-052d-4a0d-a3e1-ed5bf792689e-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -2463,7 +2463,7 @@ bdqval:sourceAuthority
 
 #### Default Parameter Values
 
-`bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}`
+`bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}`
 
 #### Examples
 
@@ -2478,7 +2478,7 @@ bdquc:Taxon-Management
 
 #### Notes
 
-The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**
+The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************
@@ -2552,7 +2552,7 @@ bdquc:Taxon-Management
 ###  VALIDATION_ORDER_FOUND
 
 ####  Validation dwc:order Found
-https://rs.tdwg.org/bdqtest/terms/version/81cc974d-43cc-4c0f-a5e0-afa23b455aa3-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/81cc974d-43cc-4c0f-a5e0-afa23b455aa3-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -2574,7 +2574,7 @@ bdqval:sourceAuthority
 
 #### Default Parameter Values
 
-`bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}`
+`bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}`
 
 #### Examples
 
@@ -2589,7 +2589,7 @@ bdquc:Taxon-Management
 
 #### Notes
 
-The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**
+The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************
@@ -2597,7 +2597,7 @@ The purpose of this Test is to check whether the value is a name that is a resul
 ###  VALIDATION_PHYLUM_FOUND
 
 ####  Validation dwc:phylum Found
-https://rs.tdwg.org/bdqtest/terms/version/eaad41c5-1d46-4917-a08b-4fd1d7ff5c0f-2026-11-23
+https://rs.tdwg.org/bdqtest/terms/version/eaad41c5-1d46-4917-a08b-4fd1d7ff5c0f-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -2619,11 +2619,11 @@ bdqval:sourceAuthority
 
 #### Default Parameter Values
 
-`bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}`
+`bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}`
 
 #### Examples
 
-dwc:phylum="Tracheophyta": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment="dwc:phylum has an equivalent at the rank of Phylum in the bdqval:sourceAuthority. GBIF.org uses Tracheophyta for the Phylum including ferns"
+dwc:phylum="Tracheophyta": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment="dwc:phylum has an equivalent at the rank of Phylum in the bdqval:sourceAuthority. The Catalogue of Life uses Tracheophyta for the Phylum including ferns"
 
 dwc:phylum="Trachyophyta": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment="dwc:phylum does not have an equivalent at the rank of Phylum in the bdqval:sourceAuthority."
 
@@ -2634,7 +2634,7 @@ bdquc:Taxon-Management
 
 #### Notes
 
-The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**
+The purpose of this Test is to check whether the value is a name that is a result of a nomenclatural act at this rank. This excludes unpublished names, misspellings and vernacular names. It is expected that the Test will designate the source authority against which to check. The same Test might return distinct results when using distinct source authorities. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************
@@ -2642,7 +2642,7 @@ The purpose of this Test is to check whether the value is a name that is a resul
 ###  VALIDATION_POLYNOMIAL_CONSISTENT
 
 ####  Validation Polynomial Consistent
-https://rs.tdwg.org/bdqtest/terms/version/17f03f1f-f74d-40c0-8071-2927cfc9487b-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/17f03f1f-f74d-40c0-8071-2927cfc9487b-2026-12-14
 Acts upon  SingleRecord
 
 #### Description
@@ -2712,7 +2712,7 @@ bdquc:Alien-Species, bdquc:Taxon-Management
 ###  VALIDATION_SCIENTIFICNAMEID_COMPLETE
 
 ####  Validation dwc:scientificNameID Complete
-https://rs.tdwg.org/bdqtest/terms/version/6eeac3ed-f691-457f-a42e-eaa9c8a71ce8-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/6eeac3ed-f691-457f-a42e-eaa9c8a71ce8-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -2741,7 +2741,7 @@ bdquc:Alien-Species, bdquc:Taxon-Management
 
 #### Notes
 
-If any single bdqval:sourceAuthority such as GBIF is used, a valid and complete dwc:scientificNameID based on an alternative source authority is unlikely to provide a valid match. A text or number string as a namespace indicator without a URI will be ambiguous. As an example, GBIF's backbone taxonomy dataset can be found at https://doi.org/10.15468/39omei. When referencing a GBIF taxon by GBIF's identifier for that taxon, use the the pseudo-namespace "gbif:" and the form "gbif:{integer}" as the value for dwc:scientificNameID. Note that GBIF currently uses "TaxonID" for this entity. The terms NID, NSS, and URN are all Uniform Resource Identifiers - see the Wikipedia (2024) reference.  **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**
+If any single bdqval:sourceAuthority such as the Catalogue of Life is used, a valid and complete dwc:scientificNameID based on an alternative source authority is unlikely to provide a valid match. A text or number string as a namespace indicator without a URI will be ambiguous. When referencing a Catalogue of Life taxon by its COL identifier, use the prefix "col:" and the form "col:{id}" (e.g. "col:4QHKG") as the value for dwc:scientificNameID; the prefix col is registered at identifiers.org and Bioregistry. When referencing a GBIF Backbone Taxonomy taxon (https://doi.org/10.15468/39omei) by GBIF's identifier for that taxon, use the pseudo-namespace "gbif:" and the form "gbif:{integer}"; GBIF currently uses "TaxonID" for this entity. The terms NID, NSS, and URN are all Uniform Resource Identifiers - see the Wikipedia (2024) reference.
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************
@@ -2749,7 +2749,7 @@ If any single bdqval:sourceAuthority such as GBIF is used, a valid and complete 
 ###  VALIDATION_SCIENTIFICNAMEID_NOTEMPTY
 
 ####  Validation dwc:scientificNameID Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/401bf207-9a55-4dff-88a5-abcd58ad97fa-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/401bf207-9a55-4dff-88a5-abcd58ad97fa-2026-12-14
 Acts upon  SingleRecord
 
 #### Description
@@ -2782,7 +2782,7 @@ bdquc:Alien-Species, bdquc:Taxon-Management
 ###  VALIDATION_SCIENTIFICNAME_FOUND
 
 ####  Validation dwc:scientificName Found
-https://rs.tdwg.org/bdqtest/terms/version/3f335517-f442-4b98-b149-1e87ff16de45-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/3f335517-f442-4b98-b149-1e87ff16de45-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -2804,7 +2804,7 @@ bdqval:sourceAuthority
 
 #### Default Parameter Values
 
-`bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}`
+`bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}`
 
 #### Examples
 
@@ -2819,7 +2819,7 @@ bdquc:Taxon-Management, bdquc:Alien-Species, bdquc:Spatial-Temporal_Patterns, bd
 
 #### Notes
 
-The purpose of this Test is to detect errors in the scientific name but is dependent on the abilities of the parsing of the bdqval:sourceAuthority. For research users of biodiversity data doing quality assurance, VALIDATION_TAXON_UNAMBIGUOUS (4c09f127-737b-4686-82a0-7c8e30841590) handles their needs, but for curators of datasets doing quality control, this Test provides a specific subset of targeted data cleaning, making it a valuable Test to include for the quality control case. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**
+The purpose of this Test is to detect errors in the scientific name but is dependent on the abilities of the parsing of the bdqval:sourceAuthority. For research users of biodiversity data doing quality assurance, VALIDATION_TAXON_UNAMBIGUOUS (4c09f127-737b-4686-82a0-7c8e30841590) handles their needs, but for curators of datasets doing quality control, this Test provides a specific subset of targeted data cleaning, making it a valuable Test to include for the quality control case. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************
@@ -2827,7 +2827,7 @@ The purpose of this Test is to detect errors in the scientific name but is depen
 ###  VALIDATION_SCIENTIFICNAME_NOTEMPTY
 
 ####  Validation dwc:scientificName Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/7c4b9498-a8d9-4ebb-85f1-9f200c788595-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/7c4b9498-a8d9-4ebb-85f1-9f200c788595-2026-12-14
 Acts upon  SingleRecord
 
 #### Description
@@ -2975,7 +2975,7 @@ This tests for records that have no taxonomic (NAME) information. If there is an
 ###  VALIDATION_TAXON_UNAMBIGUOUS
 
 ####  Validation dwc:Taxon Unambiguous
-https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -3000,7 +3000,7 @@ bdqval:sourceAuthority
 
 #### Default Parameter Values
 
-`bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}`
+`bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}`
 
 #### Examples
 
@@ -3015,7 +3015,7 @@ bdquc:Taxon-Management, bdquc:Alien-Species, bdquc:Spatial-Temporal_Patterns
 
 #### Notes
 
-There are any number of potential controlled vocabularies that might be used for this Test, including local vocabularies and taxon specific vocabularies. If dwc:scientificNameID is bdqval:Empty, use dwc:scientificName and dwc:cultivarEpithet to search for a unique taxon. If dwc:scientificName is bdqval:Empty, check with the terms that form atomic parts of it (dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship), and if more than one match is found, use the remaining terms to try to disambiguate to a single Taxon record. The terms dwc:subgenus, dwc:genus, dwc:family, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:scientificNameID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID should not be used to make a match if dwc:scientificNameID and dwc:scientificName or dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship are bdqval:Empty. Note that Test VALIDATION_SCIENTIFICNAME_FOUND (3f335517-f442-4b98-b149-1e87ff16de45) is a more specific Test for a subset of Information Elements from this Test. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**
+There are any number of potential controlled vocabularies that might be used for this Test, including local vocabularies and taxon specific vocabularies. If dwc:scientificNameID is bdqval:Empty, use dwc:scientificName and dwc:cultivarEpithet to search for a unique taxon. If dwc:scientificName is bdqval:Empty, check with the terms that form atomic parts of it (dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship), and if more than one match is found, use the remaining terms to try to disambiguate to a single Taxon record. The terms dwc:subgenus, dwc:genus, dwc:family, dwc:order, dwc:class, dwc:phylum, dwc:kingdom, dwc:higherClassification, dwc:scientificNameID, dwc:acceptedNameUsageID, dwc:originalNameUsageID, dwc:taxonConceptID should not be used to make a match if dwc:scientificNameID and dwc:scientificName or dwc:genericName, dwc:specificEpithet, dwc:infraspecificEpithet, dwc:taxonRank, dwc:scientificNameAuthorship are bdqval:Empty. Note that Test VALIDATION_SCIENTIFICNAME_FOUND (3f335517-f442-4b98-b149-1e87ff16de45) is a more specific Test for a subset of Information Elements from this Test. At the time of the public review, no bdqval:sourceAuthority known to TG2 offers a service that implementations can query automatically for cultivar names: the Australian Plant Name Index (APNI) lists cultivar names, but it does not have API support for automated requests on cultivar names. The Test validation data therefore has no case with dwc:cultivarEpithet (see the BDQ Supplement). The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************
@@ -3023,7 +3023,7 @@ There are any number of potential controlled vocabularies that might be used for
 ###  MEASURE_AMENDMENTS_PROPOSED
 
 ####  Measure Amendments Proposed
-https://rs.tdwg.org/bdqtest/terms/version/03049fe5-a575-404f-b564-ae63f5a1cf8b-2026-11-17
+https://rs.tdwg.org/bdqtest/terms/version/03049fe5-a575-404f-b564-ae63f5a1cf8b-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -3058,7 +3058,7 @@ If no AMENDMENT Tests were run on the record, the result is 0.
 ###  MEASURE_VALIDATIONTESTS_COMPLIANT
 
 ####  Measure Validation Tests Compliant
-https://rs.tdwg.org/bdqtest/terms/version/45fb49eb-4a1b-4b49-876f-15d5034dfc73-2026-11-17
+https://rs.tdwg.org/bdqtest/terms/version/45fb49eb-4a1b-4b49-876f-15d5034dfc73-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -3093,7 +3093,7 @@ We have three individual measures for pass (MEASURE_VALIDATIONTESTS_COMPLIANT (4
 ###  MEASURE_VALIDATIONTESTS_NOTCOMPLIANT
 
 ####  Measure Validation Tests Not Compliant
-https://rs.tdwg.org/bdqtest/terms/version/453844ae-9df4-439f-8e24-c52498eca84a-2026-11-17
+https://rs.tdwg.org/bdqtest/terms/version/453844ae-9df4-439f-8e24-c52498eca84a-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -3128,7 +3128,7 @@ We have three individual measures for pass (MEASURE_VALIDATIONTESTS_COMPLIANT (4
 ###  MEASURE_VALIDATIONTESTS_PREREQUISITESNOTMET
 
 ####  Measure Validation Tests Prerequisites Not Met
-https://rs.tdwg.org/bdqtest/terms/version/49a94636-a562-4e6b-803c-665c80628a3d-2026-11-17
+https://rs.tdwg.org/bdqtest/terms/version/49a94636-a562-4e6b-803c-665c80628a3d-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -3318,7 +3318,7 @@ bdquc:Alien-Species, bdquc:Spatial-Temporal_Patterns
 ###  ISSUE_ANNOTATION_NOTEMPTY
 
 ####  Issue Annotation Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1-2026-12-12
+https://rs.tdwg.org/bdqtest/terms/version/fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -3354,7 +3354,7 @@ bdquc:Taxon-Management, bdquc:Alien-Species
 
 #### Notes
 
-While there is a W3C standard on 'web annotation', there is no TDWG recommendation on how this standard could be applied to annotating Darwin Core records. While implementation of this Test is currently problematic, TG2 considers annotations attached to any aspect of a Darwin Core record justifies this Test as a placeholder in the hope of future developments. The execution framework supplies oa:hasTarget, an IRI identifying the bdqffdq:SingleRecord under evaluation (for example dwc:occurrenceID when it is an IRI, or the record's GBIF occurrence IRI), that is, the IRI that annotations on the record would have as their oa:hasTarget. AnnoSys identifies records by their Darwin Core triplet (dwc:institutionCode, dwc:collectionCode, dwc:catalogNumber); an implementation obtains the triplet for oa:hasTarget from GBIF (the occurrences with that dwc:occurrenceID, or the GBIF occurrence itself), and asks AnnoSys whether it holds annotations of a record with that triplet. If no triplet is found, no annotation in AnnoSys references the record.
+While there is a W3C standard on 'web annotation', there is no TDWG recommendation on how this standard could be applied to annotating Darwin Core records, and annotations of Darwin Core records are held in several systems without a common query interface. TG2 considers annotations attached to any aspect of a Darwin Core record significant enough to justify this Test. It can be implemented against AnnoSys, the default bdqval:annotationSystem; other annotation systems can be named in bdqval:annotationSystem. The execution framework supplies oa:hasTarget, an IRI identifying the bdqffdq:SingleRecord under evaluation (for example dwc:occurrenceID when it is an IRI, or the record's GBIF occurrence IRI), that is, the IRI that annotations on the record would have as their oa:hasTarget. AnnoSys identifies records by their Darwin Core triplet (dwc:institutionCode, dwc:collectionCode, dwc:catalogNumber); an implementation obtains the triplet for oa:hasTarget from GBIF (the occurrences with that dwc:occurrenceID, or the GBIF occurrence itself), and asks AnnoSys whether it holds annotations of a record with that triplet. If no triplet is found, no annotation in AnnoSys references the record.
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************
@@ -4326,7 +4326,7 @@ The recommended controlled vocabulary for this term consists of "present" and "a
 ###  AMENDMENT_PATHWAY_STANDARDIZED
 
 ####  Amendment dwc:pathway Standardized
-https://rs.tdwg.org/bdqtest/terms/version/f9205977-f145-44f5-8cb9-e3e2e35ce908-2026-11-23
+https://rs.tdwg.org/bdqtest/terms/version/f9205977-f145-44f5-8cb9-e3e2e35ce908-2026-12-14
 Acts upon  SingleRecord
 
 #### Description
@@ -4461,7 +4461,7 @@ Valuable for data quality needs related to voucher specimens in natural science 
 ###  AMENDMENT_SCIENTIFICNAMEID_FROM_TAXON
 
 ####  Amendment dwc:scientificNameID from dwc:Taxon
-https://rs.tdwg.org/bdqtest/terms/version/431467d6-9b4b-48fa-a197-cd5379f5e889-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/431467d6-9b4b-48fa-a197-cd5379f5e889-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -4486,7 +4486,7 @@ bdqval:sourceAuthority
 
 #### Default Parameter Values
 
-`bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}`
+`bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}`
 
 #### Examples
 
@@ -4501,7 +4501,7 @@ bdquc:Taxon-Management
 
 #### Notes
 
-Return a result with no value and a Result.status of NOT_AMENDED with a Response.comment of ambiguous if the information provided does not resolve to a unique result (e.g. if homonyms exist and there is insufficient information in the provided data, for example using the lowest ranking taxa in conjunction with dwc:scientificNameAuthorship, to resolve them). When referencing a GBIF taxon by GBIF's identifier for that taxon, use the the pseudo-namespace "gbif:" and the form "gbif:{integer}" as the value for dwc:scientificNameID. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**
+Return a result with no value and a Result.status of NOT_AMENDED with a Response.comment of ambiguous if the information provided does not resolve to a unique result (e.g. if homonyms exist and there is insufficient information in the provided data, for example using the lowest ranking taxa in conjunction with dwc:scientificNameAuthorship, to resolve them). When referencing a Catalogue of Life taxon by its COL identifier, use the prefix "col:" and the form "col:{id}" (e.g. "col:4QHKG") as the value for dwc:scientificNameID; the prefix col is registered at identifiers.org and Bioregistry, and https://identifiers.org/col:4QHKG resolves to the taxon in the latest release. When the GBIF Backbone Taxonomy is the bdqval:sourceAuthority, use the pseudo-namespace "gbif:" and the form "gbif:{integer}". The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************
@@ -4509,7 +4509,7 @@ Return a result with no value and a Result.status of NOT_AMENDED with a Response
 ###  AMENDMENT_SCIENTIFICNAME_FROM_SCIENTIFICNAMEID
 
 ####  Amendment dwc:scientificName from dwc:scientificNameID
-https://rs.tdwg.org/bdqtest/terms/version/f01fb3f9-2f7e-418b-9f51-adf50f202aea-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/f01fb3f9-2f7e-418b-9f51-adf50f202aea-2026-12-13
 Acts upon  SingleRecord
 
 #### Description
@@ -4534,13 +4534,13 @@ bdqval:sourceAuthority
 
 #### Default Parameter Values
 
-`bdqval:sourceAuthority default = "GBIF Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}`
+`bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}`
 
 #### Examples
 
-dwc:scientificNameID="gbif:8102122", dwc:scientificName="": Response.status=FILLED_IN, Response.result=dwc:scientificName="Harpullia pendula F.Muell.", Response.comment="dwc:scientificNameID contains an interpretable value"
+dwc:scientificNameID="col:6LFPW", dwc:scientificName="": Response.status=FILLED_IN, Response.result=dwc:scientificName="Harpullia pendula Planch. ex F.Muell.", Response.comment="dwc:scientificNameID contains an interpretable value"
 
-dwc:scientificNameID="gbif:8a", dwc:scientificName="": Response.status=NOT_AMENDED, Response.result="", Response.comment="dwc:scientificNameID does not contain an interpretable value"
+dwc:scientificNameID="col:8a", dwc:scientificName="": Response.status=NOT_AMENDED, Response.result="", Response.comment="dwc:scientificNameID does not contain an interpretable value"
 
 
 #### Use Cases
@@ -4549,7 +4549,7 @@ bdquc:Taxon-Management, bdquc:Alien-Species, bdquc:Spatial-Temporal_Patterns, bd
 
 #### Notes
 
-The value of dwc:scientificNameID is unambiguous if dwc:scientificNameID references a single taxon record in the bdqval:sourceAuthority. When referencing a GBIF taxon by GBIF's identifier for that taxon, use the the pseudo-namespace "gbif:" and the form "gbif:{integer}" as the value for dwc:scientificNameID. Implementers can be aware of the current GBIF api endpoint that can replace the pseduo-namespace gbif: when looking up the dwc:scientificNameID (taxonID in the gbif document), e.g. `s/gbif:/https:\/\/api.gbif.org\/v1\/species\// ` will transform the value taxonID=gbif:8102122 to the resolvable endpoint https://api.gbif.org/v1/species/8102122. The pseudo-namespace "gbif:" is recommended by GBIF to reference GBIF taxon records. Where resolvable persistent identifiers exist for dwc:scientificNameID values, they should be used in full, but implementers will need to support at least the "gbif:" pseudo-namespace. **Review Note: GBIF has indicated that we should switch to the Catalog of Life for the default source authority for this test. That change is planned prior to ratification.**
+The value of dwc:scientificNameID is unambiguous if dwc:scientificNameID references a single taxon record in the bdqval:sourceAuthority. When referencing a Catalogue of Life taxon by its COL identifier, use the prefix "col:" and the form "col:{id}" as the value for dwc:scientificNameID. The prefix col is registered at identifiers.org and Bioregistry: https://identifiers.org/col:6LFPW resolves to the taxon in the latest release, and implementers can look up the identifier in the latest release through the ChecklistBank API, e.g. `s/col:/https:\/\/api.checklistbank.org\/dataset\/3LR\/taxon\//` will transform the value col:6LFPW to https://api.checklistbank.org/dataset/3LR/taxon/6LFPW. When the GBIF Backbone Taxonomy is the bdqval:sourceAuthority, use the pseudo-namespace "gbif:" and the form "gbif:{integer}" (e.g. gbif:8102122, https://api.gbif.org/v1/species/8102122). Where resolvable persistent identifiers exist for dwc:scientificNameID values, they should be used in full, but implementers will need to support at least the "col:" prefix. The default, CatalogOfLife:Latest, is the latest monthly release of the Catalogue of Life, so results can change from one release to the next. A specific release can be given as the bdqval:sourceAuthority in the form CatalogOfLife:{release}, by its ChecklistBank dataset key or alias (e.g. CatalogOfLife:COL25).
 
 [🠱](#indexes-to-the-tests-non-normative)
 ********************

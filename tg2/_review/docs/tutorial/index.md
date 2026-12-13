@@ -834,12 +834,12 @@ Some Tests specify a `Source Authority` that is a controlled vocabulary which ha
 For example [VALIDATION_PHYLUM_FOUND](../terms/bdqtest/index.md#VALIDATION_PHYLUM_FOUND):
 
 * **Expected Response** EXTERNAL_PREREQUISITES_NOT_MET if the bdqval:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:phylum is bdqval:Empty; COMPLIANT if the value of dwc:phylum is found as a value at the rank of Phylum in the bdqval:sourceAuthority; otherwise NOT_COMPLIANT
-* **hasAuthoritiesDefaults** bdqval:sourceAuthority default = "[GBIF](<../../index.md#glossary_GBIF> "Global Biodiversity Information Facility is an international network and data infrastructure funded by the world’s governments and aimed at providing anyone, anywhere, open access to data about all types of life on Eart…") Backbone Taxonomy" {[https://doi.org/10.15468/39omei]} {API endpoint [https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=]}<!--- NO LINK LINE --->
+* **hasAuthoritiesDefaults** bdqval:sourceAuthority default = "CatalogOfLife:Latest" {[https://www.catalogueoflife.org/]} {API endpoint [https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=]}<!--- NO LINK LINE --->
 * **Parameters** bdqval:sourceAuthority
 
-* Authority: GBIF Backbone Taxonomy
-* Fixed string identifier: "GBIF Backbone Taxonomy"
-* Default checking mechanism: API endpoint: https://api.gbif.org/v1/species?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&name=
+* Authority: Catalogue of Life (the latest monthly release)
+* Fixed string identifier: "CatalogOfLife:Latest"
+* Default checking mechanism: API endpoint: https://api.checklistbank.org/dataset/3LR/nameusage/search?type=EXACT&content=SCIENTIFIC_NAME&q=
 * Parameterization: allowing alternative acceptable forms
   * Alternative checking mechanism: API endpoint for another taxonomic authority
 
@@ -876,7 +876,7 @@ Notes are present when some aspects of a Test may not be obvious to the casual u
 > have a value in the field dwc:countryCode, the ISO user defined codes
 > include XZ used by the UN for installations on the high seas and
 > recommended in [Darwin Core](<../../index.md#glossary_Darwin_Core> "Darwin Core. A Standard intended to facilitate the sharing of information about biological diversity. Host of the dwc:namespace dwc:") to designate the high seas. Also available
-> in the ISO user defined codes is ZZ, used by Darwin Core and GBIF to
+> in the ISO user defined codes is ZZ, used by Darwin Core and [GBIF](<../../index.md#glossary_GBIF> "Global Biodiversity Information Facility is an international network and data infrastructure funded by the world’s governments and aimed at providing anyone, anywhere, open access to data about all types of life on Eart…") to
 > mark unknown countries. This Test should accept both XZ and ZZ as
 > COMPLIANT country codes. This Test must return NOT_COMPLIANT if there is leading or trailing
 > [whitespace](<../../index.md#glossary_whitespace> "Characters such as spaces and tabs that affect rendering of printed or displayed output, but which themselves are not printed. 1 A field that only includes whitespace is treated as bdqval:Empty. 2 In bdqffdq:Validation,…") or there are leading or trailing [non-printing characters](<../../index.md#glossary_nonprinting_characters> "ASCII 0-32 and 127 decimal. Non-printing characters or formatting marks that are not displayed when printing. These may include pilcrow, space, non-breaking space, tab character, etc. For the purposes of the Tests they…").”
@@ -943,7 +943,7 @@ See also:
 
 #### 7.2.1 Unit Tests (non-normative)
 
-When implementing a Test, implementors are encouraged to use a test-driven development approach, where they first create unit tests for a Test implementation covering each expected path in the specification, as well as edge cases, and then implement the Test internals to pass those unit tests.  This strategy helps ensure that the Test is implemented correctly and that it responds correctly to a variety of test cases, including edge cases.  
+When implementing a Test, implementers are encouraged to use a test-driven development approach, where they first create unit tests for a Test implementation covering each expected path in the specification, as well as edge cases, and then implement the Test internals to pass those unit tests.  This strategy helps ensure that the Test is implemented correctly and that it responds correctly to a variety of test cases, including edge cases.  
 
 Unit tests, however, are integral parts of the code base for a test implementation and thus do not provide a basis for confirming that different test implementations in different languages behave in the same ways when presented with identical inputs.  An implementation independent conformance testing dataset is needed for this purpose.
 
