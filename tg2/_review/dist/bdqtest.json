@@ -14434,13 +14434,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/method/version/5e1ab035-a79f-4048-9330-e073d4b6c2c9-2026-11-23"
+        "@id": "https://rs.tdwg.org/bdqtest/method/version/5e1ab035-a79f-4048-9330-e073d4b6c2c9-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-11-23"
+        "@value": "2026-12-14"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -14460,7 +14460,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#note": [
       {
-        "@value": "Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.0.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L1941"
+        "@value": "Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/490e02da66a3319c531ce501bde071a42f632465/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L1984"
       },
       {
         "@value": "Example Implementations: Kurator/FilteredPush rec_occur_qc Library (Morris 2026d)"
@@ -15928,13 +15928,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/method/version/74259ddf-188c-4e6f-96f2-9ed3a8adfbf7-2026-11-20"
+        "@id": "https://rs.tdwg.org/bdqtest/method/version/74259ddf-188c-4e6f-96f2-9ed3a8adfbf7-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-11-20"
+        "@value": "2026-12-14"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -17233,13 +17233,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/method/version/94510668-a59f-41d3-84bb-30cd9715cb62-2026-11-20"
+        "@id": "https://rs.tdwg.org/bdqtest/method/version/94510668-a59f-41d3-84bb-30cd9715cb62-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-11-20"
+        "@value": "2026-12-14"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -18935,13 +18935,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/method/version/b1b04dc2-e74b-43f3-9f48-60ac08afcadb-2026-11-20"
+        "@id": "https://rs.tdwg.org/bdqtest/method/version/b1b04dc2-e74b-43f3-9f48-60ac08afcadb-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-11-20"
+        "@value": "2026-12-14"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -19207,13 +19207,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/method/version/b751c2ed-11a5-4bff-9c37-1eccc8138191-2026-12-13"
+        "@id": "https://rs.tdwg.org/bdqtest/method/version/b751c2ed-11a5-4bff-9c37-1eccc8138191-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-13"
+        "@value": "2026-12-14"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -19233,7 +19233,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#note": [
       {
-        "@value": "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/f9bdc26a9d103da8facc9cfd050fe75d73df3c72/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L2628"
+        "@value": "Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/52d4308a224960673c081b3f5c198cec9c04ec43/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L2628"
       },
       {
         "@value": "Example Implementations: Kurator/FilteredPush sci_name_qc Library (Morris & Dou 2026)"
@@ -23437,13 +23437,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/policy/version/0348eccf-fc7f-49b3-88b6-1d911e98cbbb-2026-12-13"
+        "@id": "https://rs.tdwg.org/bdqtest/policy/version/0348eccf-fc7f-49b3-88b6-1d911e98cbbb-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-13"
+        "@value": "2026-12-14"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -23629,13 +23629,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/policy/version/3a640869-d2ea-4447-8e42-06ddb217066c-2026-12-13"
+        "@id": "https://rs.tdwg.org/bdqtest/policy/version/3a640869-d2ea-4447-8e42-06ddb217066c-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-13"
+        "@value": "2026-12-14"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -24623,13 +24623,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/policy/version/9c87ce41-04a3-45e6-83d3-95ec70ae553f-2026-12-13"
+        "@id": "https://rs.tdwg.org/bdqtest/policy/version/9c87ce41-04a3-45e6-83d3-95ec70ae553f-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-13"
+        "@value": "2026-12-14"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -24719,13 +24719,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/policy/version/bf24b955-7497-4d9e-b42e-2706e5bf0d48-2026-12-13"
+        "@id": "https://rs.tdwg.org/bdqtest/policy/version/bf24b955-7497-4d9e-b42e-2706e5bf0d48-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-13"
+        "@value": "2026-12-14"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -24823,13 +24823,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/policy/version/d001ff0b-ade0-4a73-b281-e92ae0129bec-2026-12-13"
+        "@id": "https://rs.tdwg.org/bdqtest/policy/version/d001ff0b-ade0-4a73-b281-e92ae0129bec-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-13"
+        "@value": "2026-12-14"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -26753,13 +26753,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/specification/version/21d0b5f6-5b3e-4810-8413-c975b7cf343a-2026-12-13"
+        "@id": "https://rs.tdwg.org/bdqtest/specification/version/21d0b5f6-5b3e-4810-8413-c975b7cf343a-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-13"
+        "@value": "2026-12-14"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -26774,10 +26774,10 @@
     ],
     "http://www.w3.org/2004/02/skos/core#example": [
       {
-        "@value": "dwc:kingdom=\"\", dwc:phylum=\"Chordata\", dwc:class=\"\", dwc:order=\"Rhopalocera\", dwc:superfamily=\"\", dwc:family=\"Muricidae\", dwc:subfamily=\"\", dwc:tribe=\"\", dwc:subtribe=\"\", dwc:genus=\"\": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment=\"The combination of values of higher classification taxonomic terms cannot be unambiguously resolved in the bdqval:sourceAuthority\""
+        "@value": "dwc:kingdom=\"\", dwc:phylum=\"Chordata\", dwc:class=\"\", dwc:order=\"Rhopalocera\", dwc:superfamily=\"\", dwc:family=\"Muricidae\", dwc:subfamily=\"\", dwc:tribe=\"\", dwc:subtribe=\"\", dwc:genus=\"\": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment=\"The combination of values of higher classification taxonomic terms is not consistent with any classification in the bdqval:sourceAuthority\""
       },
       {
-        "@value": "dwc:kingdom=\"\", dwc:phylum=\"\", dwc:class=\"\", dwc:order=\"Myrtales\", dwc:superfamily=\"\", dwc:family=\"Myrtaceae\", dwc:subfamily=\"\", dwc:tribe=\"\", dwc:subtribe=\"\",dwc:genus=\"Punica\": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment=\"The combination of values of higher classification taxonomic terms can be unambiguously resolved in the bdqval:sourceAuthority\""
+        "@value": "dwc:kingdom=\"\", dwc:phylum=\"\", dwc:class=\"\", dwc:order=\"Myrtales\", dwc:superfamily=\"\", dwc:family=\"Lythraceae\", dwc:subfamily=\"\", dwc:tribe=\"\", dwc:subtribe=\"\",dwc:genus=\"Punica\": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment=\"The combination of values of higher classification taxonomic terms is consistent with a classification in the bdqval:sourceAuthority\""
       }
     ],
     "https://rs.tdwg.org/bdqffdq/terms/hasArgument": [
@@ -39904,18 +39904,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/terms/version/17f03f1f-f74d-40c0-8071-2927cfc9487b-2026-11-20"
+        "@id": "https://rs.tdwg.org/bdqtest/terms/version/17f03f1f-f74d-40c0-8071-2927cfc9487b-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-11-20"
-      }
-    ],
-    "http://purl.org/dc/terms/references": [
-      {
-        "@id": "https://doi.org/10.15468/39omei"
+        "@value": "2026-12-14"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -40878,13 +40873,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/terms/version/2750c040-1d4a-4149-99fe-0512785f2d5f-2026-12-13"
+        "@id": "https://rs.tdwg.org/bdqtest/terms/version/2750c040-1d4a-4149-99fe-0512785f2d5f-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-13"
+        "@value": "2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/references": [
@@ -43099,18 +43094,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/terms/version/401bf207-9a55-4dff-88a5-abcd58ad97fa-2026-11-20"
+        "@id": "https://rs.tdwg.org/bdqtest/terms/version/401bf207-9a55-4dff-88a5-abcd58ad97fa-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-11-20"
-      }
-    ],
-    "http://purl.org/dc/terms/references": [
-      {
-        "@id": "https://doi.org/10.15468/39omei"
+        "@value": "2026-12-14"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -47664,18 +47654,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/terms/version/7c4b9498-a8d9-4ebb-85f1-9f200c788595-2026-11-20"
+        "@id": "https://rs.tdwg.org/bdqtest/terms/version/7c4b9498-a8d9-4ebb-85f1-9f200c788595-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-11-20"
-      }
-    ],
-    "http://purl.org/dc/terms/references": [
-      {
-        "@id": "https://doi.org/10.15468/39omei"
+        "@value": "2026-12-14"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -56420,13 +56405,13 @@
     ],
     "http://purl.org/dc/terms/hasVersion": [
       {
-        "@id": "https://rs.tdwg.org/bdqtest/terms/version/f9205977-f145-44f5-8cb9-e3e2e35ce908-2026-11-23"
+        "@id": "https://rs.tdwg.org/bdqtest/terms/version/f9205977-f145-44f5-8cb9-e3e2e35ce908-2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-11-23"
+        "@value": "2026-12-14"
       }
     ],
     "http://purl.org/dc/terms/references": [
