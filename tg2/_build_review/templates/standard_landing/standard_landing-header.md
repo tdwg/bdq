@@ -671,14 +671,14 @@ We have used the formatting recommended by Pensoft, see https://checklist.pensof
 <li>Maptiler (2019) EPSG.io. https://epsg.io</li>
 <li>Morris P, Hanken J, Lowery D, Ludäscher B, Macklin J, McPhillips T, Wieczorek J, Zhang Q (2018) Kurator: Tools for Improving Fitness for Use of Biodiversity Data. Biodiversity Information Science and Standards 2: e26539. https://doi.org/10.3897/biss.2.26539</li>
 <li>Morris PJ (2026a) FilteredPush/bdq_usecase_builder: Release version 0.1.2 of bdq_usecase_builder (v0.1.2). Zenodo. https://doi.org/10.5281/zenodo.24385390</li>
-<li>Morris PJ (2026b) FilteredPush/bdq_workbench: Release version 0.2.0 of bdq_workbench (v0.2.0). Zenodo. https://doi.org/10.5281/zenodo.24386315</li>
-<li>Morris PJ (2026c) FilteredPush/bdqtestrunner: Release version 1.1.0 of bdqtestrunner (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24386314</li>
-<li>Morris PJ (2026d) FilteredPush/rec_occur_qc: Release version 1.2.0 of rec_occur_qc (v1.2.0). Zenodo. https://doi.org/10.5281/zenodo.24386312</li>
+<li>Morris PJ (2026b) FilteredPush/bdq_workbench: Release version 0.2.1 of bdq_workbench (v0.2.1). Zenodo. https://doi.org/10.5281/zenodo.25175817</li>
+<li>Morris PJ (2026c) FilteredPush/bdqtestrunner: Release version 1.1.1 of bdqtestrunner (v1.1.1). Zenodo. https://doi.org/10.5281/zenodo.25175781</li>
+<li>Morris PJ (2026d) FilteredPush/rec_occur_qc: Release version 1.2.1 of rec_occur_qc (v1.2.1). Zenodo. https://doi.org/10.5281/zenodo.25175690</li>
 <li>Morris PJ (2026e) kurator-org/bdq_issue_to_csv: Release version 1.3.0 of bdq_issue_to_csv (v1.3.0). Zenodo. https://doi.org/10.5281/zenodo.24385416</li>
-<li>Morris PJ, Dou L (2026) FilteredPush/sci_name_qc: Release version 1.3.0 of sci_name_qc (v1.3.0). Zenodo. https://doi.org/10.5281/zenodo.24386308</li>
+<li>Morris PJ, Dou L (2026) FilteredPush/sci_name_qc: Release version 1.3.1 of sci_name_qc (v1.3.1). Zenodo. https://doi.org/10.5281/zenodo.25175748</li>
 <li>Morris PJ, Lowery D (2026) kurator-org/ffdq-api: Release version 3.0.0 of ffdq-api (v3.0.0). Zenodo. https://doi.org/10.5281/zenodo.24386294</li>
 <li>Morris PJ, Lowery D, Johaadien R (2026) FilteredPush/event_date_qc: Release version 3.2.0 of event_date_qc (v3.2.0). Zenodo. https://doi.org/10.5281/zenodo.24386311</li>
-<li>Morris PJ, Lowery D, Morris RA (2026) kurator-org/kurator-ffdq: Release version 4.0.0 of kurator-ffdq (v4.0.0). Zenodo. https://doi.org/10.5281/zenodo.24386307</li>
+<li>Morris PJ, Lowery D, Morris RA (2026) kurator-org/kurator-ffdq: Release version 4.0.1 of kurator-ffdq (v4.0.1). Zenodo. https://doi.org/10.5281/zenodo.25175850</li>
 <li>Morris PJ, Lowery D, Wieczorek J (2026) FilteredPush/geo_ref_qc: Release version 2.2.0 of geo_ref_qc (v2.2.0). Zenodo. https://doi.org/10.5281/zenodo.24386313</li>
 <li>Morris RA, Dou L, Hanken J, Kelly M, Lowery DB, Ludäscher B, Macklin JA, Morris PJ (2013) Semantic Annotation of Mutable Data. PLoS ONE 8(11): e76093. https://doi.org/10.1371/journal.pone.0076093</li>
 <li>Natural Earth (2009) Land 10m. https://www.naturalearthdata.com/download/10m/physical/ne_10m_land.zip</li>
