@@ -2,12 +2,12 @@
 
 ![Giant Bulldog Ant](https://farm2.staticflickr.com/1844/44189503481_19f768abfb.jpg)
 
-## Draft BDQ Standard 
+## Under Review: Draft BDQ Standard 
 
-A product of Task Group 2 of the BDQ Interest Group, **The Draft Biodiversity Data Quality (BDQ) Standard** is currently a draft under review:
+A product of Task Group 2 of the BDQ Interest Group, **[The Draft Biodiversity Data Quality (BDQ) Standard[(https://bdq.tdwg.org/draft/)** is currently a draft under review.  A public review period is pending.
 
 * The [Draft BDQ Standard](https://bdq.tdwg.org/draft/)
-* Guidance for the (pending) public review of the draft standard: [Public Review](https://bdq.tdwg.org/draft/README.html)
+* Guidance for the (pending) public review of the draft standard: [How to Approach the Public Review](https://bdq.tdwg.org/draft/README.html)
 * [Notes to the BDQ Review Manager](https://github.com/tdwg/bdq/issues/306)
 
 ## Rationale for the BDQ Interest Group
