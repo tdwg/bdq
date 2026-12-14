@@ -849,6 +849,8 @@ REVIEW_SCRIPT = '''<script>
             var q = 'is:issue label:"' + LABEL + '" in:title "Review: Test" "' + label + '"';
             var a = document.createElement('a');
             a.href = 'https://github.com/' + REPO + '/issues?q=' + encodeURIComponent(q);
+            a.target = '_blank';
+            a.rel = 'noopener';
             a.textContent = n + (n === 1 ? ' review comment' : ' review comments');
             span.textContent = ' \u00b7 ';
             span.appendChild(a);
@@ -906,7 +908,7 @@ def build_term_links(term_id, label, single_record=True):
         new = (f'https://github.com/{REVIEW_REPO}/issues/new?template=review-test.yml'
                f'&title={quote("Review: Test - " + label)}&test={quote(label)}')
         label_esc = html_lib.escape(label, quote=True)
-        links += (f' &middot; <a href="{html_lib.escape(new, quote=True)}">Comment on this Test</a>'
+        links += (f' &middot; <a href="{html_lib.escape(new, quote=True)}" target="_blank" rel="noopener">Comment on this Test</a>'
                   f'<span class="review-issues" data-label="{label_esc}"></span>')
     return f'<p class="term-links">{links}</p>\n'
 
