@@ -35,10 +35,12 @@ DOC_CONFIG_PATH = os.path.join(TEMPLATE_DIR, 'document_configuration.yaml')
 
 # Each Test links to its full entry in the bdqtest List of Terms.
 TERM_LIST_URL   = '../../list/bdqtest/'
-# During the public review, each SingleRecord Test also links to the review issue form for it
-# (.github/ISSUE_TEMPLATE/review-test.yml, whose "test" field a link can prefill),
-# and a script lists existing review comments on it (issues labelled "Review Feedback"
-# whose titles start "Review: Test - " and name the Test). Set to False after the review.
+# During the public review, a script in the page adds to each SingleRecord Test, in the
+# visitor's browser, a link to the review issue form for it
+# (.github/ISSUE_TEMPLATE/review-test.yml, whose "test" field a link can prefill) and
+# a link to existing review comments on it (issues labelled "Review Feedback" whose
+# titles start "Review: Test - " and name the Test); see REVIEW_SCRIPT. The links are
+# not written into the page. Set to False after the review, which drops the script.
 REVIEW_LINKS    = True
 REVIEW_REPO     = 'tdwg/bdq'
 REVIEW_LABEL    = 'Review Feedback'
@@ -829,16 +831,53 @@ TEMPLATE = '''<!DOCTYPE html>
 </html>'''
 
 
-# Lists the review comments on each Test: one anonymous GitHub API request for each
-# 100 issues labelled REVIEW_LABEL (the limit is 60 requests an hour for each
-# visitor's address), cached for ten minutes in the browser's session storage. If the
-# API cannot be reached, the page shows no counts and is otherwise unaffected.
+# During the public review, adds review links to each SingleRecord Test in the visitor's
+# browser; nothing review-specific is written into the page apart from this script.
+# Under each Test's "Full Details" link it adds "Comment on this Test" (the review issue
+# form with the Test filled in) and, when there are any, "N review comments" (issues
+# labelled REVIEW_LABEL whose titles start "Review: Test - " and name the Test). The
+# Test's label is read from its heading, and its Resource Type from its table; the
+# MultiRecord Measures are commented on in general in the form, so they get no links.
+# The comments are counted from anonymous GitHub API requests, one for each 100 issues
+# (the limit is 60 requests an hour for each visitor's address), cached for ten minutes
+# in the browser's session storage. If the API cannot be reached, the page shows no
+# counts and is otherwise unaffected.
 REVIEW_SCRIPT = '''<script>
 (function () {
     'use strict';
     var REPO = '###REPO###', LABEL = '###LABEL###';
     var KEY = 'bdq-review-test-issues', TTL = 10 * 60 * 1000;
-    var spans = document.querySelectorAll('.review-issues[data-label]');
+
+    function resourceType(section) {
+        var ths = section.querySelectorAll('.term-table th.label');
+        for (var i = 0; i < ths.length; i++) {
+            if (ths[i].textContent.trim() === 'Resource Type') {
+                var td = ths[i].nextElementSibling;
+                return td ? td.textContent.trim() : '';
+            }
+        }
+        return '';
+    }
+
+    function newTab(a) { a.target = '_blank'; a.rel = 'noopener'; return a; }
+
+    var spans = [];
+    document.querySelectorAll('section.term-section').forEach(function (section) {
+        var h = section.querySelector('h3'), links = section.querySelector('p.term-links');
+        if (!h || !links || resourceType(section) === 'MultiRecord') return;
+        var label = h.textContent.trim();
+        var a = newTab(document.createElement('a'));
+        a.href = 'https://github.com/' + REPO + '/issues/new?template=review-test.yml' +
+                 '&title=' + encodeURIComponent('Review: Test - ' + label) +
+                 '&test=' + encodeURIComponent(label);
+        a.textContent = 'Comment on this Test';
+        var span = document.createElement('span');
+        span.setAttribute('data-label', label);
+        links.appendChild(document.createTextNode(' \u00b7 '));
+        links.appendChild(a);
+        links.appendChild(span);
+        spans.push(span);
+    });
     if (!spans.length || !window.fetch) return;
 
     function show(counts) {
@@ -847,10 +886,8 @@ REVIEW_SCRIPT = '''<script>
             var n = counts[label] || 0;
             if (!n) return;
             var q = 'is:issue label:"' + LABEL + '" in:title "Review: Test" "' + label + '"';
-            var a = document.createElement('a');
+            var a = newTab(document.createElement('a'));
             a.href = 'https://github.com/' + REPO + '/issues?q=' + encodeURIComponent(q);
-            a.target = '_blank';
-            a.rel = 'noopener';
             a.textContent = n + (n === 1 ? ' review comment' : ' review comments');
             span.textContent = ' \u00b7 ';
             span.appendChild(a);
@@ -897,20 +934,11 @@ REVIEW_SCRIPT = '''<script>
 '''
 
 
-def build_term_links(term_id, label, single_record=True):
-    """Links under a Test's heading: its entry in the List of Terms and, during the
-    public review, for a SingleRecord Test, the review issue form for it and its existing
-    review comments (the MultiRecord Measures are commented on in general in the form)."""
-    from urllib.parse import quote
-    links = (f'<a href="{TERM_LIST_URL}#bdqtest_{html_lib.escape(term_id, quote=True)}">'
-             f'Full Details</a>')
-    if REVIEW_LINKS and single_record:
-        new = (f'https://github.com/{REVIEW_REPO}/issues/new?template=review-test.yml'
-               f'&title={quote("Review: Test - " + label)}&test={quote(label)}')
-        label_esc = html_lib.escape(label, quote=True)
-        links += (f' &middot; <a href="{html_lib.escape(new, quote=True)}" target="_blank" rel="noopener">Comment on this Test</a>'
-                  f'<span class="review-issues" data-label="{label_esc}"></span>')
-    return f'<p class="term-links">{links}</p>\n'
+def build_term_links(term_id):
+    """The link under a Test's heading to its entry in the List of Terms. During the
+    public review, REVIEW_SCRIPT adds the review links in the visitor's browser."""
+    return (f'<p class="term-links"><a href="{TERM_LIST_URL}#bdqtest_'
+            f'{html_lib.escape(term_id, quote=True)}">Full Details</a></p>\n')
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
@@ -1162,7 +1190,7 @@ def build_term_section(term, columns, term_type='', usecases='',
         f' data-categories="{categories_attr}">\n'
         f'{secondary_anchor}'
         f'<div class="field-header-wrapper"><h3>{label}</h3></div>\n'
-        f'{build_term_links(term_id, label, str(term.get("Resource Type", "")).strip() != "MultiRecord")}'
+        f'{build_term_links(term_id)}'
         f'<div class="term-table-wrapper">'
         f'<table class="term-table"><tbody>{rows}</tbody></table>'
         f'</div>\n'
