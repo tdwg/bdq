@@ -22,22 +22,22 @@ Draft Standard for Review
 <http://www.tdwg.org/standards/YYY>
 
 **Date version issued**<br>
-2026-12-15
+2026-12-16
 
 **Date created**<br>
 2022-03-25
 
 **This version**<br>
-<http://www.tdwg.org/standards/YYY/version/2026-12-15>
+<http://www.tdwg.org/standards/YYY/version/2026-12-16>
 
 **Latest version**<br>
 <http://www.tdwg.org/standards/YYY>
 
 **Previous version**<br>
-<http://www.tdwg.org/standards/YYY/version/2026-12-14>
+<http://www.tdwg.org/standards/YYY/version/2026-12-15>
 
 **Bibliographic citation**<br>
-TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. The Biodiversity Data Quality (BDQ) Standard. Biodiversity Information Standards (TDWG). <http://www.tdwg.org/standards/YYY/version/2026-12-15>
+TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. The Biodiversity Data Quality (BDQ) Standard. Biodiversity Information Standards (TDWG). <http://www.tdwg.org/standards/YYY/version/2026-12-16>
 
 **Abstract**<br>
 This is the landing and overview page for the **Biodiversity Data Quality (BDQ)** standard.<br>  BDQ is a standard maintained by the Biodiversity Data Quality Maintenance Interest Group (to be constituted) and designed to facilitate the consistent development and use of a set of biodiversity data quality tests and assertions. The standard consists of vocabularies needed to define the tests, a guide to support the implementation of tests, a guide to support the interpretation of outputs of implemented tests, test data and expected responses from tests against this data to validate implemented tests.
@@ -722,14 +722,14 @@ We have used the formatting recommended by Pensoft, see https://checklist.pensof
 <li>Maptiler (2019) EPSG.io. https://epsg.io</li>
 <li>Morris P, Hanken J, Lowery D, Ludäscher B, Macklin J, McPhillips T, Wieczorek J, Zhang Q (2018) Kurator: Tools for Improving Fitness for Use of Biodiversity Data. Biodiversity Information Science and Standards 2: e26539. https://doi.org/10.3897/biss.2.26539</li>
 <li>Morris PJ (2026a) FilteredPush/bdq_usecase_builder: Release version 0.1.2 of bdq_usecase_builder (v0.1.2). Zenodo. https://doi.org/10.5281/zenodo.24385390</li>
-<li>Morris PJ (2026b) FilteredPush/bdq_workbench: Release version 0.2.0 of bdq_workbench (v0.2.0). Zenodo. https://doi.org/10.5281/zenodo.24386315</li>
-<li>Morris PJ (2026c) FilteredPush/bdqtestrunner: Release version 1.1.0 of bdqtestrunner (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24386314</li>
-<li>Morris PJ (2026d) FilteredPush/rec_occur_qc: Release version 1.2.0 of rec_occur_qc (v1.2.0). Zenodo. https://doi.org/10.5281/zenodo.24386312</li>
+<li>Morris PJ (2026b) FilteredPush/bdq_workbench: Release version 0.2.1 of bdq_workbench (v0.2.1). Zenodo. https://doi.org/10.5281/zenodo.25175817</li>
+<li>Morris PJ (2026c) FilteredPush/bdqtestrunner: Release version 1.1.1 of bdqtestrunner (v1.1.1). Zenodo. https://doi.org/10.5281/zenodo.25175781</li>
+<li>Morris PJ (2026d) FilteredPush/rec_occur_qc: Release version 1.2.1 of rec_occur_qc (v1.2.1). Zenodo. https://doi.org/10.5281/zenodo.25175690</li>
 <li>Morris PJ (2026e) kurator-org/bdq_issue_to_csv: Release version 1.3.0 of bdq_issue_to_csv (v1.3.0). Zenodo. https://doi.org/10.5281/zenodo.24385416</li>
-<li>Morris PJ, Dou L (2026) FilteredPush/sci_name_qc: Release version 1.3.0 of sci_name_qc (v1.3.0). Zenodo. https://doi.org/10.5281/zenodo.24386308</li>
+<li>Morris PJ, Dou L (2026) FilteredPush/sci_name_qc: Release version 1.3.1 of sci_name_qc (v1.3.1). Zenodo. https://doi.org/10.5281/zenodo.25175748</li>
 <li>Morris PJ, Lowery D (2026) kurator-org/ffdq-api: Release version 3.0.0 of ffdq-api (v3.0.0). Zenodo. https://doi.org/10.5281/zenodo.24386294</li>
 <li>Morris PJ, Lowery D, Johaadien R (2026) FilteredPush/event_date_qc: Release version 3.2.0 of event_date_qc (v3.2.0). Zenodo. https://doi.org/10.5281/zenodo.24386311</li>
-<li>Morris PJ, Lowery D, Morris RA (2026) kurator-org/kurator-ffdq: Release version 4.0.0 of kurator-ffdq (v4.0.0). Zenodo. https://doi.org/10.5281/zenodo.24386307</li>
+<li>Morris PJ, Lowery D, Morris RA (2026) kurator-org/kurator-ffdq: Release version 4.0.1 of kurator-ffdq (v4.0.1). Zenodo. https://doi.org/10.5281/zenodo.25175850</li>
 <li>Morris PJ, Lowery D, Wieczorek J (2026) FilteredPush/geo_ref_qc: Release version 2.2.0 of geo_ref_qc (v2.2.0). Zenodo. https://doi.org/10.5281/zenodo.24386313</li>
 <li>Morris RA, Dou L, Hanken J, Kelly M, Lowery DB, Ludäscher B, Macklin JA, Morris PJ (2013) Semantic Annotation of Mutable Data. PLoS ONE 8(11): e76093. https://doi.org/10.1371/journal.pone.0076093</li>
 <li>Natural Earth (2009) Land 10m. https://www.naturalearthdata.com/download/10m/physical/ne_10m_land.zip</li>
@@ -785,7 +785,7 @@ https://doi.org/10.3897/biss.4.50889
 
 **To cite this document specifically, use the following:**
 
-[TDWG](<index.md#glossary_TDWG> "Biodiversity Information Standards") Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. The Biodiversity Data Quality (BDQ) Standard. Biodiversity Information Standards (TDWG). <http://www.tdwg.org/standards/YYY/version/2026-12-15>
+[TDWG](<index.md#glossary_TDWG> "Biodiversity Information Standards") Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. The Biodiversity Data Quality (BDQ) Standard. Biodiversity Information Standards (TDWG). <http://www.tdwg.org/standards/YYY/version/2026-12-16>
 
 **Biodiversity Information Standards (TDWG)**
 

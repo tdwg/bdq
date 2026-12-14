@@ -159,7 +159,7 @@ This document also includes `Measures` operating on Test `Responses` for `Multi 
 ###  VALIDATION_BASISOFRECORD_NOTEMPTY
 
 ####  Validation dwc:basisOfRecord Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/ac2b7648-d5f9-48ca-9b07-8ad5879a2536-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/ac2b7648-d5f9-48ca-9b07-8ad5879a2536-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -192,7 +192,7 @@ bdquc:Alien-Species, bdquc:Species-Distribution-Modeling-Trees, bdquc:Spatial-Te
 ###  VALIDATION_BASISOFRECORD_STANDARD
 
 ####  Validation dwc:basisOfRecord Standard
-https://rs.tdwg.org/bdqtest/terms/version/42408a00-bf71-4892-a399-4325e2bc1fb8-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/42408a00-bf71-4892-a399-4325e2bc1fb8-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -237,7 +237,7 @@ The term dwc:basisOfRecord has the comment "Recommended best practice is to use 
 ###  VALIDATION_DCTYPE_NOTEMPTY
 
 ####  Validation dc:type Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/374b091a-fc90-4791-91e5-c1557c649169-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/374b091a-fc90-4791-91e5-c1557c649169-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -270,7 +270,7 @@ bdquc:Alien-Species, bdquc:Spatial-Temporal_Patterns
 ###  VALIDATION_DCTYPE_STANDARD
 
 ####  Validation dc:type Standard
-https://rs.tdwg.org/bdqtest/terms/version/cdaabb0d-a863-49d0-bc0f-738d771acba5-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/cdaabb0d-a863-49d0-bc0f-738d771acba5-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -311,7 +311,7 @@ This Test must return NOT_COMPLIANT if there is leading or trailing whitespace o
 ###  VALIDATION_LICENSE_NOTEMPTY
 
 ####  Validation dcterms:license Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/15f78619-811a-4c6f-997a-a4c7888ad849-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/15f78619-811a-4c6f-997a-a4c7888ad849-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -348,7 +348,7 @@ The license at the record level might be derived from the license of the dataset
 ###  VALIDATION_LICENSE_STANDARD
 
 ####  Validation dcterms:license Standard
-https://rs.tdwg.org/bdqtest/terms/version/3136236e-04b6-49ea-8b34-a65f25e3aba1-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/3136236e-04b6-49ea-8b34-a65f25e3aba1-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -1925,7 +1925,7 @@ bdquc:Spatial-Temporal_Patterns
 ###  VALIDATION_DEGREEOFESTABLISHMENT_STANDARD
 
 ####  Validation dwc:degreeOfEstablishment Standard
-https://rs.tdwg.org/bdqtest/terms/version/060e7734-607d-4737-8b2c-bfa17788bf1a-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/060e7734-607d-4737-8b2c-bfa17788bf1a-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -1970,7 +1970,7 @@ This Test must return NOT_COMPLIANT if there is leading or trailing whitespace o
 ###  VALIDATION_ESTABLISHMENTMEANS_STANDARD
 
 ####  Validation dwc:establishmentMeans Standard
-https://rs.tdwg.org/bdqtest/terms/version/4eb48fdf-7299-4d63-9d08-246902e2857f-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/4eb48fdf-7299-4d63-9d08-246902e2857f-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2015,7 +2015,7 @@ This Test must return NOT_COMPLIANT if there is leading or trailing whitespace o
 ###  VALIDATION_OCCURRENCEID_NOTEMPTY
 
 ####  Validation dwc:occurrenceID Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/c486546c-e6e5-48a7-b286-eba7f5ca56c4-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/c486546c-e6e5-48a7-b286-eba7f5ca56c4-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2048,7 +2048,7 @@ bdquc:Spatial-Temporal_Patterns
 ###  VALIDATION_OCCURRENCESTATUS_NOTEMPTY
 
 ####  Validation dwc:occurrenceStatus Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/eb4a17f6-6bea-4cdd-93dd-d5a7e9d1eccf-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/eb4a17f6-6bea-4cdd-93dd-d5a7e9d1eccf-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2081,7 +2081,7 @@ bdquc:Alien-Species, bdquc:Spatial-Temporal_Patterns, bdquc:Species-Distribution
 ###  VALIDATION_OCCURRENCESTATUS_STANDARD
 
 ####  Validation dwc:occurrenceStatus Standard
-https://rs.tdwg.org/bdqtest/terms/version/7af25f1e-a4e2-4ff4-b161-d1f25a5c3e47-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/7af25f1e-a4e2-4ff4-b161-d1f25a5c3e47-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2126,7 +2126,7 @@ The recommended controlled vocabulary for this term consists of "present" and "a
 ###  VALIDATION_PATHWAY_STANDARD
 
 ####  Validation dwc:pathway Standard
-https://rs.tdwg.org/bdqtest/terms/version/5424e933-bee7-4125-839e-d8743ea69f93-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/5424e933-bee7-4125-839e-d8743ea69f93-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2171,7 +2171,7 @@ This Test must return NOT_COMPLIANT if there is leading or trailing whitespace o
 ###  VALIDATION_SEX_STANDARD
 
 ####  Validation dwc:sex Standard
-https://rs.tdwg.org/bdqtest/terms/version/88d8598b-3318-483d-9475-a5acf9887404-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/88d8598b-3318-483d-9475-a5acf9887404-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2216,7 +2216,7 @@ This Test must return NOT_COMPLIANT if there is leading or trailing whitespace o
 ###  VALIDATION_TYPESTATUS_STANDARD
 
 ####  Validation dwc:typeStatus Standard
-https://rs.tdwg.org/bdqtest/terms/version/4833a522-12eb-4fe0-b4cf-7f7a337a6048-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/4833a522-12eb-4fe0-b4cf-7f7a337a6048-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2261,7 +2261,7 @@ This Test must return NOT_COMPLIANT if there is leading or trailing whitespace o
 ###  VALIDATION_CLASSIFICATION_CONSISTENT
 
 ####  Validation Classification Consistent
-https://rs.tdwg.org/bdqtest/terms/version/2750c040-1d4a-4149-99fe-0512785f2d5f-2026-12-14
+https://rs.tdwg.org/bdqtest/terms/version/2750c040-1d4a-4149-99fe-0512785f2d5f-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2306,7 +2306,7 @@ A fail condition may arise either from the taxon terms being internally inconsis
 ###  VALIDATION_CLASS_FOUND
 
 ####  Validation dwc:class Found
-https://rs.tdwg.org/bdqtest/terms/version/2cd6884e-3d14-4476-94f7-1191cfff309b-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/2cd6884e-3d14-4476-94f7-1191cfff309b-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2351,7 +2351,7 @@ The purpose of this Test is to check whether the value is a name that is a resul
 ###  VALIDATION_FAMILY_FOUND
 
 ####  Validation dwc:family Found
-https://rs.tdwg.org/bdqtest/terms/version/3667556d-d8f5-454c-922b-af8af38f613c-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/3667556d-d8f5-454c-922b-af8af38f613c-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2396,7 +2396,7 @@ The purpose of this Test is to check whether the value is a name that is a resul
 ###  VALIDATION_GENUS_FOUND
 
 ####  Validation dwc:genus Found
-https://rs.tdwg.org/bdqtest/terms/version/f2ce7d55-5b1d-426a-b00e-6d4efe3058ec-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/f2ce7d55-5b1d-426a-b00e-6d4efe3058ec-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2441,7 +2441,7 @@ The purpose of this Test is to check whether the value is a name that is a resul
 ###  VALIDATION_KINGDOM_FOUND
 
 ####  Validation dwc:kingdom Found
-https://rs.tdwg.org/bdqtest/terms/version/125b5493-052d-4a0d-a3e1-ed5bf792689e-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/125b5493-052d-4a0d-a3e1-ed5bf792689e-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2486,7 +2486,7 @@ The purpose of this Test is to check whether the value is a name that is a resul
 ###  VALIDATION_KINGDOM_NOTEMPTY
 
 ####  Validation dwc:kingdom Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/36ed36c9-b1a7-40b2-b5e2-0d012e772098-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/36ed36c9-b1a7-40b2-b5e2-0d012e772098-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2519,7 +2519,7 @@ bdquc:Taxon-Management
 ###  VALIDATION_NAMEPUBLISHEDINYEAR_NOTEMPTY
 
 ####  Validation dwc:namePublishedInYear Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/ff59f77d-71e9-4eb1-aac9-8bd05c50ff70-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/ff59f77d-71e9-4eb1-aac9-8bd05c50ff70-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2552,7 +2552,7 @@ bdquc:Taxon-Management
 ###  VALIDATION_ORDER_FOUND
 
 ####  Validation dwc:order Found
-https://rs.tdwg.org/bdqtest/terms/version/81cc974d-43cc-4c0f-a5e0-afa23b455aa3-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/81cc974d-43cc-4c0f-a5e0-afa23b455aa3-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2597,7 +2597,7 @@ The purpose of this Test is to check whether the value is a name that is a resul
 ###  VALIDATION_PHYLUM_FOUND
 
 ####  Validation dwc:phylum Found
-https://rs.tdwg.org/bdqtest/terms/version/eaad41c5-1d46-4917-a08b-4fd1d7ff5c0f-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/eaad41c5-1d46-4917-a08b-4fd1d7ff5c0f-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2642,7 +2642,7 @@ The purpose of this Test is to check whether the value is a name that is a resul
 ###  VALIDATION_POLYNOMIAL_CONSISTENT
 
 ####  Validation Polynomial Consistent
-https://rs.tdwg.org/bdqtest/terms/version/17f03f1f-f74d-40c0-8071-2927cfc9487b-2026-12-14
+https://rs.tdwg.org/bdqtest/terms/version/17f03f1f-f74d-40c0-8071-2927cfc9487b-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2679,7 +2679,7 @@ If dwc:specificEpithet is populated then this Test expects that the value dwc:sp
 ###  VALIDATION_SCIENTIFICNAMEAUTHORSHIP_NOTEMPTY
 
 ####  Validation dwc:scientificNameAuthorship Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/49f1d386-5bed-43ae-bd43-deabf7df64fc-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/49f1d386-5bed-43ae-bd43-deabf7df64fc-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2712,7 +2712,7 @@ bdquc:Alien-Species, bdquc:Taxon-Management
 ###  VALIDATION_SCIENTIFICNAMEID_COMPLETE
 
 ####  Validation dwc:scientificNameID Complete
-https://rs.tdwg.org/bdqtest/terms/version/6eeac3ed-f691-457f-a42e-eaa9c8a71ce8-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/6eeac3ed-f691-457f-a42e-eaa9c8a71ce8-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2749,7 +2749,7 @@ If any single bdqval:sourceAuthority such as the Catalogue of Life is used, a va
 ###  VALIDATION_SCIENTIFICNAMEID_NOTEMPTY
 
 ####  Validation dwc:scientificNameID Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/401bf207-9a55-4dff-88a5-abcd58ad97fa-2026-12-14
+https://rs.tdwg.org/bdqtest/terms/version/401bf207-9a55-4dff-88a5-abcd58ad97fa-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2782,7 +2782,7 @@ bdquc:Alien-Species, bdquc:Taxon-Management
 ###  VALIDATION_SCIENTIFICNAME_FOUND
 
 ####  Validation dwc:scientificName Found
-https://rs.tdwg.org/bdqtest/terms/version/3f335517-f442-4b98-b149-1e87ff16de45-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/3f335517-f442-4b98-b149-1e87ff16de45-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2827,7 +2827,7 @@ The purpose of this Test is to detect errors in the scientific name but is depen
 ###  VALIDATION_SCIENTIFICNAME_NOTEMPTY
 
 ####  Validation dwc:scientificName Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/7c4b9498-a8d9-4ebb-85f1-9f200c788595-2026-12-14
+https://rs.tdwg.org/bdqtest/terms/version/7c4b9498-a8d9-4ebb-85f1-9f200c788595-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2860,7 +2860,7 @@ bdquc:Taxon-Management, bdquc:Alien-Species, bdquc:Spatial-Temporal_Patterns, bd
 ###  VALIDATION_TAXONRANK_NOTEMPTY
 
 ####  Validation dwc:taxonRank Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/14da5b87-8304-4b2b-911d-117e3c29e890-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/14da5b87-8304-4b2b-911d-117e3c29e890-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2893,7 +2893,7 @@ bdquc:Taxon-Management
 ###  VALIDATION_TAXONRANK_STANDARD
 
 ####  Validation dwc:taxonRank Standard
-https://rs.tdwg.org/bdqtest/terms/version/7bdb13a4-8a51-4ee5-be7f-20693fdb183e-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/7bdb13a4-8a51-4ee5-be7f-20693fdb183e-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2938,7 +2938,7 @@ This Test must return NOT_COMPLIANT if there is leading or trailing whitespace o
 ###  VALIDATION_TAXON_NOTEMPTY
 
 ####  Validation dwc:Taxon Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/06851339-843f-4a43-8422-4e61b9a00e75-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/06851339-843f-4a43-8422-4e61b9a00e75-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -2975,7 +2975,7 @@ This tests for records that have no taxonomic (NAME) information. If there is an
 ###  VALIDATION_TAXON_UNAMBIGUOUS
 
 ####  Validation dwc:Taxon Unambiguous
-https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-12-15
+https://rs.tdwg.org/bdqtest/terms/version/4c09f127-737b-4686-82a0-7c8e30841590-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -3023,7 +3023,7 @@ There are any number of potential controlled vocabularies that might be used for
 ###  MEASURE_AMENDMENTS_PROPOSED
 
 ####  Measure Amendments Proposed
-https://rs.tdwg.org/bdqtest/terms/version/03049fe5-a575-404f-b564-ae63f5a1cf8b-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/03049fe5-a575-404f-b564-ae63f5a1cf8b-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -3058,7 +3058,7 @@ If no AMENDMENT Tests were run on the record, the result is 0.
 ###  MEASURE_VALIDATIONTESTS_COMPLIANT
 
 ####  Measure Validation Tests Compliant
-https://rs.tdwg.org/bdqtest/terms/version/45fb49eb-4a1b-4b49-876f-15d5034dfc73-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/45fb49eb-4a1b-4b49-876f-15d5034dfc73-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -3093,7 +3093,7 @@ We have three individual measures for pass (MEASURE_VALIDATIONTESTS_COMPLIANT (4
 ###  MEASURE_VALIDATIONTESTS_NOTCOMPLIANT
 
 ####  Measure Validation Tests Not Compliant
-https://rs.tdwg.org/bdqtest/terms/version/453844ae-9df4-439f-8e24-c52498eca84a-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/453844ae-9df4-439f-8e24-c52498eca84a-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -3128,7 +3128,7 @@ We have three individual measures for pass (MEASURE_VALIDATIONTESTS_COMPLIANT (4
 ###  MEASURE_VALIDATIONTESTS_PREREQUISITESNOTMET
 
 ####  Measure Validation Tests Prerequisites Not Met
-https://rs.tdwg.org/bdqtest/terms/version/49a94636-a562-4e6b-803c-665c80628a3d-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/49a94636-a562-4e6b-803c-665c80628a3d-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -3200,7 +3200,7 @@ The duration of a day is 86400 seconds. Implementations should treat all days as
 ###  ISSUE_DATAGENERALIZATIONS_NOTEMPTY
 
 ####  Issue dwc:dataGeneralizations Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/13d5a10e-188e-40fd-a22c-dbaa87b91df2-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/13d5a10e-188e-40fd-a22c-dbaa87b91df2-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -3285,7 +3285,7 @@ We have increased the buffer to 5000 meters to cater for differences that may ha
 ###  ISSUE_ESTABLISHMENTMEANS_NOTEMPTY
 
 ####  Issue dwc:establishmentMeans Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/acc8dff2-d8d1-483a-946d-65a02a452700-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/acc8dff2-d8d1-483a-946d-65a02a452700-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -3318,7 +3318,7 @@ bdquc:Alien-Species, bdquc:Spatial-Temporal_Patterns
 ###  ISSUE_ANNOTATION_NOTEMPTY
 
 ####  Issue Annotation Not Empty
-https://rs.tdwg.org/bdqtest/terms/version/fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/fecaa8a3-bbd8-4c5a-a424-13c37c4bb7b1-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -3362,7 +3362,7 @@ While there is a W3C standard on 'web annotation', there is no TDWG recommendati
 ###  AMENDMENT_BASISOFRECORD_STANDARDIZED
 
 ####  Amendment dwc:basisOfRecord Standardized
-https://rs.tdwg.org/bdqtest/terms/version/07c28ace-561a-476e-a9b9-3d5ad6e35933-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/07c28ace-561a-476e-a9b9-3d5ad6e35933-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -3407,7 +3407,7 @@ The term dwc:basisOfRecord has the comment "Recommended best practice is to use 
 ###  AMENDMENT_DCTYPE_STANDARDIZED
 
 ####  Amendment dc:type Standard
-https://rs.tdwg.org/bdqtest/terms/version/bd385eeb-44a2-464b-a503-7abe407ef904-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/bd385eeb-44a2-464b-a503-7abe407ef904-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -3448,7 +3448,7 @@ dc:type holds literals (e.g. PhysicalObject), while dcterms:type holds an IRI fo
 ###  AMENDMENT_LICENSE_STANDARDIZED
 
 ####  Amendment dcterms:license Standardized
-https://rs.tdwg.org/bdqtest/terms/version/dcbe5bd2-42a0-4aab-bb4d-8f148c6490f8-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/dcbe5bd2-42a0-4aab-bb4d-8f148c6490f8-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -4147,7 +4147,7 @@ We reference Wikipedia for the ISO standard because the standard documents are n
 ###  AMENDMENT_DEGREEOFESTABLISHMENT_STANDARDIZED
 
 ####  Amendment dwc:degreeOfEstablishment Standardized
-https://rs.tdwg.org/bdqtest/terms/version/74ef1034-e289-4596-b5b0-cde73796697d-2026-11-20
+https://rs.tdwg.org/bdqtest/terms/version/74ef1034-e289-4596-b5b0-cde73796697d-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -4192,7 +4192,7 @@ For reference, synonyms for values of dwc:degreeOfEstablishment can be found at 
 ###  AMENDMENT_ESTABLISHMENTMEANS_STANDARDIZED
 
 ####  Amendment dwc:establishmentMeans Standardized
-https://rs.tdwg.org/bdqtest/terms/version/15d15927-7a22-43f8-88d6-298f5eb45c4c-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/15d15927-7a22-43f8-88d6-298f5eb45c4c-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -4233,7 +4233,7 @@ bdquc:Alien-Species, bdquc:Spatial-Temporal_Patterns
 ###  AMENDMENT_OCCURRENCESTATUS_ASSUMEDDEFAULT
 
 ####  Amendment dwc:occurrenceStatus Assumed Default
-https://rs.tdwg.org/bdqtest/terms/version/96667a0a-ae59-446a-bbb0-b7f2b0ca6cf5-2026-11-23
+https://rs.tdwg.org/bdqtest/terms/version/96667a0a-ae59-446a-bbb0-b7f2b0ca6cf5-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -4281,7 +4281,7 @@ There is currently a capitalization mismatch between https://dwc.tdwg.org/terms/
 ###  AMENDMENT_OCCURRENCESTATUS_STANDARDIZED
 
 ####  Amendment dwc:occurrenceStatus Standardized
-https://rs.tdwg.org/bdqtest/terms/version/f8f3a093-042c-47a3-971a-a482aaaf3b75-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/f8f3a093-042c-47a3-971a-a482aaaf3b75-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -4326,7 +4326,7 @@ The recommended controlled vocabulary for this term consists of "present" and "a
 ###  AMENDMENT_PATHWAY_STANDARDIZED
 
 ####  Amendment dwc:pathway Standardized
-https://rs.tdwg.org/bdqtest/terms/version/f9205977-f145-44f5-8cb9-e3e2e35ce908-2026-12-14
+https://rs.tdwg.org/bdqtest/terms/version/f9205977-f145-44f5-8cb9-e3e2e35ce908-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -4371,7 +4371,7 @@ For reference, synonyms for values of dwc:pathway can be found at https://regist
 ###  AMENDMENT_SEX_STANDARDIZED
 
 ####  Amendment dwc:sex Standardized
-https://rs.tdwg.org/bdqtest/terms/version/33c45ae1-e2db-462a-a59e-7169bb01c5d6-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/33c45ae1-e2db-462a-a59e-7169bb01c5d6-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -4416,7 +4416,7 @@ For reference, a list of synonyms for dwc:sex values can be found at https://reg
 ###  AMENDMENT_TYPESTATUS_STANDARDIZED
 
 ####  Amendment dwc:typeStatus Standardized
-https://rs.tdwg.org/bdqtest/terms/version/b3471c65-b53e-453b-8282-abfa27bf1805-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/b3471c65-b53e-453b-8282-abfa27bf1805-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -4461,7 +4461,7 @@ Valuable for data quality needs related to voucher specimens in natural science 
 ###  AMENDMENT_SCIENTIFICNAMEID_FROM_TAXON
 
 ####  Amendment dwc:scientificNameID from dwc:Taxon
-https://rs.tdwg.org/bdqtest/terms/version/431467d6-9b4b-48fa-a197-cd5379f5e889-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/431467d6-9b4b-48fa-a197-cd5379f5e889-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -4509,7 +4509,7 @@ Return a result with no value and a Result.status of NOT_AMENDED with a Response
 ###  AMENDMENT_SCIENTIFICNAME_FROM_SCIENTIFICNAMEID
 
 ####  Amendment dwc:scientificName from dwc:scientificNameID
-https://rs.tdwg.org/bdqtest/terms/version/f01fb3f9-2f7e-418b-9f51-adf50f202aea-2026-12-13
+https://rs.tdwg.org/bdqtest/terms/version/f01fb3f9-2f7e-418b-9f51-adf50f202aea-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -4557,7 +4557,7 @@ The value of dwc:scientificNameID is unambiguous if dwc:scientificNameID referen
 ###  AMENDMENT_TAXONRANK_STANDARDIZED
 
 ####  Amendment dwc:taxonRank Standardized
-https://rs.tdwg.org/bdqtest/terms/version/e39098df-ef46-464c-9aef-bcdeee2a88cb-2026-11-21
+https://rs.tdwg.org/bdqtest/terms/version/e39098df-ef46-464c-9aef-bcdeee2a88cb-2026-12-16
 Acts upon  SingleRecord
 
 #### Description
@@ -8944,7 +8944,7 @@ https://doi.org/10.3897/biss.4.50889
 
 **To cite this document specifically, use the following:**
 
-TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. BDQ Tests Quick Reference Guide. Biodiversity Information Standards (TDWG). <https://rs.tdwg.org/bdqtest/doc/qrg/2026-12-15>
+TDWG Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions. 2026. BDQ Tests Quick Reference Guide. Biodiversity Information Standards (TDWG). <https://rs.tdwg.org/bdqtest/doc/qrg/2026-12-16>
 
 **Biodiversity Information Standards (TDWG)**
 
