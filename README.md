@@ -21,7 +21,7 @@ Issues are labeled with the group they relate to (e.g., the TG2 and TG4 labels f
 
 For comments on the draft standard during the public review, see [How to Approach the Public Review](https://bdq.tdwg.org/draft/README.html), which describes the review issue forms.
 
-You can join the group's mailing list at http://lists.tdwg.org/mailman/listinfo/tdwg-bdq. To be involved and receive notifications via GitHub, click "Watch" (above) and select "Watching" to be notified of all conversations.
+To be involved and receive notifications via GitHub, click "Watch" (above) and select "Watching" to be notified of all conversations.
 
 ## Documentation
 
