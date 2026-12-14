@@ -122,7 +122,7 @@
 <rdf:Description rdf:about="urn:uuid:00609b55-b2b9-4b01-9b8d-9ec8c3d60b24">
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_SUBTRIBE_FOUND with Specification: Specification for: VALIDATION_SUBTRIBE_FOUND</rdfs:label>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3682</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3706</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Conformance</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_SUBTRIBE_FOUND with Specification: Specification for: VALIDATION_SUBTRIBE_FOUND</skos:prefLabel>
@@ -134,7 +134,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_RECORDNUMBER_NOTEMPTY with Specification: Specification for: VALIDATION_RECORDNUMBER_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2793</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2844</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Validation OTHER CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_RECORDNUMBER_NOTEMPTY with Specification: Specification for: VALIDATION_RECORDNUMBER_NOTEMPTY</skos:prefLabel>
@@ -377,7 +377,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_RELATIONSHIPOFRESOURCE_NOTEMPTY with Specification: Specification for: VALIDATION_RELATIONSHIPOFRESOURCE_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L1358</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L1371</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Validation OTHER CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_RELATIONSHIPOFRESOURCE_NOTEMPTY with Specification: Specification for: VALIDATION_RELATIONSHIPOFRESOURCE_NOTEMPTY</skos:prefLabel>
@@ -389,7 +389,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_LIFESTAGE_NOTEMPTY with Specification: Specification for: VALIDATION_LIFESTAGE_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2861</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2912</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Validation OTHER CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_LIFESTAGE_NOTEMPTY with Specification: Specification for: VALIDATION_LIFESTAGE_NOTEMPTY</skos:prefLabel>
@@ -454,7 +454,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_SEX_NOTEMPTY with Specification: Specification for: VALIDATION_SEX_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2724</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2775</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Validation OTHER CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_SEX_NOTEMPTY with Specification: Specification for: VALIDATION_SEX_NOTEMPTY</skos:prefLabel>
@@ -496,7 +496,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_SPECIFICEPITHET_NOTEMPTY with Specification: Specification for: VALIDATION_SPECIFICEPITHET_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3234</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3258</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_SPECIFICEPITHET_NOTEMPTY with Specification: Specification for: VALIDATION_SPECIFICEPITHET_NOTEMPTY</skos:prefLabel>
@@ -508,7 +508,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_GENUS_NOTEMPTY with Specification: Specification for: VALIDATION_GENUS_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3554</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3578</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_GENUS_NOTEMPTY with Specification: Specification for: VALIDATION_GENUS_NOTEMPTY</skos:prefLabel>
@@ -520,7 +520,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_OCCURRENCEID_STANDARD with Specification: Specification for: VALIDATION_OCCURRENCEID_STANDARD</rdfs:label>
 	<skos:historyNote>Source: VertNet</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L516</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L529</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Validation OTHER CODED Test Supplementary Conformance</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_OCCURRENCEID_STANDARD with Specification: Specification for: VALIDATION_OCCURRENCEID_STANDARD</skos:prefLabel>
@@ -602,7 +602,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_PREPARATIONS_NOTEMPTY with Specification: Specification for: VALIDATION_PREPARATIONS_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2759</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2810</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Validation OTHER CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_PREPARATIONS_NOTEMPTY with Specification: Specification for: VALIDATION_PREPARATIONS_NOTEMPTY</skos:prefLabel>
@@ -614,7 +614,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/AmendmentMethod"/>
 	<rdfs:label>AmendmentMethod: AMENDMENT_LIFESTAGE_STANDARDIZED with Specification: Specification for: AMENDMENT_LIFESTAGE_STANDARDIZED</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L1617</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L1630</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Amendment OTHER CODED Test VOCABULARY Supplementary Conformance Parameterized</skos:note>
 	<skos:prefLabel>AmendmentMethod: AMENDMENT_LIFESTAGE_STANDARDIZED with Specification: Specification for: AMENDMENT_LIFESTAGE_STANDARDIZED</skos:prefLabel>
@@ -720,7 +720,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_PHYLUM_NOTEMPTY with Specification: Specification for: VALIDATION_PHYLUM_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3361</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3385</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_PHYLUM_NOTEMPTY with Specification: Specification for: VALIDATION_PHYLUM_NOTEMPTY</skos:prefLabel>
@@ -776,7 +776,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_PATHWAY_NOTEMPTY with Specification: Specification for: VALIDATION_PATHWAY_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2515</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2566</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Validation OTHER CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_PATHWAY_NOTEMPTY with Specification: Specification for: VALIDATION_PATHWAY_NOTEMPTY</skos:prefLabel>
@@ -938,7 +938,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_TYPESTATUS_NOTEMPTY with Specification: Specification for: VALIDATION_TYPESTATUS_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3164</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3188</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_TYPESTATUS_NOTEMPTY with Specification: Specification for: VALIDATION_TYPESTATUS_NOTEMPTY</skos:prefLabel>
@@ -1002,7 +1002,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_DEGREEOFESTABLISHMENT_NOTEMPTY with Specification: Specification for: VALIDATION_DEGREEOFESTABLISHMENT_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2480</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2531</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Validation OTHER CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_DEGREEOFESTABLISHMENT_NOTEMPTY with Specification: Specification for: VALIDATION_DEGREEOFESTABLISHMENT_NOTEMPTY</skos:prefLabel>
@@ -1133,7 +1133,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_VERNACULARNAME_NOTEMPTY with Specification: Specification for: VALIDATION_VERNACULARNAME_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3125</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3149</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_VERNACULARNAME_NOTEMPTY with Specification: Specification for: VALIDATION_VERNACULARNAME_NOTEMPTY</skos:prefLabel>
@@ -1263,7 +1263,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_DISPOSITION_NOTEMPTY with Specification: Specification for: VALIDATION_DISPOSITION_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2930</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2981</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Validation OTHER CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_DISPOSITION_NOTEMPTY with Specification: Specification for: VALIDATION_DISPOSITION_NOTEMPTY</skos:prefLabel>
@@ -1451,7 +1451,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_LIFESTAGE_STANDARD with Specification: Specification for: VALIDATION_LIFESTAGE_STANDARD</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2659</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2710</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Validation OTHER CODED Test VOCABULARY Supplementary Conformance</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_LIFESTAGE_STANDARD with Specification: Specification for: VALIDATION_LIFESTAGE_STANDARD</skos:prefLabel>
@@ -1628,7 +1628,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_CLASS_NOTEMPTY with Specification: Specification for: VALIDATION_CLASS_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3617</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3641</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_CLASS_NOTEMPTY with Specification: Specification for: VALIDATION_CLASS_NOTEMPTY</skos:prefLabel>
@@ -1746,7 +1746,7 @@
 <rdf:Description rdf:about="urn:uuid:8a7e5ab4-b7fc-4d1e-b8d2-ddba7bfe7b14">
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_TRIBE_FOUND with Specification: Specification for: VALIDATION_TRIBE_FOUND</rdfs:label>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3727</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3751</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Conformance Parameterized</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_TRIBE_FOUND with Specification: Specification for: VALIDATION_TRIBE_FOUND</skos:prefLabel>
@@ -1758,7 +1758,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_RECORDEDBY_NOTEMPTY with Specification: Specification for: VALIDATION_RECORDEDBY_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2827</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2878</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Validation OTHER CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_RECORDEDBY_NOTEMPTY with Specification: Specification for: VALIDATION_RECORDEDBY_NOTEMPTY</skos:prefLabel>
@@ -2012,7 +2012,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_NAMEPUBLISHEDINYEAR_INRANGE with Specification: Specification for: VALIDATION_NAMEPUBLISHEDINYEAR_INRANGE</rdfs:label>
 	<skos:historyNote>Source: VertNet</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3817</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3841</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Conformance</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_NAMEPUBLISHEDINYEAR_INRANGE with Specification: Specification for: VALIDATION_NAMEPUBLISHEDINYEAR_INRANGE</skos:prefLabel>
@@ -2049,7 +2049,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_TAXONID_COMPLETE with Specification: Specification for: VALIDATION_TAXONID_COMPLETE</rdfs:label>
 	<skos:historyNote>Source: TG2-Gainesville</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1878</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L1903</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Conformance</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_TAXONID_COMPLETE with Specification: Specification for: VALIDATION_TAXONID_COMPLETE</skos:prefLabel>
@@ -2161,7 +2161,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_HIGHERCLASSIFICATION_NOTEMPTY with Specification: Specification for: VALIDATION_HIGHERCLASSIFICATION_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3198</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3222</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_HIGHERCLASSIFICATION_NOTEMPTY with Specification: Specification for: VALIDATION_HIGHERCLASSIFICATION_NOTEMPTY</skos:prefLabel>
@@ -2221,7 +2221,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_INDIVIDUALCOUNT_NOTEMPTY with Specification: Specification for: VALIDATION_INDIVIDUALCOUNT_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2895</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2946</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Validation OTHER CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_INDIVIDUALCOUNT_NOTEMPTY with Specification: Specification for: VALIDATION_INDIVIDUALCOUNT_NOTEMPTY</skos:prefLabel>
@@ -2524,7 +2524,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_ORDER_NOTEMPTY with Specification: Specification for: VALIDATION_ORDER_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3424</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3448</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_ORDER_NOTEMPTY with Specification: Specification for: VALIDATION_ORDER_NOTEMPTY</skos:prefLabel>
@@ -2776,7 +2776,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_FAMILY_NOTEMPTY with Specification: Specification for: VALIDATION_FAMILY_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3490</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3514</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_FAMILY_NOTEMPTY with Specification: Specification for: VALIDATION_FAMILY_NOTEMPTY</skos:prefLabel>
@@ -2883,7 +2883,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_REPRODUCTIVECONDITION_NOTEMPTY with Specification: Specification for: VALIDATION_REPRODUCTIVECONDITION_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L1393</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L1406</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Validation OTHER CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_REPRODUCTIVECONDITION_NOTEMPTY with Specification: Specification for: VALIDATION_REPRODUCTIVECONDITION_NOTEMPTY</skos:prefLabel>
@@ -2930,7 +2930,7 @@
 <rdf:Description rdf:about="urn:uuid:f4ad8cd3-fa4c-4c9d-a82e-8cd611d67e41">
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_SUPERFAMILY_FOUND with Specification: Specification for: VALIDATION_SUPERFAMILY_FOUND</rdfs:label>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3772</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3796</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Conformance Parameterized</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_SUPERFAMILY_FOUND with Specification: Specification for: VALIDATION_SUPERFAMILY_FOUND</skos:prefLabel>
@@ -2942,7 +2942,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_INFRASPECIFICEPITHET_NOTEMPTY with Specification: Specification for: VALIDATION_INFRASPECIFICEPITHET_NOTEMPTY</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.1.2/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3298</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/sci_name_qc/blob/v1.3.1/src/main/java/org/filteredpush/qc/sciname/DwCSciNameDQ.java#L3322</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush sci_name_qc Library DOI: [10.5281/zenodo.7026712](https://doi.org/10.5281/zenodo.7026712)</skos:note>
 	<skos:note>TG2 Validation NAME CODED Test Supplementary Completeness</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_INFRASPECIFICEPITHET_NOTEMPTY with Specification: Specification for: VALIDATION_INFRASPECIFICEPITHET_NOTEMPTY</skos:prefLabel>
@@ -2986,7 +2986,7 @@
 	<rdf:type rdf:resource="https://rs.tdwg.org/bdqffdq/terms/ValidationMethod"/>
 	<rdfs:label>ValidationMethod: VALIDATION_INDIVIDUALCOUNT_INTEGER with Specification: Specification for: VALIDATION_INDIVIDUALCOUNT_INTEGER</rdfs:label>
 	<skos:historyNote>Source: TG2</skos:historyNote>
-	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/d742991440f2f5fc6ffc75dfe3b6d2ab5b6826b2/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2550</skos:note>
+	<skos:note>Example Implementations Source Code: https://github.com/FilteredPush/rec_occur_qc/blob/v1.2.1/src/main/java/org/filteredpush/qc/metadata/DwCMetadataDQ.java#L2601</skos:note>
 	<skos:note>Example Implementations: Kurator/FilteredPush rec_occur_qc Library DOI: [10.5281/zenodo.14968501](https://doi.org/10.5281/zenodo.14968501)</skos:note>
 	<skos:note>TG2 Validation OTHER CODED Test Supplementary Conformance</skos:note>
 	<skos:prefLabel>ValidationMethod: VALIDATION_INDIVIDUALCOUNT_INTEGER with Specification: Specification for: VALIDATION_INDIVIDUALCOUNT_INTEGER</skos:prefLabel>
