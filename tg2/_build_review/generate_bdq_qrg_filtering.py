@@ -33,6 +33,16 @@ HEADER_MD_PATH  = os.path.join(TEMPLATE_DIR, 'bdqtest_quickreference-header.md')
 FOOTER_MD_PATH  = os.path.join(TEMPLATE_DIR, 'bdqtest_quickreference-footer.md')
 DOC_CONFIG_PATH = os.path.join(TEMPLATE_DIR, 'document_configuration.yaml')
 
+# Each Test links to its full entry in the bdqtest List of Terms.
+TERM_LIST_URL   = '../../list/bdqtest/'
+# During the public review, each SingleRecord Test also links to the review issue form for it
+# (.github/ISSUE_TEMPLATE/review-test.yml, whose "test" field a link can prefill),
+# and a script lists existing review comments on it (issues labelled "Review Feedback"
+# whose titles start "Review: Test - " and name the Test). Set to False after the review.
+REVIEW_LINKS    = True
+REVIEW_REPO     = 'tdwg/bdq'
+REVIEW_LABEL    = 'Review Feedback'
+
 
 # ═══════════════════════════════════════════════════════════════════════════════
 # HTML template  (###PLACEHOLDER### avoids brace-doubling in CSS/JS blocks)
@@ -387,6 +397,7 @@ TEMPLATE = '''<!DOCTYPE html>
             border-top: 1px solid var(--bdq-border);
             padding-top: 12px; margin-top: 12px;
         }
+        p.term-links { margin: 4px 0 0 0; font-size: 0.9em; }
 
         /* Table overflow wrapper prevents long unbreakable content (UUIDs,
            URLs) from causing full-page horizontal scroll on narrow viewports. */
@@ -813,9 +824,91 @@ TEMPLATE = '''<!DOCTYPE html>
 
 }());
 </script>
-
+###REVIEW_SCRIPT###
 </body>
 </html>'''
+
+
+# Lists the review comments on each Test: one anonymous GitHub API request for each
+# 100 issues labelled REVIEW_LABEL (the limit is 60 requests an hour for each
+# visitor's address), cached for ten minutes in the browser's session storage. If the
+# API cannot be reached, the page shows no counts and is otherwise unaffected.
+REVIEW_SCRIPT = '''<script>
+(function () {
+    'use strict';
+    var REPO = '###REPO###', LABEL = '###LABEL###';
+    var KEY = 'bdq-review-test-issues', TTL = 10 * 60 * 1000;
+    var spans = document.querySelectorAll('.review-issues[data-label]');
+    if (!spans.length || !window.fetch) return;
+
+    function show(counts) {
+        spans.forEach(function (span) {
+            var label = span.getAttribute('data-label');
+            var n = counts[label] || 0;
+            if (!n) return;
+            var q = 'is:issue label:"' + LABEL + '" in:title "Review: Test" "' + label + '"';
+            var a = document.createElement('a');
+            a.href = 'https://github.com/' + REPO + '/issues?q=' + encodeURIComponent(q);
+            a.textContent = n + (n === 1 ? ' review comment' : ' review comments');
+            span.textContent = ' \u00b7 ';
+            span.appendChild(a);
+        });
+    }
+
+    function count(issues) {
+        var counts = {};
+        issues.forEach(function (issue) {
+            if (issue.pull_request) return;
+            var m = /^Review: Test - (.*)$/.exec(issue.title || '');
+            if (!m) return;
+            var seen = {};
+            (m[1].match(/[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+/g) || []).forEach(function (l) {
+                if (!seen[l]) { seen[l] = true; counts[l] = (counts[l] || 0) + 1; }
+            });
+        });
+        return counts;
+    }
+
+    try {
+        var cached = JSON.parse(sessionStorage.getItem(KEY) || 'null');
+        if (cached && Date.now() - cached.time < TTL) { show(cached.counts); return; }
+    } catch (e) { /* no session storage: fetch */ }
+
+    var issues = [];
+    function page(n) {
+        var url = 'https://api.github.com/repos/' + REPO + '/issues?state=all&per_page=100&page=' + n +
+                  '&labels=' + encodeURIComponent(LABEL);
+        return fetch(url, { headers: { 'Accept': 'application/vnd.github+json' } })
+            .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+            .then(function (batch) {
+                issues = issues.concat(batch);
+                if (batch.length === 100 && n < 10) return page(n + 1);
+            });
+    }
+    page(1).then(function () {
+        var counts = count(issues);
+        try { sessionStorage.setItem(KEY, JSON.stringify({ time: Date.now(), counts: counts })); } catch (e) {}
+        show(counts);
+    }).catch(function () { /* rate limited or offline: show nothing */ });
+}());
+</script>
+'''
+
+
+def build_term_links(term_id, label, single_record=True):
+    """Links under a Test's heading: its entry in the List of Terms and, during the
+    public review, for a SingleRecord Test, the review issue form for it and its existing
+    review comments (the MultiRecord Measures are commented on in general in the form)."""
+    from urllib.parse import quote
+    links = (f'<a href="{TERM_LIST_URL}#bdqtest_{html_lib.escape(term_id, quote=True)}">'
+             f'Full Details</a>')
+    if REVIEW_LINKS and single_record:
+        new = (f'https://github.com/{REVIEW_REPO}/issues/new?template=review-test.yml'
+               f'&title={quote("Review: Test - " + label)}&test={quote(label)}')
+        label_esc = html_lib.escape(label, quote=True)
+        links += (f' &middot; <a href="{html_lib.escape(new, quote=True)}">Comment on this Test</a>'
+                  f'<span class="review-issues" data-label="{label_esc}"></span>')
+    return f'<p class="term-links">{links}</p>\n'
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
@@ -1067,6 +1160,7 @@ def build_term_section(term, columns, term_type='', usecases='',
         f' data-categories="{categories_attr}">\n'
         f'{secondary_anchor}'
         f'<div class="field-header-wrapper"><h3>{label}</h3></div>\n'
+        f'{build_term_links(term_id, label, str(term.get("Resource Type", "")).strip() != "MultiRecord")}'
         f'<div class="term-table-wrapper">'
         f'<table class="term-table"><tbody>{rows}</tbody></table>'
         f'</div>\n'
@@ -1209,6 +1303,10 @@ def generate_qrg():
     html_out = html_out.replace('###HEADER_HTML###',    header_html)
     html_out = html_out.replace('###FOOTER_HTML###',    footer_html)
     html_out = html_out.replace('###CONTENT###',        content)
+    html_out = html_out.replace('###REVIEW_SCRIPT###',
+                                  REVIEW_SCRIPT.replace('###REPO###', REVIEW_REPO)
+                                               .replace('###LABEL###', REVIEW_LABEL)
+                                  if REVIEW_LINKS else '')
     html_out = html_out.replace('###CATEGORY_LINKS###', build_category_links(df))
     html_out = html_out.replace('###USECASE_OPTIONS###',
                                   build_usecase_options(unique_usecases))
