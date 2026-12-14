@@ -42,6 +42,10 @@ Default paths are set relative to the expected location of this script inside th
     --usecase ../../_review/dist/bdquc.xml
 ```
 
+## Scripts to backport the bdqtest source of truth to the Test issues
+
+* backport/ - bring the Markdown tables in the tdwg/bdq issues of the SingleRecord Tests up to date with the source of truth for the Tests (rs.tdwg.org `bdq-source`, read from the assembled `bdqtest/bdqtest.csv` on `bdq`): `fetch_issues.py`, `make_tables.py`, `check_tables.py`, `apply_tables.py`. See [backport/README.md](backport/README.md).
+
 ## Scripts to check templates and assembled documents
 
 * check_template_relative_links_Version13.py - check whether relative links in templates correctly produce links to anchors in generated documents.
