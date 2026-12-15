@@ -70,7 +70,7 @@ The standard is a result of a long history of development. The rationale for how
 
 ## 📥 How to Provide Feedback
 
-When the public review begins: please [open an issue](https://github.com/tdwg/bdq/issues/new/choose) on the tdwg/bdq repository on GitHub, using one of the two public review forms: **comment on a Test** (including the MultiRecord Measures in general) or **comment on a document** (by section). Use one issue per Test or section. If you would like to comment anonymously, contact the Review Manager [Dag Endresen](dag.endresen@gmail.com) directly.
+When the public review begins: please [open an issue](https://github.com/tdwg/bdq/issues/new/choose) on the tdwg/bdq repository on GitHub, using one of the two public review forms: **comment on a Test** (including the MultiRecord Measures in general) or **comment on a document** (by section). Use one issue per Test or section. If you would like to comment anonymously, contact the Review Manager [Dag Endresen](mailto:dag.endresen@gmail.com) directly.
 
 As a draft standard, this document gives the identifiers the BDQ terms and documents **will have when the standard is ratified and published**, in the form `https://rs.tdwg.org/bdqtest/terms/{identifier}`.  During the public review the identifiers are served from the review instance of the TDWG infrastructure, https://bdq-public-review.rs.tdwg.org/, and the links on this site lead there.  After ratification, they will resolve at https://rs.tdwg.org/.
 
